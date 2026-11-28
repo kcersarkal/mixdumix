@@ -8492,6 +8492,95 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem estuda ou trabalha no notebook ou desktop e quer um mouse sem fio leve, ambidestro, confiável e com bateria de longa duração para tarefas do dia a dia.",
     "para_quem_nao_e": "Para quem precisa de conexão Bluetooth sem dongle, cliques silenciosos para ambientes compartilhados, ergonomia grande para mãos maiores ou recursos gamers com DPI ajustável."
+  },
+  {
+    "asin": "B074WL3ZHZ",
+    "id": "teclado-com-fio-logitech-k120-abnt2",
+    "titulo": "Teclado com Fio USB Logitech K120 ABNT2 (Preto, Resistente a Respingos, Cabo 1,5 m)",
+    "subtitulo": "Digitou o dia todo e só quer um teclado resistente, macio e que nunca te deixa na mão por falta de pilha",
+    "categoria": "Tecnologia",
+    "imagem": "assets/produtos/teclado-com-fio-logitech-k120-abnt2.jpg",
+    "data_revisao": "2026-11-28",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "O Logitech K120 (código 920-004423) é um teclado com fio USB completo no padrão brasileiro ABNT2, feito para quem trabalha, estuda ou preenche planilhas todos os dias e prefere a segurança de plugar e usar sem depender de pilhas, pareamento Bluetooth ou manutenção constante.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B074WL3ZHZ?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquela hora em que você está no meio de um relatório ou da aula online e o teclado sem fio trava porque a pilha acabou, ou uma tecla começa a falhar bem na entrega do trabalho? Muita gente troca de periférico barato todo ano por causa de letras apagadas, teclas duras ou um pequeno acidente com café na mesa.",
+      "O Logitech K120 resolve isso apostando no básico bem-feito. Ele é um teclado completo com fio USB no padrão ABNT2 brasileiro — ou seja, já vem com a tecla Ç e os acentos na posição certa — além do teclado numérico dedicado na lateral direita, que faz enorme diferença para quem trabalha com números, notas fiscais ou planilhas.",
+      "No uso diário, a experiência é silenciosa e direta. As teclas têm perfil confortável e respondem com suavidade, sem aquele barulho seco de teclados genéricos. A barra de espaço levemente curvada ajuda a manter os polegares em posição mais natural durante longas sessões de digitação, e basta conectar o cabo na porta USB do computador para começar a digitar na mesma hora, sem instalar programas.",
+      "Os números da fabricante explicam por que esse modelo virou presença fixa em escritórios e home offices. Segundo a Logitech, as teclas suportam até 10 milhões de toques (com exceção da tecla Num Lock) e o chassi traz design resistente a derramamentos testado com até 60 ml de líquido: se um respingo de água ou café cair sem querer, o líquido escoa sem condenar o teclado na hora. Além disso, a marca informa que os plásticos pretos da carcaça utilizam 51% de material reciclado pós-consumidor.",
+      "Para tirar o melhor conforto na mesa, vale abrir as pernas retráteis traseiras caso você prefira o teclado levemente inclinado, ou mantê-las fechadas para deixar o punho mais reto. Na limpeza, desconecte o cabo USB e passe apenas um pano seco ou levemente umedecido; apesar da proteção contra respingos, a Logitech orienta nunca mergulhar o teclado em líquidos.",
+      "Um último cuidado: confira na página do produto se o código do modelo é o 920-004423 (padrão ABNT2 em português do Brasil com tecla Ç), já que fotos ilustrativas de catálogo costumam mostrar o layout internacional. Verifique também se o seu notebook possui uma porta USB-A livre, pois notebooks ultrafinos que trazem apenas portas USB-C vão precisar de um adaptador ou hub USB."
+    ],
+    "especificacoes": [
+      {
+        "chave": "Marca e Modelo",
+        "valor": "Logitech K120 (Part Number / SKU: 920-004423)"
+      },
+      {
+        "chave": "Layout do Teclado",
+        "valor": "Português do Brasil (ABNT2, com tecla Ç e teclado numérico de 10 teclas)"
+      },
+      {
+        "chave": "Conectividade e Cabo",
+        "valor": "Com fio USB-A (Plug and Play) | Cabo de 150 cm (1,5 m), segundo a Logitech Brasil"
+      },
+      {
+        "chave": "Tipo de Tecla e Durabilidade",
+        "valor": "Perfil profundo silencioso com teclas F completas | Até 10 milhões de toques (exceto Num Lock), segundo a Logitech"
+      },
+      {
+        "chave": "Resistência a Líquidos",
+        "valor": "Design resistente a derramamentos testado em condições limitadas (máximo de 60 ml; não mergulhar), segundo a Logitech"
+      },
+      {
+        "chave": "Recursos Práticos",
+        "valor": "Pernas de inclinação ajustáveis, barra de espaço curva e luzes indicadoras para Caps Lock e Num Lock"
+      },
+      {
+        "chave": "Sustentabilidade",
+        "valor": "Plásticos pretos com 51% de material reciclado pós-consumidor (exclui embalagem), segundo a Logitech"
+      },
+      {
+        "chave": "Requisitos de Sistema",
+        "valor": "Windows 10, Windows 11 ou posterior e porta USB disponível (compatível também em uso básico com Linux e macOS via USB)"
+      },
+      {
+        "chave": "Dimensões e Peso",
+        "valor": "450 mm (L) × 155 mm (A) × 23,5 mm (P) | 550 g (peso líquido em documentação oficial Logitech)"
+      },
+      {
+        "chave": "Conteúdo da Embalagem",
+        "valor": "1 teclado Logitech K120 e documentação do usuário"
+      },
+      {
+        "chave": "Garantia Oficial",
+        "valor": "Garantia de hardware limitada de 3 anos, segundo a Logitech Brasil"
+      }
+    ],
+    "pontos_fortes": [
+      "Layout ABNT2 completo com tecla Ç dedicada e teclado numérico na direita, ideal para textos e planilhas",
+      "Conexão USB com fio Plug and Play: funciona imediatamente ao plugar, sem pilhas, recargas ou falhas de sinal",
+      "Design resistente a derramamentos de até 60 ml de líquido, segundo a Logitech, trazendo tranquilidade no uso diário",
+      "Durabilidade estimada em até 10 milhões de toques por tecla e 3 anos de garantia de hardware limitada pela Logitech Brasil",
+      "Teclas macias e silenciosas com barra de espaço curva e pés retráteis para ajuste de inclinação",
+      "Construção consciente com 51% de plástico reciclado pós-consumidor nas peças pretas, segundo a fabricante"
+    ],
+    "pontos_atencao": [
+      "Não possui iluminação nas teclas (backlight), dificultando enxergar os caracteres em ambientes totalmente escuros",
+      "Não traz teclas multimídia dedicadas para volume ou reprodução de mídia",
+      "Cabo fixo de 1,5 m com conector USB-A exige porta compatível ou adaptador em notebooks apenas com USB-C",
+      "Teclado de membrana focado em produtividade e escritório, sem recursos avançados para jogos competitivos"
+    ],
+    "para_quem_e": "Para quem trabalha, estuda ou usa o computador em casa e quer um teclado ABNT2 completo, silencioso, resistente a pequenos respingos e livre da preocupação com pilhas.",
+    "para_quem_nao_e": "Para quem precisa de teclado sem fio para usar à distância, iluminação RGB ou branca para digitar no escuro, teclas multimídia dedicadas ou switches mecânicos para jogos."
   }
 ];
 
