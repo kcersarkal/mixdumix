@@ -8674,6 +8674,99 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem tem plano de internet fibra acima de 100 Mbps em apartamento ou casa de 2 a 3 quartos, sofre com o Wi-Fi básico da operadora e quer entrar no padrão Wi-Fi 6 gastando o essencial.",
     "para_quem_nao_e": "Para quem precisa de porta USB no roteador, mora em casas muito grandes ou sobrados de vários andares que pedem um kit Mesh com múltiplas torres, ou exige portas multi-Gigabit acima de 1 Gbps."
+  },
+  {
+    "asin": "B07JLS5ZQZ",
+    "id": "aspirador-po-vertical-sem-fio-electrolux-ergorapido-erg26-bivolt",
+    "titulo": "Aspirador de Pó Vertical Sem Fio Electrolux Ergorapido 2 em 1 ERG26 (Bocal Pet, 18V, Dourado, Bivolt)",
+    "subtitulo": "Como limpar pelos de pet no sofá, migalhas na sala e cantos escuros sem desenrolar fio nem brigar com a tomada",
+    "categoria": "Casa & Eletro",
+    "imagem": "assets/produtos/aspirador-po-vertical-sem-fio-electrolux-ergorapido-erg26-bivolt.jpg",
+    "data_revisao": "2026-11-29",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem quer manter a casa e os estofados livres de poeira e pelos de animais todos os dias sem depender de vassoura, tomada ou fios no caminho. O Electrolux Ergorapido ERG26 combina haste vertical com unidade de mão destacável, bateria de lítio de 18V com até 45 minutos de uso segundo a marca, pedal que corta fios enrolados na escova e o bocal motorizado Pet Care para sofás, tapetes e carros.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B07JLS5ZQZ?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquela cena clássica de olhar para o sofá cheio de pelos do cachorro ou ver migalhas espalhadas pela cozinha e acabar deixando para depois só pela preguiça de buscar o aspirador no armário, desenrolar o cabo e ficar trocando de tomada a cada cômodo? Quando a limpeza rápida dá trabalho demais, a poeira vai se acumulando até o fim de semana.",
+      "O Electrolux Ergorapido ERG26 nasceu exatamente para transformar essa faxina rápida em coisa de dois minutos. Por ser sem fio e funcionar no formato 2 em 1, ele fica pronto na base carregadora e sai deslizando pelo piso como aspirador vertical; na hora de limpar o sofá, a cama do pet, prateleiras ou os bancos do carro, você solta a unidade portátil com um clique e vai direto ao ponto.",
+      "Para quem tem bichos de estimação em casa, o grande destaque dessa versão é o Bocal Pet Care que acompanha o aparelho e encaixa direto na unidade de mão, ajudando a puxar pelos presos nas fibras de estofados e tapetes. Na ponta para pisos, o sistema BrushRollClean traz um pedal simples: basta pisar por alguns segundos para uma lâmina interna cortar cabelos e fios enrolados na escova rotativa, evitando ter que limpar o rolo com tesoura toda semana.",
+      "Na parte técnica, o modelo trabalha com bateria de íons de lítio de 18V (2100 mAh), duas velocidades e sistema ciclônico com filtro HEPA na filtragem tripla — conjunto que, segundo a loja oficial da Electrolux, retém até 99,9% das impurezas, ácaros e fungos sem usar saco descartável. A marca divulga até 45 minutos de autonomia fora da base na velocidade mínima, sendo que a ficha técnica detalhada da loja oficial especifica cerca de 38 minutos no modo mínimo e 15 minutos na potência máxima, com recarga completa em torno de 4 horas.",
+      "No dia a dia, detalhes como a articulação 180° EasySteer e as luzes de LED na frente do bocal fazem diferença de verdade para enxergar poeira debaixo da cama e contornar pés de cadeiras sem esforço, além de o corpo ficar em pé sozinho no chamado estacionamento vertical se você precisar parar para atender a porta. Como dica prática, esvazie o reservatório transparente com frequência — ele tem capacidade compacta, listada entre 420 ml e 460 ml nos materiais da Electrolux —, lave o filtro conforme o manual a cada poucos esvaziamentos e espere secar totalmente antes de recolocar.",
+      "Um último cuidado: o Ergorapido ERG26 é um aspirador exclusivamente para sólidos secos, portanto não deve ser usado para sugar água ou líquidos derramados, e seu peso total de 3,6 kg entrega estabilidade no chão, mas pode parecer firme se você segurar a haste suspensa por muito tempo. A boa notícia é que a base carregadora é bivolt automático, então basta confirmar no anúncio que o modelo escolhido é exatamente o ERG26 Dourado com o Bocal Pet Care incluso."
+    ],
+    "especificacoes": [
+      {
+        "chave": "Marca e Modelo",
+        "valor": "Electrolux Ergorapido ERG26 (Código comercial 3015ACG0021, cor Dourado)"
+      },
+      {
+        "chave": "Formato",
+        "valor": "Vertical sem fio 2 em 1 (haste vertical + aspirador de mão destacável)"
+      },
+      {
+        "chave": "Bateria e Carregamento",
+        "valor": "Lítio (Li-Ion) 18V 2100 mAh | Recarga aproximada de 4 horas na base carregadora bivolt (50–60 Hz)"
+      },
+      {
+        "chave": "Autonomia",
+        "valor": "Até 45 min no material promocional da Electrolux (38 min na potência mínima e 15 min na máxima, segundo a ficha técnica da loja oficial)"
+      },
+      {
+        "chave": "Velocidades e Tecnologia",
+        "valor": "2 níveis de potência, tecnologia Cyclone, articulação 180° EasySteer e iluminação frontal em LED"
+      },
+      {
+        "chave": "Filtragem",
+        "valor": "Tripla filtragem com filtro HEPA, sem saco descartável (Bagless), retendo até 99,9% das impurezas, segundo a Electrolux"
+      },
+      {
+        "chave": "Capacidade do Reservatório",
+        "valor": "420 ml na ficha técnica (descrito como 460 ml na apresentação comercial da Electrolux)"
+      },
+      {
+        "chave": "Recursos do Bocal",
+        "valor": "Sistema BrushRollClean com pedal corta-fios e estacionamento vertical (fica em pé sem apoio)"
+      },
+      {
+        "chave": "Acessórios Inclusos",
+        "valor": "Bocal Pet Care, bocal para cantos e frestas com escova e base de carregamento"
+      },
+      {
+        "chave": "Nível de Ruído",
+        "valor": "80 dB, segundo a Electrolux Brasil"
+      },
+      {
+        "chave": "Dimensões e Peso",
+        "valor": "114,5 × 26,5 × 14,5 cm (A × L × P) | Peso líquido de 3,6 kg, segundo a loja oficial da Electrolux"
+      },
+      {
+        "chave": "Garantia Oficial",
+        "valor": "1 ano pelo fabricante (Electrolux Brasil)"
+      }
+    ],
+    "pontos_fortes": [
+      "Liberdade total sem fio no formato 2 em 1 para limpar pisos e destacar a unidade portátil para sofás, prateleiras e carros",
+      "Acompanha Bocal Pet Care pensado para puxar pelos de cães e gatos presos em estofados, tapetes e tecidos",
+      "Sistema BrushRollClean aciona uma lâmina pelo pedal para cortar cabelos e fios enrolados na escova rotativa",
+      "Luz de LED frontal no bocal e articulação 180° EasySteer facilitam enxergar e alcançar sujeira sob móveis",
+      "Sistema de tripla filtragem com filtro HEPA e coletor transparente sem saco descartável (Bagless)",
+      "Fica em pé sozinho com o estacionamento vertical e conta com base carregadora bivolt automático"
+    ],
+    "pontos_atencao": [
+      "Aspira apenas sólidos secos — não serve para sugar água ou líquidos derramados",
+      "Reservatório compacto (420 ml a 460 ml), exigindo esvaziamento frequente em casas com muitos pelos ou limpeza diária",
+      "Na potência máxima a bateria dura cerca de 15 minutos, sendo voltado para manutenção rápida e não para substituir um aspirador com fio em faxinas pesadas contínuas",
+      "Com 3,6 kg no conjunto completo, é mais robusto que modelos de entrada com fio mais leves"
+    ],
+    "para_quem_e": "Para quem tem pets ou rotina corrida e quer um aspirador sem fio sempre à mão para limpar pisos, tapetes e sofás rapidamente, sem puxar cabos pela casa.",
+    "para_quem_nao_e": "Para quem precisa aspirar líquidos, busca autonomia longa no modo máximo para faxinas pesadas de casas muito grandes ou prefere a força contínua de um modelo com fio e tambor amplo."
   }
 ];
 
