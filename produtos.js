@@ -8581,6 +8581,99 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem trabalha, estuda ou usa o computador em casa e quer um teclado ABNT2 completo, silencioso, resistente a pequenos respingos e livre da preocupação com pilhas.",
     "para_quem_nao_e": "Para quem precisa de teclado sem fio para usar à distância, iluminação RGB ou branca para digitar no escuro, teclas multimídia dedicadas ou switches mecânicos para jogos."
+  },
+  {
+    "asin": "B0C4SN9V5K",
+    "id": "roteador-wi-fi-6-tp-link-archer-ax12-ax1500",
+    "titulo": "Roteador Wi-Fi 6 TP-Link Archer AX12 AX1500 Dual-Band Gigabit (Preto, 4 Antenas, EasyMesh)",
+    "subtitulo": "Chega de videochamada travando quando a TV está no streaming e todo mundo usa o celular ao mesmo tempo",
+    "categoria": "Tecnologia",
+    "imagem": "assets/produtos/roteador-wi-fi-6-tp-link-archer-ax12-ax1500.jpg",
+    "data_revisao": "2026-11-29",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "O TP-Link Archer AX12 é uma porta de entrada direta para o Wi-Fi 6 sem complicação. Com velocidade combinada AX1500 (até 1201 Mbps em 5 GHz e 300 Mbps em 2,4 GHz, segundo a TP-Link), quatro portas Gigabit e tecnologias OFDMA e MU-MIMO, ele substitui com folga o Wi-Fi básico do modem da operadora em apartamentos e casas de 2 a 3 quartos com muitos aparelhos conectados.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0C4SN9V5K?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquela cena clássica de fim de dia: você entra numa reunião por vídeo ou abre um filme na Smart TV e, basta alguém no quarto começar a baixar uma atualização ou abrir vídeos curtos no celular, que a internet começa a engasgar? Na maioria das vezes, a culpa nem é do seu plano de fibra óptica, mas sim do roteador básico emprestado pela operadora, que perde fôlego quando vários dispositivos disputam sinal ao mesmo tempo.",
+      "O TP-Link Archer AX12 foi feito exatamente para resolver esse gargalo na rede doméstica. Ele traz o padrão Wi-Fi 6 (AX1500) com recursos como OFDMA e MU-MIMO que, na prática, organizam a fila de dados como uma avenida com várias faixas: em vez de atender um aparelho por vez, o roteador conversa com vários celulares, notebooks e dispositivos inteligentes simultaneamente, reduzindo travamentos e latência.",
+      "No dia a dia, você sente a diferença tanto no Wi-Fi quanto no cabo. As quatro antenas externas com tecnologia Beamforming direcionam o sinal em direção aos aparelhos conectados, cobrindo bem casas e apartamentos de 2 a 3 quartos, segundo a TP-Link Brasil. E se você tem computador, videogame ou Smart TV perto do roteador, as três portas LAN Gigabit garantem conexão cabeada de até 1000 Mbps — algo essencial para aproveitar planos de internet acima de 100 Mega sem o limite antigo de portas 10/100.",
+      "As especificações confirmam o foco em estabilidade e praticidade. A fabricante informa velocidades de até 1201 Mbps na faixa de 5 GHz (Wi-Fi 6) para streaming em 4K e downloads pesados, mais até 300 Mbps na faixa de 2,4 GHz para alcance maior e itens de casa inteligente. Ele também traz Target Wake Time (TWT), que reduz o consumo de bateria de celulares compatíveis em espera, criptografia WPA3, Controle dos Pais para limitar horários e sites, rede separada para visitas e suporte a EasyMesh caso você queira ampliar a cobertura no futuro com outro aparelho compatível.",
+      "Na instalação, uma dica prática ajuda a evitar dor de cabeça: baixe o aplicativo TP-Link Tether no celular, ligue o cabo de rede que já vem na caixa do modem da operadora até a porta WAN azul do Archer AX12 e siga o assistente na tela em poucos minutos. Se possível, deixe o Wi-Fi do modem da operadora desligado (ou em modo bridge) e posicione o roteador em um ponto alto e central da casa, longe de paredes grossas ou do micro-ondas; na limpeza, tenha um pincel macio ou pano seco por perto, porque os frisos em relevo da tampa preta costumam juntar poeira, como observou a análise do TudoCelular.",
+      "Um último cuidado: lembre que o Archer AX12 é um roteador dedicado — ele não tem entrada direta para fibra óptica nem cabo coaxial, então precisa trabalhar conectado ao modem da sua operadora. A fonte de energia que acompanha o produto é bivolt automático (100–240 V), e na página do anúncio vale apenas conferir se o modelo selecionado é exatamente o TP-Link Archer AX12 (AX1500) antes de fechar o pedido."
+    ],
+    "especificacoes": [
+      {
+        "chave": "Marca e Modelo",
+        "valor": "TP-Link Archer AX12 (AX1500 Dual-Band)"
+      },
+      {
+        "chave": "Padrão e Velocidade Wi-Fi",
+        "valor": "Wi-Fi 6 (IEEE 802.11ax/ac/n/a 5 GHz até 1201 Mbps; 802.11n/b/g 2,4 GHz até 300 Mbps), segundo a TP-Link"
+      },
+      {
+        "chave": "Cobertura Estimada e Antenas",
+        "valor": "4 antenas externas fixas de alto desempenho com Beamforming | Indicado para casas de 2 a 3 quartos, segundo a TP-Link Brasil"
+      },
+      {
+        "chave": "Tecnologias Wireless",
+        "valor": "OFDMA, MU-MIMO, 4 Streams, Airtime Fairness, Target Wake Time (TWT) e compatibilidade com EasyMesh"
+      },
+      {
+        "chave": "Portas Ethernet",
+        "valor": "1 porta WAN Gigabit (10/100/1000 Mbps) + 3 portas LAN Gigabit (10/100/1000 Mbps) | Sem porta USB"
+      },
+      {
+        "chave": "Modos de Operação",
+        "valor": "Modo Roteador e Modo Ponto de Acesso (Access Point)"
+      },
+      {
+        "chave": "Segurança e Controle",
+        "valor": "WPA3-Pessoal / WPA2-PSK, Firewall SPI, IP & MAC Binding, Rede para Convidados (2,4 GHz e 5 GHz), Controle dos Pais e QoS por dispositivo"
+      },
+      {
+        "chave": "Protocolos, VPN e Gerenciamento",
+        "valor": "IPv4 e IPv6, Servidor VPN (OpenVPN / PPTP), DDNS e gerenciamento via aplicativo TP-Link Tether (Android/iOS) ou navegador"
+      },
+      {
+        "chave": "Alimentação Elétrica",
+        "valor": "Fonte externa bivolt automático (Entrada: 100–240 V ~ 50/60 Hz; Saída: 12 V ⎓ 1 A)"
+      },
+      {
+        "chave": "Dimensões (L × P × A)",
+        "valor": "215 × 117 × 32 mm, segundo a TP-Link Brasil"
+      },
+      {
+        "chave": "Conteúdo da Embalagem",
+        "valor": "1 roteador Wi-Fi 6 Archer AX12, 1 adaptador de energia, 1 cabo Ethernet RJ45 e guia de instalação rápida"
+      },
+      {
+        "chave": "Garantia Oficial no Brasil",
+        "valor": "5 anos pela TP-Link Brasil (3 meses legais + garantia contratual, conforme especificações em revendedores oficiais)"
+      }
+    ],
+    "pontos_fortes": [
+      "Traz Wi-Fi 6 (AX1500) com OFDMA e MU-MIMO para lidar com vários celulares, TVs e notebooks conectados sem engasgos",
+      "Todas as portas são Gigabit (1 WAN + 3 LAN), aproveitando planos de fibra óptica acima de 100 Mbps no cabo e no Wi-Fi 5 GHz",
+      "Quatro antenas externas com Beamforming direcionam o sinal para os aparelhos, atendendo casas de 2 a 3 quartos, segundo a TP-Link",
+      "Compatível com EasyMesh, permitindo expandir a rede depois com outros roteadores ou extensores compatíveis",
+      "Configuração simples passo a passo pelo aplicativo TP-Link Tether, com Controle dos Pais, QoS e rede de visitantes",
+      "Criptografia WPA3, tecnologia Target Wake Time (TWT) para poupar bateria de dispositivos compatíveis e fonte bivolt automático"
+    ],
+    "pontos_atencao": [
+      "Não possui porta USB para compartilhar HD externo ou impressora diretamente pela rede",
+      "O padrão Wi-Fi 6 (802.11ax) opera na faixa de 5 GHz (até 1201 Mbps), enquanto a banda de 2,4 GHz trabalha até 300 Mbps (802.11n)",
+      "Não substitui o modem de fibra óptica ou cabo da operadora (precisa ser ligado via cabo Ethernet na porta WAN)",
+      "Acabamento superior preto com frisos texturizados acumula poeira com facilidade, exigindo limpeza periódica com pincel ou pano seco"
+    ],
+    "para_quem_e": "Para quem tem plano de internet fibra acima de 100 Mbps em apartamento ou casa de 2 a 3 quartos, sofre com o Wi-Fi básico da operadora e quer entrar no padrão Wi-Fi 6 gastando o essencial.",
+    "para_quem_nao_e": "Para quem precisa de porta USB no roteador, mora em casas muito grandes ou sobrados de vários andares que pedem um kit Mesh com múltiplas torres, ou exige portas multi-Gigabit acima de 1 Gbps."
   }
 ];
 
