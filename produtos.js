@@ -8767,6 +8767,94 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem tem pets ou rotina corrida e quer um aspirador sem fio sempre à mão para limpar pisos, tapetes e sofás rapidamente, sem puxar cabos pela casa.",
     "para_quem_nao_e": "Para quem precisa aspirar líquidos, busca autonomia longa no modo máximo para faxinas pesadas de casas muito grandes ou prefere a força contínua de um modelo com fio e tambor amplo."
+  },
+  {
+    "asin": "B0D98VK8PP",
+    "id": "airfryer-philips-walita-serie-1000-xl-6-2l-na130-127v",
+    "titulo": "Airfryer Philips Walita Série 1000 XL 6,2L (NA130/00, Preta, 1700W, 110V/127V)",
+    "subtitulo": "Cesto família de 6,2 litros com tecnologia RapidAir e dois botões simples para preparar refeições crocantes sem complicação.",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/airfryer-philips-walita-serie-1000-xl-6-2l-na130-127v.jpg",
+    "data_revisao": "2026-11-30",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem quer uma fritadeira sem óleo grande e confiável para a rotina da família sem pagar a mais por tela touch ou painel cheio de menus. A Philips Walita Série 1000 XL (NA130/00) une 6,2 litros de capacidade com a tecnologia RapidAir patenteada da marca, 1700W de potência e controles analógicos diretos — bastando girar a temperatura e o timer para assar porções de até 1,2 kg com praticidade.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0D98VK8PP?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aqueles dias em que você só quer preparar um frango assado, batatas ou legumes para o jantar sem precisar esperar o forno convencional esquentar nem dividir tudo em duas ou três levas numa fritadeira pequena? Quando o cesto é apertado demais, a comida cozinha amontoada, perde a crocância e o preparo acaba demorando o dobro do esperado.",
+      "A Airfryer Philips Walita Série 1000 XL (NA130/00) resolve isso apostando em duas coisas que fazem diferença real na cozinha: espaço interno generoso e simplicidade de uso. Com capacidade total de 6,2 litros para até 1,2 kg de alimentos — tamanho indicado pela fabricante para atender de 1 a 6 pessoas —, ela adota o formato de cuba única com grelha removível em vez do cesto duplo tradicional, aproveitando melhor a largura interna para espalhar os ingredientes e lavar menos peças depois.",
+      "No dia a dia, o controle analógico é um alívio para quem prefere ir direto ao ponto: o disco discreto na parte superior ajusta a temperatura entre 80 °C e 200 °C, enquanto o botão frontal regula o timer de até 60 minutos com desligamento automático ao final do preparo. Se faltar inspiração para variar o cardápio além do básico, ela também conta com acesso ao aplicativo HomeID da Philips, que reúne receitas passo a passo adaptadas ao aparelho.",
+      "Por dentro, o conjunto trabalha com 1700W de potência e o fundo em formato de estrela da tecnologia RapidAir, patenteada pela Philips Walita para fazer o ar quente circular por todos os lados do alimento. Segundo a fabricante, esse fluxo entrega textura crocante por fora e macia por dentro com até 90% menos gordura em comparação com fritadeiras tradicionais a óleo, cobrindo 12 formas de preparo — de fritar sem óleo e assar até grelhar, tostar, desidratar e reaquecer.",
+      "Na hora de limpar, tanto a cuba quanto a grelha antiaderente saem facilmente e podem ir à lava-louças, segundo a Philips Walita, embora no uso manual uma esponja macia com água morna e detergente neutro já resolva sem desgastar o revestimento. Uma dica prática para qualquer modelo XL: evite encher o cesto até a borda e dê uma chacoalhada na metade do tempo para dourar por igual, além de reservar um espaço fixo na bancada, já que o gabinete tem 30,8 cm de largura por 40,3 cm de profundidade e pesa 4,2 kg.",
+      "Um último cuidado: este anúncio é para a versão de 110V/127V (a NA130 não é bivolt) e, segundo a ficha técnica oficial da loja Philips Walita, o modelo de 127V com 1700W utiliza plugue de 3 pinos padrão de 20A (pino mais grosso), diferente da tomada comum de 10A. Antes de fechar a compra, confira se a tomada da sua cozinha é compatível com 20A e se a voltagem selecionada no anúncio corresponde exatamente à da sua casa."
+    ],
+    "especificacoes": [
+      {
+        "chave": "Marca e Modelo",
+        "valor": "Philips Walita Série 1000 XL (NA130/00, Preta)"
+      },
+      {
+        "chave": "Capacidade Total",
+        "valor": "6,2 litros (prepara até 1,2 kg de alimentos, indicada para 1 a 6 pessoas, segundo a Philips Walita)"
+      },
+      {
+        "chave": "Potência e Consumo",
+        "valor": "1700W | Consumo aproximado de 1,7 kW/h | Frequência 50–60 Hz"
+      },
+      {
+        "chave": "Voltagem e Tomada",
+        "valor": "110V/127V (não é bivolt) | Plugue de 3 pinos, amperagem de 20A na versão 127V, segundo a loja oficial Walita"
+      },
+      {
+        "chave": "Tecnologia de Cocção",
+        "valor": "RapidAir com fundo em formato de estrela (12 em 1: frita a ar, assa, grelha, tosta, desidrata e reaquece)"
+      },
+      {
+        "chave": "Controles e Temperatura",
+        "valor": "Painel analógico com dois seletores: temperatura de 80 °C a 200 °C e timer de até 60 min com desligamento automático"
+      },
+      {
+        "chave": "Cesto e Limpeza",
+        "valor": "Cuba única com grelha removível e revestimento antiaderente, compatível com lava-louças segundo a fabricante"
+      },
+      {
+        "chave": "Aplicativo de Receitas",
+        "valor": "Compatível com o app HomeID (receitas e dicas de preparo)"
+      },
+      {
+        "chave": "Dimensões, Fio e Peso",
+        "valor": "30,8 × 30,8 × 40,3 cm (L × A × P) | Peso de 4,2 kg | Fio de 80 cm (sem porta-fio)"
+      },
+      {
+        "chave": "EAN (127V) e Inmetro",
+        "valor": "EAN 8720389034107 | Selo Inmetro 4800950.31, segundo a loja oficial Walita"
+      },
+      {
+        "chave": "Garantia Oficial",
+        "valor": "2 anos pelo fabricante (Philips Walita)"
+      }
+    ],
+    "pontos_fortes": [
+      "Capacidade XL de 6,2 litros (até 1,2 kg), ideal para famílias maiores ou para preparar refeições completas sem dividir em várias levas",
+      "Tecnologia RapidAir patenteada com fundo em estrela e 1700W de potência para fluxo de ar uniforme e crocância rápida",
+      "Controles analógicos diretos (80 °C a 200 °C e timer de 60 minutos com desligamento automático), fáceis de usar por qualquer pessoa da casa",
+      "Cuba única com grelha removível antiaderente e compatível com lava-louças, simplificando a limpeza pós-preparo",
+      "Acesso ao aplicativo HomeID com centenas de receitas e garantia oficial de 2 anos pela Philips Walita"
+    ],
+    "pontos_atencao": [
+      "Na versão 127V, exige tomada de 20A (pino mais grosso), segundo a ficha técnica oficial da Walita — verifique sua instalação antes de ligar",
+      "Painel totalmente mecânico: não traz visor de vidro na cuba, display digital nem programas pré-definidos ou função manter aquecido",
+      "Não é bivolt: exige atenção na escolha entre 110V/127V e 220V no momento da compra",
+      "Cabo de alimentação curto (80 cm), sem porta-fio, e gabinete profundo (40,3 cm) que pede espaço livre na bancada"
+    ],
+    "para_quem_e": "Para famílias ou quem cozinha porções maiores e quer uma airfryer de 6,2L robusta, fácil de limpar e sem menus digitais complexos.",
+    "para_quem_nao_e": "Para quem prefere painel digital touch com janela transparente para vigiar o alimento ou não tem tomada de 20A disponível na cozinha para a versão 127V."
   }
 ];
 
