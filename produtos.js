@@ -8855,6 +8855,99 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para famílias ou quem cozinha porções maiores e quer uma airfryer de 6,2L robusta, fácil de limpar e sem menus digitais complexos.",
     "para_quem_nao_e": "Para quem prefere painel digital touch com janela transparente para vigiar o alimento ou não tem tomada de 20A disponível na cozinha para a versão 127V."
+  },
+  {
+    "asin": "B0C2877GJS",
+    "id": "philips-oneblade-rosto-e-corpo-qp2824-10",
+    "titulo": "Barbeador e Aparador Elétrico Philips OneBlade Rosto e Corpo QP2824/10 (2 Lâminas, 3 Pentes + Kit Corpo)",
+    "subtitulo": "Um aparelho leve e à prova d'água para aparar, contornar e raspar rosto e corpo sem aquela irritação típica da lâmina comum",
+    "categoria": "Saúde & Beleza",
+    "imagem": "assets/produtos/philips-oneblade-rosto-e-corpo-qp2824-10.jpg",
+    "data_revisao": "2026-12-01",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Se você já se cansou de lidar com pele avermelhada, pequenos cortes no pescoço e dois ou três aparelhos diferentes espalhados pelo banheiro para cuidar da barba e do corpo, o Philips OneBlade QP2824/10 resolve essa rotina com um único cabo ergonômico. Ele apara, contorna e raspa no seco ou durante o banho, trazendo 3 pentes de barba, kit dedicado para áreas corporais sensíveis e uma lâmina extra de reserva na caixa. É a escolha certa para quem prioriza conforto na pele e agilidade no dia a dia em vez do barbear rente de navalha.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0C2877GJS?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquela cena clássica de fazer a barba com lâmina comum antes de sair e terminar o dia com o pescoço ardendo e cheio de bolinhas vermelhas — ou pior, tentar aparar pelos do peito, axilas e virilha com máquina comum e levar um beliscão na pele? Manter a higiene pessoal em dia acaba virando uma tarefa chata quando você precisa escolher entre irritar a pele ou acumular vários aparelhos diferentes na pia.",
+      "O Philips OneBlade Rosto e Corpo (QP2824/10) entra justamente nesse espaço. Em vez de raspar rente como uma gilete tradicional ou puxar os fios como um aparador antigo, ele aposta em uma lâmina híbrida de dupla face combinada a um kit específico para o corpo: além dos 3 pentes de barba, você recebe um pente corporal de 3 mm e um protetor de pele (skin guard) feito para criar uma barreira extra em regiões delicadas.",
+      "Na rotina, a versatilidade faz diferença porque você resolve tudo com uma ferramenta só. Para manter a barba baixa ou por fazer, basta encaixar os pentes de 1 mm, 3 mm ou 5 mm; para desenhar o contorno das bochechas e do cavanhaque, a lâmina sem pente corta dos dois lados e permite enxergar exatamente a linha que você está fazendo. Como o corpo é totalmente à prova d'água, dá para aparar no seco diante do espelho ou levar direto para o chuveiro com espuma.",
+      "Por trás dessa suavidade está o sistema de corte rápido da Philips: segundo a fabricante, o mecanismo movimenta a lâmina 12.000 vezes por minuto (200 vezes por segundo) junto a um revestimento deslizante de pontas arredondadas, o que dá conta até de pelos mais compridos sem enroscar. A bateria interna entrega até 45 minutos de autonomia sem fio — tempo suficiente para várias sessões de barba e corpo — e cada lâmina original dura até 4 meses (considerando duas barbas completas por semana, segundo a Philips), com a vantagem de esse kit já trazer uma segunda lâmina na caixa.",
+      "A manutenção não pede segredo: terminou de usar, é só enxaguar o aparelho em água corrente, deixar secar naturalmente e encaixar a tampa protetora antes de guardar na gaveta ou na mochila. Uma dica prática para evitar sustos: nas áreas mais sensíveis do corpo, use sempre o protetor de pele encaixado na lâmina e passe sem pressionar contra o corpo; como a bateria Ni-MH leva 8 horas para uma carga completa, vale deixar o cabo USB-A plugado durante a noite quando sentir o motor perder força.",
+      "Um último cuidado: segundo a ficha técnica oficial da Philips, o QP2824/10 acompanha cabo de carregamento USB-A (5V / mínimo 1A), mas não traz o adaptador de tomada na caixa — ou seja, você vai usar a fonte comum do seu celular ou uma porta USB compatível. Confira também no título e na descrição do anúncio se o código é exatamente o QP2824/10 (kit Rosto e Corpo com 2 lâminas e acessórios corporais), para não levar por engano versões só para o rosto ou modelos mais simples sem a lâmina extra."
+    ],
+    "especificacoes": [
+      {
+        "chave": "Marca e Modelo",
+        "valor": "Philips OneBlade Rosto e Corpo (QP2824/10)"
+      },
+      {
+        "chave": "Sistema de Corte",
+        "valor": "Lâmina dupla face com 12.000 movimentos por minuto (200x/seg) e sistema de dupla proteção, segundo a Philips"
+      },
+      {
+        "chave": "Funções",
+        "valor": "Apara, contorna e raspa pelos de qualquer comprimento (rosto e corpo)"
+      },
+      {
+        "chave": "Pentes para Barba",
+        "valor": "3 pentes de encaixe rápido (1 mm, 3 mm e 5 mm)"
+      },
+      {
+        "chave": "Acessórios Corporais",
+        "valor": "1 pente para o corpo (3 mm) e 1 protetor de pele (skin guard) para áreas sensíveis"
+      },
+      {
+        "chave": "Lâminas Inclusas",
+        "valor": "2 lâminas originais OneBlade (1 no aparelho + 1 lâmina extra substituível)"
+      },
+      {
+        "chave": "Duração e Refis Compatíveis",
+        "valor": "Até 4 meses por lâmina (2 barbas completas/semana, segundo a Philips) | Compatível com QP210, QP220, QP230, QP410, QP420, QP610 e QP620"
+      },
+      {
+        "chave": "Bateria e Autonomia",
+        "valor": "Bateria recarregável Ni-MH | Até 45 minutos de uso contínuo, segundo a Philips"
+      },
+      {
+        "chave": "Carregamento e Consumo",
+        "valor": "Cabo USB-A (5V / ≥ 1A) | Tempo de carga completa de 8 horas | Consumo máximo de 0,5 W (adaptador de tomada não incluso)"
+      },
+      {
+        "chave": "Uso Seco e Molhado",
+        "valor": "Wet & Dry totalmente à prova d'água (certificação IPX7, segundo documento técnico da Philips)"
+      },
+      {
+        "chave": "Cor e Código EAN",
+        "valor": "Verde-lima e cinza carvão | EAN 8720689013949"
+      },
+      {
+        "chave": "Garantia Oficial",
+        "valor": "2 anos pelo fabricante (Philips)"
+      }
+    ],
+    "pontos_fortes": [
+      "Sistema de dupla proteção com pontas arredondadas que reduz cortes, beliscões e vermelhidão mesmo em peles sensíveis",
+      "Kit completo para rosto e corpo com 3 pentes de barba (1, 3 e 5 mm), pente corporal de 3 mm e protetor de pele para regiões íntimas",
+      "Já acompanha 2 lâminas originais na embalagem (uma no aparelho e uma reserva), garantindo até 8 meses de uso combinado segundo a média da Philips",
+      "À prova d'água (Wet & Dry / IPX7): funciona a seco, com espuma ou debaixo do chuveiro e lava fácil em água corrente",
+      "Lâmina dupla face que corta em qualquer direção e facilita alinhar costeletas, cavanhaque e linha do pescoço",
+      "Carregamento prático via cabo USB-A (5V), fácil de levar em viagens sem depender de tomadas específicas"
+    ],
+    "pontos_atencao": [
+      "Não entrega o acabamento 100% liso de uma lâmina tradicional (gilete): o corte fica bem rente, mas com sensação de barba recém-feita",
+      "Bateria Ni-MH com tempo de carga longo (8 horas para carga completa) e sem visor digital de porcentagem restante",
+      "Não acompanha adaptador de tomada na caixa (vem apenas com o cabo USB-A para conectar em fonte de celular 5V ≥ 1A)",
+      "Exige troca periódica das lâminas de refil (em média a cada 4 meses conforme o uso), gerando um custo contínuo de manutenção"
+    ],
+    "para_quem_e": "Para quem quer um único aparelho prático e gentil com a pele para manter a barba desenhada e aparar os pelos do corpo (no seco ou no banho) sem cortes nem irritação.",
+    "para_quem_nao_e": "Para quem faz questão de pele completamente lisa ao toque como na navalha ou quer bateria de carga rápida com visor de porcentagem e pente único ajustável acima de 5 mm."
   }
 ];
 
