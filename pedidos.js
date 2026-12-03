@@ -2732,5 +2732,14 @@ window.PEDIDOS = [
     ],
     "para_quem_e": "Pessoas com cabelos ressecados, opacos, com frizz ou que usam secador e chapinha com frequência e buscam um óleo finalizador compacto, leve e versátil com proteção térmica e filtro UV.",
     "para_quem_nao_e": "Quem segue rotinas capilares 100% livres de silicones (No Poo estrito) ou prefere óleos vegetais puros prensados a frio para umectação noturna intensiva."
+  },
+  {
+    "id": "B0C2RS4ZG6",
+    "asin": "B0C2RS4ZG6",
+    "titulo": "Echo Spot com Alexa (Geração mais recente) | Despertador inteligente com som vibrante | Cor Preta, com Acesso Antecipado à Alexa+",
+    "imagem": "https://m.media-amazon.com/images/I/718KFI+hBOL._AC_SL1500_.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0C2RS4ZG6?tag=mdm0c7-20",
+    "descricao": "CONHEÇA O ECHO SPOT - Um despertador inteligente com som vibrante e Alexa. Sempre pronto para te ajudar a acordar, relaxar e muito mais.. DESPERTADOR INTELIGENTE PERSONALIZÁVEL - Veja facilmente a hora, a previsão do tempo e nomes de música, controle dispositivos de casa inteligente e muito mais. Personalize o display com seu design preferido de relógio e cores divertidas.. SOM POTENTE E VIBRANTE - Curta sons com vocais nítidos e graves profundos. É só pedir para Alexa reproduzir música, podcasts e audiolivros. Veja o título do que está tocando e controle sua música também por toque.. SUA VIDA MAIS FÁCIL - Crie uma rotina de Alexa para acordar aos poucos ao som de música e com iluminação gradual. Veja rapidamente a hora, confira os lembretes ou peça para Alexa dizer a previsão do tempo.. SUA CASA MAIS CONFORTÁVEL - Controle dispositivos de casa inteligente compatíveis. É só pedir para Alexa ou tocar no display para ligar ou desligar luzes inteligentes. Crie rotinas para desligar o ar-condicionado quando você sair de casa ou acender as luzes ao pôr do sol.. DESENVOLVIDO PARA PROTEGER A SUA PRIVACIDADE - A Amazon não vende informações pessoais de clientes. O Echo Spot foi construído com várias camadas de controles de privacidade, incluindo o botão de desligar o microfone e controles no aplicativo.. DESENVOLVIDO PENSANDO NA SUSTENTABILIDADE - Esse dispositivo foi feito com 36% de materiais reciclados."
   }
 ];
