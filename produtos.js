@@ -8948,6 +8948,62 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer um único aparelho prático e gentil com a pele para manter a barba desenhada e aparar os pelos do corpo (no seco ou no banho) sem cortes nem irritação.",
     "para_quem_nao_e": "Para quem faz questão de pele completamente lisa ao toque como na navalha ou quer bateria de carga rápida com visor de porcentagem e pente único ajustável acima de 5 mm."
+  },
+  {
+    "asin": "B0GRJTCMMV",
+    "id": "umidificador-de-ar-philco-4l-difusor-de-aromas-pud04b-branco-bivolt",
+    "titulo": "Umidificador de Ar Philco 4L Difusor de Aromas PUD04B (Branco, Bivolt)",
+    "subtitulo": "Ar mais úmido e perfumado nos dias secos, com luz suave e sem complicação",
+    "categoria": "Casa & Eletro",
+    "imagem": "assets/produtos/umidificador-de-ar-philco-4l-difusor-de-aromas-pud04b-branco-bivolt.jpg",
+    "data_revisao": "2026-12-05",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem acorda com a garganta arranhando e a pele repuxada quando o ar fica seco, sobretudo no quarto. O PUD04B reúne reservatório de 4 litros, até 15 horas de funcionamento e três níveis de névoa, segundo a Philco. O principal motivo para escolher é a praticidade: painel simples, topo removível para encher e limpar, e luz de ambiente que pode ficar acesa a noite toda.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0GRJTCMMV?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela sensação de garganta arranhando e pele repuxada logo ao acordar, principalmente nos meses mais secos? Um copo d'água na cabeceira ajuda pouco, porque o ar do quarto continua ressecado a noite inteira.",
+      "O PUD04B é um umidificador em formato de gota, branco, com reservatório de 4 litros. Segundo a Philco, ele funciona até 15 horas seguidas, o que cobre a noite toda sem precisar encher de novo. O topo é removível, então colocar água e fazer a limpeza ficam bem mais rápidos.",
+      "No dia a dia, a operação é simples. Um botão giratório liga e desliga o aparelho e controla a intensidade. Segundo a Philco, são três níveis de névoa (leve, médio e intenso), e você ajusta conforme a estação. Dica de uso: comece no nível leve à noite e suba só se o ambiente continuar seco.",
+      "Quem dorme com o aparelho ligado costuma gostar da luminária integrada, que traz 7 opções de cores de luz e cria um clima aconchegante. Também há um compartimento para óleos essenciais, para usar como difusor de aromas sem danificar o aparelho, segundo a Philco.",
+      "Dois recursos de segurança ajudam no uso diário: o desligamento automático e o aviso de reservatório vazio. Assim você não deixa o aparelho funcionando sem água por engano.",
+      "Cuidados de uso: como qualquer umidificador, ele pede limpeza periódica do reservatório e troca frequente da água. Coloque-o sobre uma superfície plana e evite apontar a saída de névoa direto para móveis e objetos.",
+      "Um último cuidado: a Philco lista o modelo como bivolt e na cor branca. Confira no anúncio que a capacidade é a de 4 litros, já que alguns revendedores citam 4,2 litros para este mesmo código de produto."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "PUD04B" },
+      { "chave": "Capacidade do reservatório", "valor": "4 litros (segundo a Philco)" },
+      { "chave": "Tempo de funcionamento", "valor": "Até 15 horas (segundo a Philco)" },
+      { "chave": "Níveis de névoa", "valor": "3 (leve, médio e intenso)" },
+      { "chave": "Luminária", "valor": "7 opções de cores de luz" },
+      { "chave": "Difusor de aromas", "valor": "Sim, com compartimento para óleos essenciais" },
+      { "chave": "Controle", "valor": "Painel mecânico (botão giratório)" },
+      { "chave": "Segurança", "valor": "Desligamento automático e indicador de reservatório vazio" },
+      { "chave": "Topo", "valor": "Removível" },
+      { "chave": "Voltagem", "valor": "Bivolt" },
+      { "chave": "Cor", "valor": "Branco" },
+      { "chave": "Garantia", "valor": "360 dias (segundo a Philco)" },
+      { "chave": "Código EAN", "valor": "7891356129322" }
+    ],
+    "pontos_fortes": [
+      "Reservatório de 4 litros que, segundo a Philco, dura até 15 horas, cobrindo a noite inteira",
+      "Três níveis de névoa (leve, médio e intenso) para ajustar à estação do ano",
+      "Luminária com 7 cores de luz, que pode servir como luz de ambiente",
+      "Compartimento para óleos essenciais, para perfumar o ambiente como difusor",
+      "Topo removível, que facilita encher o reservatório e fazer a limpeza",
+      "Desligamento automático e aviso de reservatório vazio para mais segurança",
+      "Painel mecânico simples, sem menus para aprender"
+    ],
+    "pontos_atencao": [
+      "Não tem controle remoto nem programação de horário: quem quer automação precisa de outro modelo",
+      "A capacidade divulgada varia entre anúncios (4 litros pela Philco, 4,2 litros em alguns revendedores), então confira na descrição antes de comprar",
+      "Exige limpeza e troca frequente da água, como qualquer umidificador, para manter o ar saudável",
+      "A garantia de 360 dias é a informada pela Philco; confira as condições no anúncio e na embalagem"
+    ],
+    "para_quem_e": "Para quem acorda com o ar seco no quarto e quer uma solução simples, com luz suave e aroma opcional.",
+    "para_quem_nao_e": "Para quem quer controle remoto ou programação de horário, recursos que este modelo não traz."
   }
 ];
 
