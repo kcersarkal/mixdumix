@@ -2146,15 +2146,6 @@ window.PEDIDOS = [
     "para_quem_nao_e": "Crianças que já pesam 15 kg ou mais (que exigem o tamanho XXG) ou para quem busca pacotes econômicos gigantescos de mais de 60 unidades em uma única embalagem."
   },
   {
-    "id": "B0CK3Q4RTH",
-    "asin": "B0CK3Q4RTH",
-    "titulo": "Caixa de Bombons Sortidos Sonho de Valsa e Ouro Branco, 220g",
-    "imagem": "https://m.media-amazon.com/images/I/71kHOEX5UXL._AC_SL1500_.jpg",
-    "preco": 21.97,
-    "link": "https://www.amazon.com.br/dp/B0CK3Q4RTH?tag=mdm0c7-20",
-    "descricao": "Sonho de Valsa e Ouro Branco juntos em uma só caixa. Uma experiência deliciosa para todos os amantes do sabor de chocolate. Embalagem ideal para presentear ou compartilhar. Transforme pequenos momentos em lembranças especiais com sabor de chocolate. Caixa com 11 unidades sortidas de 20g"
-  },
-  {
     "id": "B07L8X97SR",
     "asin": "B07L8X97SR",
     "titulo": "Panificadora Automática Master Bread, Mondial, Preto, 700W, 220V - NPF-53",
@@ -2759,15 +2750,6 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B07WXZGMBS?tag=mdm0c7-20",
     "descricao": "Auxilia na transição da mamadeira para o copo, com bico de silicone que facilita a sucção e alças para maior independência do bebê. Design cilíndrico minimalista na cor rosa, com capacidade de 200 ml, ideal para as maÁzinhas dos bebês segurarem com facilidade. Design lúdico infantil com alças ergonômicas que estimulam a autonomia do bebê durante a alimentação, dispensando o uso de baterias"
-  },
-  {
-    "id": "B07FB13QKK",
-    "asin": "B07FB13QKK",
-    "titulo": "Bitufo Gel Dental Cocoricó Com Flúor Sabor Tutti Frutti 90 G",
-    "imagem": "https://m.media-amazon.com/images/I/71V0F5UodOL._AC_SL1500_.jpg",
-    "preco": null,
-    "link": "https://www.amazon.com.br/dp/B07FB13QKK?tag=mdm0c7-20",
-    "descricao": "Uso infantil. Proteção anticáries, com flúor. Com extratos vegetais de camomila, calêndula e melissa. Sem adição de: parabenos, triclosan, corantes. Clinicamente testado. Sabor tutti frutti"
   },
   {
     "id": "B0FH7LY3R4",
