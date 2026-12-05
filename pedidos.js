@@ -2768,5 +2768,14 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B07FB13QKK?tag=mdm0c7-20",
     "descricao": "Uso infantil. Prote├º├úo antic├íries, com fl├║or. Com extratos vegetais de camomila, cal├¬ndula e melissa. Sem adi├º├úo de: parabenos, triclosan, corantes. Clinicamente testado. Sabor tutti frutti"
+  },
+  {
+    "id": "B0FH7LY3R4",
+    "asin": "B0FH7LY3R4",
+    "titulo": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com Alexa, Siri e Google",
+    "imagem": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1500_.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0FH7LY3R4?tag=mdm0c7-20",
+    "descricao": "Streaming simplificado: com a plataforma de streaming para TV nº 1 dos Estados Unidos*, é fácil e divertido descobrir apps populares, além de milhares de filmes, séries, esportes e TV ao vivo. *Baseado em horas de streaming—Hypothesis Group. Transforme sua TV em uma Smart TV de verdade com o Roku Streaming Stick.. O design compacto do Roku Streaming Stick não bloqueia as entradas HDMI vizinhas e pode ser alimentado pela porta USB da sua TV. Ele se conecta diretamente à parte de trás da sua TV e fica super discreto. Sem tomada, sem cabos extras, sem bagunça.. Chega de usar vários controles remotos: ligue a TV, ajuste o volume e controle o dispositivo Roku com um controle remoto. Use a voz para pesquisar rápido, assistir ao seu conteúdo favorito e muito mais.. Leve sua TV favorita com você: com o design portátil desse dispositivo de streaming, você pode levar sua TV na mala quando estiver viajando, sem precisar fazer login no dispositivo de outra pessoa.. Todos os principais apps: você não vai mais precisar perguntar “Onde está passando?\". Agora todos os principais apps estão em um só lugar, para que você possa sempre fazer streaming dos seus programas de TV, filmes favoritos e muito mais.. Fácil de usar: comece imediatamente com uma tela inicial que dá acesso ao que você quer assistir de forma rápida.. TV ao vivo gratuita de verdade: aproveite dezenas de canais com notícias ao vivo, esportes, dramas e muito mais - tudo isso totalmente de graça.. Configuração rápida e fácil: basta ligar seu dispositivo, conectar-se à internet e mergulhar em um mundo de streaming."
   }
 ];
