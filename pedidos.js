@@ -1908,15 +1908,6 @@ window.PEDIDOS = [
     "para_quem_nao_e": "Para famílias grandes que usam travessas grandes ou querem funções como grill e convecção."
   },
   {
-    "id": "B0FXGC7WX4",
-    "asin": "B0FXGC7WX4",
-    "titulo": "Smartwatch,Relógio Inteligente Militar Masculino,My Watch de Chamadas Bluetooth,Bateria de 100 dias,Lanterna, Rastreamento de passos,Esportes ao ar Livre Smart Watch(Preto)",
-    "imagem": "https://m.media-amazon.com/images/I/71anqMI4fLL._AC_SL1500_.jpg",
-    "preco": null,
-    "link": "https://www.amazon.com.br/dp/B0FXGC7WX4?tag=mdm0c7-20",
-    "descricao": "👍【Durabilidade de nível militar e design requintado】A estrutura do relógio inteligente militar para homens é feita de material especial de liga de alumínio, o que aumenta sua forte durabilidade e resistência a quedas. incluindo temperaturas extremas, baixa pressão, resistência a poeira e quedas, e pode lidar facilmente com condições ambientais adversas, tornando-o um companheiro perfeito para aventuras ao ar livre.. 👍【Lanterna LED de emergência e bússola】Smartwatch tático masculino está equipado com uma lanterna LED (alcance de iluminação de até 6-10 m) e oferece dois modos de iluminação: iluminação constante e modos SOS, adequados para seu uso diário ou de emergência. Também equipado com um dispositivo de bússola, resistente magneticamente, projetado para entusiastas de atividades ao ar livre, não precisa se preocupar em se perder. Seja dia ou noite, ele pode guiá-lo na direção certa e é um bom ajudante para atividades ao ar livre!. 👍【100 dias + bateria de longa duração】O relógio inteligente possui uma bateria de alta capacidade de 900mAh integrada e a vida útil da bateria é 5 vezes maior que a dos smartwatches tradicionais. Oferece um algoritmo inteligente de economia de energia para minimizar o consumo de energia normal. de uso, a vida útil da bateria é de até 30 dias. No modo de espera, a vida útil da bateria é de até 100 dias. Diga adeus à carga frequente, não há mais necessidade de levar muitos cabos para viagens longas.. 👍【Atender/fazer chamadas e assistente de voz AI】O relógio inteligente IOWODO vem com alto-falantes estéreo HiFi e microfone integrados. Uma vez conectado ao Bluetooth, você pode atender ou fazer chamadas diretamente através do smartwatch. garantindo que você fique conectado com familiares e amigos a qualquer hora e em qualquer lugar Receba notificações em tempo real no smartwatch para chamadas ou mensagens recebidas (WhatsApp, Facebook, Instagram, etc.). Fale com o assistente de voz AI para obter ajuda rápida, como. previsão do tempo, fazer chamadas, definir alarmes, etc.. 👍【Mais de 100 modos esportivos】Suporta mais de 100 modos esportivos, este rastreador de fitness oferece suporte para corrida, ciclismo, caminhada, escalada, ioga, esqui, futebol e muito mais. , e se conecta ao GPS do seu telefone para registrar todas as suas rotas de treinamento e condicionamento físico usando o aplicativo &#34;GloryFitPro&#34; para se motivar ainda mais para completar seu plano de exercícios. É um dispositivo à prova d&#39;água IP68 que pode atender às suas necessidades diárias. para sauna, água quente, natação, mergulho]. 👍【Tela ultra grande de 2,01&#34; e mostradores de relógio DIY】O relógio de fitness masculino está equipado com uma grande tela colorida HD de 2,01 polegadas, oferece qualidade de imagem excepcional e sensibilidade ao toque altamente responsiva. Brilho máximo de 1000nits, oferece melhor legibilidade mes"
-  },
-  {
     "id": "B0F9Z3D8TZ",
     "asin": "B0F9Z3D8TZ",
     "titulo": "KIT SHAMPOO V-FLOC CERA TOK FINAL REVITALIZADOR INTENSE 240ML VONIXX PRETINHO VINTEX",
@@ -2723,59 +2714,5 @@ window.PEDIDOS = [
     ],
     "para_quem_e": "Pessoas com cabelos ressecados, opacos, com frizz ou que usam secador e chapinha com frequência e buscam um óleo finalizador compacto, leve e versátil com proteção térmica e filtro UV.",
     "para_quem_nao_e": "Quem segue rotinas capilares 100% livres de silicones (No Poo estrito) ou prefere óleos vegetais puros prensados a frio para umectação noturna intensiva."
-  },
-  {
-    "id": "B0C2RS4ZG6",
-    "asin": "B0C2RS4ZG6",
-    "titulo": "Echo Spot com Alexa (Geração mais recente) | Despertador inteligente com som vibrante | Cor Preta, com Acesso Antecipado à Alexa+",
-    "imagem": "https://m.media-amazon.com/images/I/718KFI+hBOL._AC_SL1500_.jpg",
-    "preco": null,
-    "link": "https://www.amazon.com.br/dp/B0C2RS4ZG6?tag=mdm0c7-20",
-    "descricao": "CONHEÇA O ECHO SPOT - Um despertador inteligente com som vibrante e Alexa. Sempre pronto para te ajudar a acordar, relaxar e muito mais.. DESPERTADOR INTELIGENTE PERSONALIZÁVEL - Veja facilmente a hora, a previsão do tempo e nomes de música, controle dispositivos de casa inteligente e muito mais. Personalize o display com seu design preferido de relógio e cores divertidas.. SOM POTENTE E VIBRANTE - Curta sons com vocais nítidos e graves profundos. É só pedir para Alexa reproduzir música, podcasts e audiolivros. Veja o título do que está tocando e controle sua música também por toque.. SUA VIDA MAIS FÁCIL - Crie uma rotina de Alexa para acordar aos poucos ao som de música e com iluminação gradual. Veja rapidamente a hora, confira os lembretes ou peça para Alexa dizer a previsão do tempo.. SUA CASA MAIS CONFORTÁVEL - Controle dispositivos de casa inteligente compatíveis. É só pedir para Alexa ou tocar no display para ligar ou desligar luzes inteligentes. Crie rotinas para desligar o ar-condicionado quando você sair de casa ou acender as luzes ao pôr do sol.. DESENVOLVIDO PARA PROTEGER A SUA PRIVACIDADE - A Amazon não vende informações pessoais de clientes. O Echo Spot foi construído com várias camadas de controles de privacidade, incluindo o botão de desligar o microfone e controles no aplicativo.. DESENVOLVIDO PENSANDO NA SUSTENTABILIDADE - Esse dispositivo foi feito com 36% de materiais reciclados."
-  },
-  {
-    "id": "B08N2BR984",
-    "asin": "B08N2BR984",
-    "titulo": "Escova de Dente Infantil Bitufo Cocoricó Primeiro Dentinho",
-    "imagem": "https://m.media-amazon.com/images/I/61cf2cJdzhL._AC_SL1500_.jpg",
-    "preco": null,
-    "link": "https://www.amazon.com.br/dp/B08N2BR984?tag=mdm0c7-20",
-    "descricao": "Cabeça pequena. Cerdas ultramacias. Acabamento arredondado para delicada boca do bebê"
-  },
-  {
-    "id": "B07WXZGMBS",
-    "asin": "B07WXZGMBS",
-    "titulo": "Copo de Treinamento com Alça Buba, Rosa",
-    "imagem": "https://m.media-amazon.com/images/I/51JytQ-zBPL._AC_SL1000_.jpg",
-    "preco": null,
-    "link": "https://www.amazon.com.br/dp/B07WXZGMBS?tag=mdm0c7-20",
-    "descricao": "Auxilia na transição da mamadeira para o copo, com bico de silicone que facilita a sucção e alças para maior independência do bebê. Design cilíndrico minimalista na cor rosa, com capacidade de 200 ml, ideal para as maÁzinhas dos bebês segurarem com facilidade. Design lúdico infantil com alças ergonômicas que estimulam a autonomia do bebê durante a alimentação, dispensando o uso de baterias"
-  },
-  {
-    "id": "B0FH7LY3R4",
-    "asin": "B0FH7LY3R4",
-    "titulo": "Roku Streaming Stick HD 2025 | Dispositivo de streaming para TV HD/FHD com controle remoto por comando de voz compatível com Alexa, Siri e Google",
-    "imagem": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1500_.jpg",
-    "preco": null,
-    "link": "https://www.amazon.com.br/dp/B0FH7LY3R4?tag=mdm0c7-20",
-    "descricao": "Streaming simplificado: com a plataforma de streaming para TV nº 1 dos Estados Unidos*, é fácil e divertido descobrir apps populares, além de milhares de filmes, séries, esportes e TV ao vivo. *Baseado em horas de streaming—Hypothesis Group. Transforme sua TV em uma Smart TV de verdade com o Roku Streaming Stick.. O design compacto do Roku Streaming Stick não bloqueia as entradas HDMI vizinhas e pode ser alimentado pela porta USB da sua TV. Ele se conecta diretamente à parte de trás da sua TV e fica super discreto. Sem tomada, sem cabos extras, sem bagunça.. Chega de usar vários controles remotos: ligue a TV, ajuste o volume e controle o dispositivo Roku com um controle remoto. Use a voz para pesquisar rápido, assistir ao seu conteúdo favorito e muito mais.. Leve sua TV favorita com você: com o design portátil desse dispositivo de streaming, você pode levar sua TV na mala quando estiver viajando, sem precisar fazer login no dispositivo de outra pessoa.. Todos os principais apps: você não vai mais precisar perguntar “Onde está passando?\". Agora todos os principais apps estão em um só lugar, para que você possa sempre fazer streaming dos seus programas de TV, filmes favoritos e muito mais.. Fácil de usar: comece imediatamente com uma tela inicial que dá acesso ao que você quer assistir de forma rápida.. TV ao vivo gratuita de verdade: aproveite dezenas de canais com notícias ao vivo, esportes, dramas e muito mais - tudo isso totalmente de graça.. Configuração rápida e fácil: basta ligar seu dispositivo, conectar-se à internet e mergulhar em um mundo de streaming."
-  },
-  {
-    "id": "B0FNY5CGX3",
-    "asin": "B0FNY5CGX3",
-    "titulo": "Hisense Smart TV FHD 43\" Polegadas 43A4NV",
-    "imagem": "https://m.media-amazon.com/images/I/71nArbp2QfL._AC_SL1500_.jpg",
-    "preco": null,
-    "link": "https://www.amazon.com.br/dp/B0FNY5CGX3?tag=mdm0c7-20",
-    "descricao": "[FHD] Desfrute dos visuais claros, consistentes e nítidos que as telas FHD têm para oferecer. Com nuances de cores vibrantes e amplos ângulos de visão tornam a visualização diária um prazer consistente.. [DTS] Com o DTS, você pode vivenciar uma imersão total em áudio sem depender de alto-falantes externos. O DTS utiliza processamento de som digital para criar imersão em qualquer espaço e simula som verdadeiramente omnidirecional, incluindo canais \"traseiros\" e \"de altura\", apenas com os alto-falantes integrados da TV. Isso transforma sua experiência de filmes, música e jogos, proporcionando um som realista vindo de cima, dos lado e de trás de você.. [AI Sports Mode] Entre na arena com o AI Sports Mode, onde cada lâmina de grama, cada gota de suor, cada som da bola, cada nota na voz do comentarista e cada aplauso da multidão – tudo ganha vida com uma clareza surpreendente.. [Share To TV] O Compartilhamento de TV da Hisense eleva sua experiência interativa. Espelhe perfeitamente seus dispositivos, compartilhe conteúdo e transmita a tela do seu dispositivo para desfrutar de vídeos, fotos e jogos em uma tela maior, ou toque para compartilhar instantaneamente sua mídia para que todos possam aproveitar. Por que seu conteúdo merece o grande palco.. [VIDAA] Bem-vindo ao futuro da TV! Nosso sistema operacional de última geração unifica perfeitamente seu conteúdo internacional e local favorito, adaptado às suas preferências únicas e fáceis de encontrar. Mergulhe em um mundo de entretenimento sem fim, com programas e filmes de sucesso e muito mais, tudo personalizado e convenientemente acessível. Atualize sua experiência de visualização hoje e assuma o controle de suas opções de entretenimento."
-  },
-  {
-    "id": "B0CP6CJ8JG",
-    "asin": "B0CP6CJ8JG",
-    "titulo": "Apple iPhone 15 (256 GB) — Preto",
-    "imagem": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
-    "preco": null,
-    "link": "https://www.amazon.com.br/dp/B0CP6CJ8JG?tag=mdm0c7-20",
-    "descricao": "A DYNAMIC ISLAND CHEGA AO IPHONE 15 — A Dynamic Island mostra alertas e Atividades ao Vivo para você não perder nenhuma informação enquanto faz outras coisas. Você pode acompanhar sua próxima corrida, saber quem está ligando, confirmar as informações do seu voo e muito mais.. DESIGN INOVADOR — O iPhone 15 tem vidro resistente colorido por infusão e design em alumínio. Ele aguenta o tranco contra respingos, água e poeira. A parte da frente em Ceramic Shield é mais resistente que qualquer vidro de smartphone. E a tela Super Retina XDR de 6,1 pol. é até duas vezes mais visível sob o sol em comparação com o iPhone 14.. CÂMERA GRANDE-ANGULAR DE 48 MP COM TELEOBJETIVA DE 2X — A câmera grande-angular de 48 MP fotografa em altíssima resolução. Assim, fica ainda mais fácil fazer fotos com detalhes incríveis. A teleobjetiva de 2x com qualidade óptica ajuda no enquadramento do close perfeito.. O FUTURO CHEGOU AOS RETRATOS — Faça retratos com mais detalhes e intensidade de cores. É só tocar para mudar o foco de uma pessoa para outra, mesmo depois do clique.. PODEROSO CHIP A16 BIONIC — O chip ultrarrápido possibilita recursos avançados, como a fotografia computacional, as transições fluidas da Dynamic Island e o Isolamento de Voz para ligações. E o A16 Bionic tem eficiência de sobra para que a bateria dure o dia todo.. Este iPhone é compatível com eSIM. Entre em contato com a sua operadora para saber como ativar."
   }
 ];
