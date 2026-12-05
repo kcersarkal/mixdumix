@@ -2741,5 +2741,32 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0C2RS4ZG6?tag=mdm0c7-20",
     "descricao": "CONHEÇA O ECHO SPOT - Um despertador inteligente com som vibrante e Alexa. Sempre pronto para te ajudar a acordar, relaxar e muito mais.. DESPERTADOR INTELIGENTE PERSONALIZÁVEL - Veja facilmente a hora, a previsão do tempo e nomes de música, controle dispositivos de casa inteligente e muito mais. Personalize o display com seu design preferido de relógio e cores divertidas.. SOM POTENTE E VIBRANTE - Curta sons com vocais nítidos e graves profundos. É só pedir para Alexa reproduzir música, podcasts e audiolivros. Veja o título do que está tocando e controle sua música também por toque.. SUA VIDA MAIS FÁCIL - Crie uma rotina de Alexa para acordar aos poucos ao som de música e com iluminação gradual. Veja rapidamente a hora, confira os lembretes ou peça para Alexa dizer a previsão do tempo.. SUA CASA MAIS CONFORTÁVEL - Controle dispositivos de casa inteligente compatíveis. É só pedir para Alexa ou tocar no display para ligar ou desligar luzes inteligentes. Crie rotinas para desligar o ar-condicionado quando você sair de casa ou acender as luzes ao pôr do sol.. DESENVOLVIDO PARA PROTEGER A SUA PRIVACIDADE - A Amazon não vende informações pessoais de clientes. O Echo Spot foi construído com várias camadas de controles de privacidade, incluindo o botão de desligar o microfone e controles no aplicativo.. DESENVOLVIDO PENSANDO NA SUSTENTABILIDADE - Esse dispositivo foi feito com 36% de materiais reciclados."
+  },
+  {
+    "id": "B08N2BR984",
+    "asin": "B08N2BR984",
+    "titulo": "Escova de Dente Infantil Bitufo Cocoric├│ Primeiro Dentinho",
+    "imagem": "https://m.media-amazon.com/images/I/61cf2cJdzhL._AC_SL1500_.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B08N2BR984?tag=mdm0c7-20",
+    "descricao": "Cabe├ºa pequena. Cerdas ultramacias. Acabamento arredondado para delicada boca do beb├¬"
+  },
+  {
+    "id": "B07WXZGMBS",
+    "asin": "B07WXZGMBS",
+    "titulo": "Copo de Treinamento com Al├ºa Buba, Rosa",
+    "imagem": "https://m.media-amazon.com/images/I/51JytQ-zBPL._AC_SL1000_.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B07WXZGMBS?tag=mdm0c7-20",
+    "descricao": "Auxilia na transi├º├úo da mamadeira para o copo, com bico de silicone que facilita a suc├º├úo e al├ºas para maior independ├¬ncia do beb├¬. Design cil├¡ndrico minimalista na cor rosa, com capacidade de 200 ml, ideal para as ma├Ázinhas dos beb├¬s segurarem com facilidade. Design l├║dico infantil com al├ºas ergon├┤micas que estimulam a autonomia do beb├¬ durante a alimenta├º├úo, dispensando o uso de baterias"
+  },
+  {
+    "id": "B07FB13QKK",
+    "asin": "B07FB13QKK",
+    "titulo": "Bitufo Gel Dental Cocoric├│ Com Fl├║or Sabor Tutti Frutti 90 G",
+    "imagem": "https://m.media-amazon.com/images/I/71V0F5UodOL._AC_SL1500_.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B07FB13QKK?tag=mdm0c7-20",
+    "descricao": "Uso infantil. Prote├º├úo antic├íries, com fl├║or. Com extratos vegetais de camomila, cal├¬ndula e melissa. Sem adi├º├úo de: parabenos, triclosan, corantes. Clinicamente testado. Sabor tutti frutti"
   }
 ];
