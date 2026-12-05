@@ -2745,29 +2745,29 @@ window.PEDIDOS = [
   {
     "id": "B08N2BR984",
     "asin": "B08N2BR984",
-    "titulo": "Escova de Dente Infantil Bitufo Cocoric├│ Primeiro Dentinho",
+    "titulo": "Escova de Dente Infantil Bitufo Cocoricó Primeiro Dentinho",
     "imagem": "https://m.media-amazon.com/images/I/61cf2cJdzhL._AC_SL1500_.jpg",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B08N2BR984?tag=mdm0c7-20",
-    "descricao": "Cabe├ºa pequena. Cerdas ultramacias. Acabamento arredondado para delicada boca do beb├¬"
+    "descricao": "Cabeça pequena. Cerdas ultramacias. Acabamento arredondado para delicada boca do bebê"
   },
   {
     "id": "B07WXZGMBS",
     "asin": "B07WXZGMBS",
-    "titulo": "Copo de Treinamento com Al├ºa Buba, Rosa",
+    "titulo": "Copo de Treinamento com Alça Buba, Rosa",
     "imagem": "https://m.media-amazon.com/images/I/51JytQ-zBPL._AC_SL1000_.jpg",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B07WXZGMBS?tag=mdm0c7-20",
-    "descricao": "Auxilia na transi├º├úo da mamadeira para o copo, com bico de silicone que facilita a suc├º├úo e al├ºas para maior independ├¬ncia do beb├¬. Design cil├¡ndrico minimalista na cor rosa, com capacidade de 200 ml, ideal para as ma├Ázinhas dos beb├¬s segurarem com facilidade. Design l├║dico infantil com al├ºas ergon├┤micas que estimulam a autonomia do beb├¬ durante a alimenta├º├úo, dispensando o uso de baterias"
+    "descricao": "Auxilia na transição da mamadeira para o copo, com bico de silicone que facilita a sucção e alças para maior independência do bebê. Design cilíndrico minimalista na cor rosa, com capacidade de 200 ml, ideal para as maÁzinhas dos bebês segurarem com facilidade. Design lúdico infantil com alças ergonômicas que estimulam a autonomia do bebê durante a alimentação, dispensando o uso de baterias"
   },
   {
     "id": "B07FB13QKK",
     "asin": "B07FB13QKK",
-    "titulo": "Bitufo Gel Dental Cocoric├│ Com Fl├║or Sabor Tutti Frutti 90 G",
+    "titulo": "Bitufo Gel Dental Cocoricó Com Flúor Sabor Tutti Frutti 90 G",
     "imagem": "https://m.media-amazon.com/images/I/71V0F5UodOL._AC_SL1500_.jpg",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B07FB13QKK?tag=mdm0c7-20",
-    "descricao": "Uso infantil. Prote├º├úo antic├íries, com fl├║or. Com extratos vegetais de camomila, cal├¬ndula e melissa. Sem adi├º├úo de: parabenos, triclosan, corantes. Clinicamente testado. Sabor tutti frutti"
+    "descricao": "Uso infantil. Proteção anticáries, com flúor. Com extratos vegetais de camomila, calêndula e melissa. Sem adição de: parabenos, triclosan, corantes. Clinicamente testado. Sabor tutti frutti"
   },
   {
     "id": "B0FH7LY3R4",
