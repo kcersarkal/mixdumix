@@ -9053,6 +9053,60 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem faz bolos, massas e merengues com frequência e quer uma batedeira com tigela grande.",
     "para_quem_nao_e": "Para quem prepara pães com massa muito firme todos os dias, ou quer uma tigela de inox."
+  },
+  {
+    "asin": "B0DY2W199X",
+    "id": "air-fryer-philips-walita-serie-3000-na341-7-2l-110v",
+    "titulo": "Air Fryer Philips Walita Série 3000 XL 7,2L Digital com Visor (Preta, 1800 W, 110V, NA341/00)",
+    "subtitulo": "A air fryer grande que deixa você ver o ponto da comida sem abrir o cesto",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/air-fryer-philips-walita-serie-3000-na341-7-2l-110v.jpg",
+    "data_revisao": "2026-12-06",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "A Philips Walita Série 3000 XL é uma air fryer de 7,2 litros para quem cozinha em quantidade e quer acompanhar o preparo sem abrir o cesto. Segundo a Philips, o aparelho tem 16 funções e a cesta separa a gordura liberada no preparo. O principal motivo para escolher é a combinação de capacidade e janela de visualização, desde que a bancada comporte o tamanho do aparelho.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0DY2W199X?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela fritura de fim de semana que deixa a cozinha com cheiro de óleo por horas e ainda faz a família esperar pela segunda ou terceira leva? Quando a conta é para muita gente, uma air fryer pequena vira um vai e vem sem fim de cestos.",
+      "A Série 3000 XL tem 7,2 litros de capacidade total, com cerca de 4,7 litros úteis no cesto, segundo a ficha técnica da Philips. O diferencial que se vê no dia a dia é a janela de visualização com luz interna: você checa o ponto da comida sem abrir o aparelho, e isso evita perder calor a cada olhadinha.",
+      "O painel digital traz funções predefinidas para batatas, carnes, peixes, café da manhã e outros preparos. A Philips fala em 16 funções no total, e o aparelho avisa quando é hora de abrir o cesto para mexer ou virar a comida, um aviso que pode ser desligado. Dica de uso: para batatas, mexa na metade do tempo para dourar de todos os lados.",
+      "Segundo a Philips, a tecnologia RapidAir Plus faz o ar quente circular ao redor do alimento, e a marca diz que a fritadeira pode reduzir até 90% da gordura em relação à fritura tradicional. Na análise publicada pelo TechTudo, o cozimento ficou uniforme, mesmo nos pontos mais afastados do centro do cesto, e o funcionamento foi silencioso.",
+      "Na limpeza, a cesta e a grade são removíveis e, segundo a Philips, as peças podem ir à lava-louças. O TechTudo relatou que bastou uma esponja macia com água e sabão para deixar tudo limpo, inclusive depois de peixe. Vale planejar o espaço: o aparelho pesa 5,9 kg, ocupa boa parte da bancada e tem saída de ar na traseira, então pede uma área aberta e uma tomada de fácil acesso.",
+      "Um último cuidado: este ASIN é a versão de 110V, com 1800 W de potência. Existe uma versão de 220V do mesmo modelo, com 2000 W, então confira a voltagem no anúncio antes de finalizar a compra."
+    ],
+    "especificacoes": [
+      { "chave": "Capacidade total", "valor": "7,2 L" },
+      { "chave": "Capacidade útil", "valor": "4,7 L" },
+      { "chave": "Potência", "valor": "1800 W (110V), segundo a Philips" },
+      { "chave": "Voltagem", "valor": "110 V" },
+      { "chave": "Temperatura", "valor": "40 °C a 200 °C" },
+      { "chave": "Funções", "valor": "16 funções, segundo a Philips" },
+      { "chave": "Visor", "valor": "Janela de visualização com luz interna" },
+      { "chave": "Dimensões (A x L x P)", "valor": "30,3 x 33,3 x 45,3 cm" },
+      { "chave": "Peso", "valor": "5,9 kg" },
+      { "chave": "Cor", "valor": "Preta" },
+      { "chave": "Comprimento do fio", "valor": "100 cm" },
+      { "chave": "Garantia", "valor": "2 anos, segundo a Philips" }
+    ],
+    "pontos_fortes": [
+      "Janela de visualização com luz interna, para acompanhar o preparo sem abrir o cesto",
+      "Capacidade de 7,2 L, pensada para famílias e porções maiores, segundo a Philips",
+      "Painel digital com funções predefinidas, que facilitam o dia a dia",
+      "Aviso para mexer ou virar a comida, que pode ser desligado, segundo o TechTudo",
+      "Cesta e grade removíveis, com peças que podem ir à lava-louças, segundo a Philips",
+      "Funcionamento silencioso, com bipe discreto, segundo o TechTudo",
+      "Garantia de 2 anos, segundo a Philips"
+    ],
+    "pontos_atencao": [
+      "Ocupa bastante bancada, e o TechTudo não recomenda o modelo para cozinhas pequenas",
+      "Pesa 5,9 kg, o que dificulta mudar o aparelho de lugar com frequência",
+      "A saída de ar fica na traseira e pede uma área aberta ao redor",
+      "O aplicativo HomeID foi considerado pouco útil no teste do TechTudo"
+    ],
+    "para_quem_e": "Para quem cozinha para a família ou prepara porções maiores e quer acompanhar o preparo pela janela.",
+    "para_quem_nao_e": "Para quem tem pouco espaço na bancada ou procura um modelo compacto e leve."
   }
 ];
 
