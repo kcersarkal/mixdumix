@@ -9003,7 +9003,56 @@ window.PRODUTOS_INFORMATIVOS = [
       "A garantia de 360 dias é a informada pela Philco; confira as condições no anúncio e na embalagem"
     ],
     "para_quem_e": "Para quem acorda com o ar seco no quarto e quer uma solução simples, com luz suave e aroma opcional.",
-    "para_quem_nao_e": "Para quem quer controle remoto ou programação de horário, recursos que este modelo não traz."
+      "para_quem_nao_e": "Para quem quer controle remoto ou programação de horário, recursos que este modelo não traz."
+  },
+  {
+    "asin": "B0C95838XT",
+    "id": "batedeira-philco-paris-duo-mixer-turbo-500w-4l-127v",
+    "titulo": "Batedeira Philco Paris Duo Mixer Turbo 4L 500W (Preta, 127V)",
+    "subtitulo": "Bolos, massas e claras em neve com 500 W de potência, e ainda dá para usar sem a base",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/batedeira-philco-paris-duo-mixer-turbo-500w-4l-127v.jpg",
+    "data_revisao": "2026-12-06",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Para quem faz bolo, massa e merengue em casa com frequência e quer uma batedeira com tigela de 4 litros e potência suficiente para o dia a dia. Segundo a Philco, o uso portátil e a tigela que vai ao freezer, ao micro-ondas e ao banho-maria são os diferenciais que mais pesam na escolha.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0C95838XT?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela receita de bolo que pede dez minutos batendo a massa à mão e, mesmo assim, fica com grumos? Ou o merengue que nunca chega no ponto? Uma batedeira com boa potência e tigela grande resolve boa parte desse trabalho.",
+      "A Paris Duo Mixer Turbo da Philco tem 500 W de potência e uma tigela de 4 litros. Segundo a Philco, isso permite preparar receitas em quantidade sem precisar dividir a massa em duas tigelas. Dá para bater um bolo de família ou um lote de brigadeiro com folga.",
+      "No dia a dia, você escolhe uma das 4 velocidades e aperta o botão turbo quando a massa engrossa. Para claras em neve e chantilly, o batedor de arame é o que você usa. Para massas mais firmes, o batedor de pá é o mais indicado. São dois pares de batedores incluídos, um para cada tipo de preparo.",
+      "Um detalhe que ajuda na limpeza: a unidade motora sai da base e vira batedeira de mão, então você pode bater a massa direto na panela ou no recipiente que quiser. Segundo a Philco, o botão ejetor retira os batedores sem sujar as mãos.",
+      "A tigela é de plástico. Segundo a Philco, ela pode ir ao freezer, ao micro-ondas e ao banho-maria, o que é útil para preparar um creme e levá-lo para gelar sem trocar de recipiente. Ainda assim, evite bater massas muito pesadas por longos períodos, para não forçar o motor.",
+      "Um último cuidado: confirme que o anúncio é da versão 127V, que é a voltagem deste ASIN. Há uma versão 220V do mesmo modelo, e conferir a voltagem antes de comprar evita dor de cabeça na tomada."
+    ],
+    "especificacoes": [
+      { "chave": "Potência", "valor": "500 W" },
+      { "chave": "Capacidade da tigela", "valor": "4 litros (plástica)" },
+      { "chave": "Velocidades", "valor": "4 + função turbo" },
+      { "chave": "Batedores", "valor": "2 pares (massas leves e claras em neve)" },
+      { "chave": "Uso portátil", "valor": "Sim, a unidade motora sai da base" },
+      { "chave": "Voltagem", "valor": "127 V" },
+      { "chave": "Cor", "valor": "Preta" },
+      { "chave": "Garantia", "valor": "360 dias, segundo a Philco" }
+    ],
+    "pontos_fortes": [
+      "Tigela de 4 litros, boa para receitas em quantidade",
+      "500 W de potência para massas e claras, segundo a Philco",
+      "Quatro velocidades mais turbo, para ajustar a batida à receita",
+      "Uso portátil: a unidade motora sai da base",
+      "Dois pares de batedores incluídos, um para massas e outro para claras",
+      "Botão ejetor dos batedores, para tirar sem sujar as mãos, segundo a Philco",
+      "Tigela que vai ao freezer, micro-ondas e banho-maria, segundo a Philco"
+    ],
+    "pontos_atencao": [
+      "A tigela é de plástico, não de inox: vale cuidar para não riscar nem esquentar demais",
+      "Massas muito pesadas, como pão, exigem paciência e intervalos para não forçar o motor",
+      "A garantia de 360 dias é a informada pela Philco; confira as condições no anúncio e na embalagem"
+    ],
+    "para_quem_e": "Para quem faz bolos, massas e merengues com frequência e quer uma batedeira com tigela grande.",
+    "para_quem_nao_e": "Para quem prepara pães com massa muito firme todos os dias, ou quer uma tigela de inox."
   }
 ];
 
