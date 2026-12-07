@@ -9107,6 +9107,60 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem cozinha para a família ou prepara porções maiores e quer acompanhar o preparo pela janela.",
     "para_quem_nao_e": "Para quem tem pouco espaço na bancada ou procura um modelo compacto e leve."
+  },
+  {
+    "asin": "B0F6D9P7WQ",
+    "id": "fritadeira-elgin-quad-fry-42l-1400w-110v",
+    "titulo": "Fritadeira Elétrica Air Fryer Elgin Quad Fry 4,2 L, 1400W (Preta, 110V)",
+    "subtitulo": "Cuba quadrada, timer de 60 minutos e pouco barulho: o que a Quad Fry da Elgin faz bem no dia a dia",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/fritadeira-elgin-quad-fry-42l-1400w-110v.jpg",
+    "data_revisao": "2026-12-07",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Uma fritadeira sem óleo de 4,2 L da Elgin, com cuba quadrada que aproveita melhor o espaço interno. Serve bem para quem cozinha para uma ou duas pessoas e quer um aparelho compacto. Se a bancada for apertada ou você preferir botões mais firmes, vale comparar com outros modelos da faixa de preço.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0F6D9P7WQ?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela batata que você queria crocante, mas que sempre sai murcha no forno ou encharcada de óleo na frigideira? Quem quer comer algo frito de vez em quando, sem sujar a cozinha inteira, sente essa diferença logo na primeira vez.",
+      "A Quad Fry tenta resolver isso com a tecnologia Air Circuit 360º, que faz o ar quente circular em espiral dentro da cuba. Segundo a Elgin, o aparelho frita com pouquíssimo ou nenhum óleo, e a marca fala em redução de até 80% da gordura em relação à fritura tradicional.",
+      "No dia a dia, a cuba quadrada cabe melhor em bancada pequena e facilita o encaixe dos alimentos. O timer vai até 60 minutos e tem aviso sonoro, e a temperatura pode ser ajustada entre 80 °C e 200 °C. Como a máquina desliga sozinha no fim do tempo, você pode fazer outra coisa enquanto a comida termina.",
+      "Uma dica de uso: vire as batatas ou o que estiver fritando na metade do tempo. Assim o lado de baixo também fica crocante. No teste de batata in natura publicado pelo TechTudo, o resultado foi macio por dentro e crocante por fora, e a reviewer relatou que o aparelho funciona com pouco ruído.",
+      "Para limpar, a Elgin fala em revestimento antiaderente Black Resist em tripla camada e grelha removível. No teste do TechTudo, a gordura saiu com molho em água morna com detergente neutro e uma esponja macia. Vale cuidar das borrachas de proteção da grelha, que podem soltar com facilidade.",
+      "Um último cuidado: a voltagem. Esta página da Amazon indica 110V, mas a Elgin vende o mesmo modelo também em 220V, e os anúncios variam. Antes de comprar, confira no anúncio se a voltagem é a mesma da sua tomada."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "Quad Fry (código AFG42, segundo o anúncio)" },
+      { "chave": "Capacidade", "valor": "4,2 litros" },
+      { "chave": "Potência", "valor": "1400 W, segundo a Elgin" },
+      { "chave": "Faixa de temperatura", "valor": "80 °C a 200 °C" },
+      { "chave": "Timer", "valor": "Até 60 minutos, com aviso sonoro" },
+      { "chave": "Desligamento automático", "valor": "Sim" },
+      { "chave": "Cuba", "valor": "Quadrada, com grelha removível" },
+      { "chave": "Revestimento", "valor": "Antiaderente Black Resist, em tripla camada" },
+      { "chave": "Dimensões", "valor": "23,8 x 35,8 x 29,6 cm, segundo o anúncio" },
+      { "chave": "Peso", "valor": "3,3 kg, segundo o TechTudo" },
+      { "chave": "Garantia", "valor": "12 meses, segundo a Elgin" },
+      { "chave": "Voltagem desta versão", "valor": "110V" }
+    ],
+    "pontos_fortes": [
+      "Cuba quadrada, que aproveita melhor o espaço interno e cabe em bancadas menores",
+      "Tecnologia Air Circuit 360º, com circulação de ar quente para fritar com pouco óleo, segundo a Elgin",
+      "Timer de até 60 minutos com aviso sonoro e desligamento automático",
+      "Faixa de temperatura de 80 °C a 200 °C para ajustar a receita",
+      "Revestimento antiaderente e grelha removível, que facilitam a limpeza",
+      "Funcionamento silencioso, segundo o teste do TechTudo"
+    ],
+    "pontos_atencao": [
+      "Os botões de tempo e temperatura são pequenos e lisos, o que dificulta o giro para alguns usuários, segundo o TechTudo",
+      "As borrachas de proteção da grelha podem soltar com facilidade, então é preciso guardar essas peças",
+      "O consumo de 1,4 kWh é o informado no teste do TechTudo, e o gasto real depende do tempo de uso e da tarifa da sua região",
+      "A versão 110V e a 220V são vendidas separadamente, então confira a voltagem antes de comprar",
+      "O corpo é de plástico e pode acumular marcas de dedo, segundo o TechTudo"
+    ],
+    "para_quem_e": "Para quem cozinha para uma ou duas pessoas e quer uma fritadeira compacta, com cuba quadrada e timer.",
+    "para_quem_nao_e": "Para quem precisa de uma fritadeira grande para a família ou prefere botões digitais e de toque firme."
   }
 ];
 
