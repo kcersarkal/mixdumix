@@ -9211,6 +9211,56 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer bater vitamina, suco e gelo para a família e prefere uma jarra grande e transparente.",
     "para_quem_nao_e": "Para quem precisa de um liquidificador compacto ou quer uma análise independente de desempenho antes de comprar."
+  },
+  {
+    "asin": "B0CQRYMXN6",
+    "id": "airfryer-philips-walita-serie-3000-grill-edition-hd9202-91-4-1l",
+    "titulo": "Airfryer Philips Walita Série 3000 Grill Edition HD9202/91 4,1 L (Preta, 1400W, 110V)",
+    "subtitulo": "A airfryer grande para quem quer batata crocante no jantar sem encher a cozinha de óleo",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/logo.png",
+    "data_revisao": "2026-12-08",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem cozinha para a família e quer fritura crocante com menos óleo, essa airfryer de 4,1 litros cumpre bem o papel, com função grill e cesto antiaderente. O principal motivo para escolher é a capacidade para porções de até quatro pessoas, segundo a Philips. Antes de comprar, confira a voltagem no anúncio, porque ela aparece de formas diferentes entre as lojas.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0CQRYMXN6?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela vontade de comer batata frita no jantar, mas sem a cozinha cheirando a óleo por horas e sem uma panela cheia de gordura para lavar depois? Para quem cozinha para a família, a airfryer pequena costuma ficar apertada, e é aí que o tamanho do cesto faz diferença.",
+      "A Philips chama de RapidAir a tecnologia que faz o ar quente circular pelo cesto, e segundo a própria marca isso permite fritar com pouco óleo e cozinhar de forma mais uniforme. Com 4,1 litros, a Série 3000 Grill Edition serve porções para até quatro pessoas, sem precisar fazer várias rodadas.",
+      "No dia a dia, a rotina é simples: você coloca os ingredientes no cesto, ajusta a temperatura e o timer no painel e deixa o aparelho trabalhar. A função grill ajuda a dourar carnes e legumes, e o cesto antiaderente e lavável ajuda na limpeza depois do uso.",
+      "Uma dica de uso real: na metade do tempo, abra o cesto e vire ou mexa os alimentos. Com isso, o lado de baixo também fica crocante, e você evita aquela batata que ficou dourada só em cima.",
+      "Quanto à limpeza, a Philips informa que as peças removíveis podem ir na lava-louças. Espere o aparelho esfriar antes de desmontar e lavar, para não se queimar.",
+      "Um último cuidado: a voltagem. O título deste anúncio indica 110V, mas outras lojas anunciam o mesmo modelo como 127V, e a versão de 220V é outro código. Confira a voltagem na página do produto antes de comprar."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "HD9202/91 (Philips)" },
+      { "chave": "Capacidade", "valor": "4,1 litros, segundo a Philips" },
+      { "chave": "Potência", "valor": "1400 W, segundo o Buscapé" },
+      { "chave": "Controle de temperatura", "valor": "80 a 200 °C, segundo o Buscapé" },
+      { "chave": "Timer", "valor": "até 60 minutos, com desligamento automático, segundo o Buscapé" },
+      { "chave": "Dimensões", "valor": "26 x 29 x 30 cm, segundo o Buscapé" },
+      { "chave": "Peso líquido", "valor": "4,45 kg, segundo o Buscapé" },
+      { "chave": "Voltagem", "valor": "Varia conforme o anúncio (110V ou 127V), confira na página do produto" }
+    ],
+    "pontos_fortes": [
+      "Capacidade de 4,1 litros, que serve porções para até quatro pessoas, segundo a Philips",
+      "Tecnologia RapidAir, que faz o ar quente circular pelo cesto para fritar com pouco óleo",
+      "Função grill, útil para dourar carnes e legumes",
+      "Cesto antiaderente e lavável, o que facilita a limpeza no dia a dia",
+      "Peças removíveis compatíveis com lava-louças, segundo a Philips",
+      "Timer com desligamento automático, para não deixar a comida passar do ponto, segundo o Buscapé",
+      "Receitas no app NutriU para inspirar o cardápio da semana, segundo a Philips"
+    ],
+    "pontos_atencao": [
+      "O painel é analógico, sem visor digital, segundo a análise da Mídia Paulistana",
+      "Para volumes grandes ou quando a rapidez é prioridade, a potência de 1400 W pode não bastar, segundo a mesma análise",
+      "Para famílias maiores que quatro pessoas, os 4,1 litros podem ser pouco",
+      "A voltagem muda conforme o anúncio, então confira 110V ou 127V antes de comprar"
+    ],
+    "para_quem_e": "Para quem cozinha para até quatro pessoas e quer fritura crocante com menos óleo, com a opção de grelhar.",
+    "para_quem_nao_e": "Para quem precisa de painel digital, de muita potência ou cozinha para uma família grande."
   }
 ];
 
