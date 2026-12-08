@@ -2837,26 +2837,86 @@ window.PEDIDOS = [
       "Um último cuidado: o fone não tem cancelamento de ruído ativo, então a isolação vem só do encaixe, e o barulho externo passa em ambientes muito movimentados. Ele carrega pela entrada USB-C. A ficha da JBL para o Brasil lista o cabo na caixa, mas outras análises dizem o contrário, então confira no anúncio se o cabo vem incluso. Antes de comprar, confirme também se a cor do anúncio é a Azul."
     ],
     "especificacoes": [
-      { "chave": "Fabricante", "valor": "JBL" },
-      { "chave": "Modelo", "valor": "Tune 730BT" },
-      { "chave": "Tipo", "valor": "Over-ear, sem fio, dobrável" },
-      { "chave": "Driver", "valor": "Dinâmico de 40 mm" },
-      { "chave": "Resposta de frequência", "valor": "20 Hz a 20 kHz" },
-      { "chave": "Impedância", "valor": "32 ohm" },
-      { "chave": "Sensibilidade", "valor": "97 dB SPL a 1 kHz" },
-      { "chave": "Versão do Bluetooth", "valor": "6.0 (multiponto)" },
-      { "chave": "Perfis Bluetooth", "valor": "A2DP V1.4, AVRCP V1.6.3, HFP V1.8" },
-      { "chave": "Autonomia de reprodução", "valor": "Até 76 horas (segundo a JBL)" },
-      { "chave": "Tempo de conversação", "valor": "Até 45 horas (segundo a JBL)" },
-      { "chave": "Recarga rápida", "valor": "5 minutos para até 5 horas de reprodução" },
-      { "chave": "Recarga completa", "valor": "Cerca de 2 horas" },
-      { "chave": "Bateria", "valor": "Íon-lítio, 500 mAh / 3,7 V" },
-      { "chave": "Entrada de carregamento", "valor": "USB-C" },
-      { "chave": "Microfones", "valor": "2 beamforming" },
-      { "chave": "Peso", "valor": "218,2 g" },
-      { "chave": "Dimensões (A x L x P)", "valor": "9,63 x 7,88 x 2,1 cm" },
-      { "chave": "Cor", "valor": "Azul" },
-      { "chave": "Certificação Anatel", "valor": "04385-25-07120" }
+      {
+        "chave": "Fabricante",
+        "valor": "JBL"
+      },
+      {
+        "chave": "Modelo",
+        "valor": "Tune 730BT"
+      },
+      {
+        "chave": "Tipo",
+        "valor": "Over-ear, sem fio, dobrável"
+      },
+      {
+        "chave": "Driver",
+        "valor": "Dinâmico de 40 mm"
+      },
+      {
+        "chave": "Resposta de frequência",
+        "valor": "20 Hz a 20 kHz"
+      },
+      {
+        "chave": "Impedância",
+        "valor": "32 ohm"
+      },
+      {
+        "chave": "Sensibilidade",
+        "valor": "97 dB SPL a 1 kHz"
+      },
+      {
+        "chave": "Versão do Bluetooth",
+        "valor": "6.0 (multiponto)"
+      },
+      {
+        "chave": "Perfis Bluetooth",
+        "valor": "A2DP V1.4, AVRCP V1.6.3, HFP V1.8"
+      },
+      {
+        "chave": "Autonomia de reprodução",
+        "valor": "Até 76 horas (segundo a JBL)"
+      },
+      {
+        "chave": "Tempo de conversação",
+        "valor": "Até 45 horas (segundo a JBL)"
+      },
+      {
+        "chave": "Recarga rápida",
+        "valor": "5 minutos para até 5 horas de reprodução"
+      },
+      {
+        "chave": "Recarga completa",
+        "valor": "Cerca de 2 horas"
+      },
+      {
+        "chave": "Bateria",
+        "valor": "Íon-lítio, 500 mAh / 3,7 V"
+      },
+      {
+        "chave": "Entrada de carregamento",
+        "valor": "USB-C"
+      },
+      {
+        "chave": "Microfones",
+        "valor": "2 beamforming"
+      },
+      {
+        "chave": "Peso",
+        "valor": "218,2 g"
+      },
+      {
+        "chave": "Dimensões (A x L x P)",
+        "valor": "9,63 x 7,88 x 2,1 cm"
+      },
+      {
+        "chave": "Cor",
+        "valor": "Azul"
+      },
+      {
+        "chave": "Certificação Anatel",
+        "valor": "04385-25-07120"
+      }
     ],
     "pontos_fortes": [
       "Bateria de até 76 horas, segundo a JBL, com carga rápida de 5 minutos para até 5 horas de uso.",
@@ -2882,5 +2942,14 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B09WTLQ53R?tag=mdm0c7-20",
     "descricao": "Tamanho: 1,2kg. Sabor: leite. O produto não contém glútenO NINHO Fases 1+ é uma fórmula infantil rica em vitaminas e minerais.. Composição fortalece as defesas naturais das crianças e contribui para o funcionamento adequado do intestino. Faixa etária apropriada 1 a 3 anos"
+  },
+  {
+    "id": "B0CJSZN395",
+    "asin": "B0CJSZN395",
+    "titulo": "Canetas Marca-Texto Compactor Destaq Mentos, Pack com 4 Unidades",
+    "imagem": "https://m.media-amazon.com/images/I/51jdFZ48E0L._AC_SL1000_.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0CJSZN395?tag=mdm0c7-20",
+    "descricao": "Caneta marca texto com cheiro de Mentos. Seu design ergonômico em formato \"D\" oferece conforto durante o uso prolongado. Contém um blister com 4 canetas nas cores rosa, verde, azul e amarelo"
   }
 ];
