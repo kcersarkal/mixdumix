@@ -2813,10 +2813,66 @@ window.PEDIDOS = [
     "id": "B0GR1DZZZX",
     "asin": "B0GR1DZZZX",
     "titulo": "JBL Tune 730BT Fone Bluetooth Over-Ear Sem Fio Azul",
-    "imagem": "https://m.media-amazon.com/images/I/61UjplmhfJL._AC_SL1500_.jpg",
+    "imagem": "assets/logo.png",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0GR1DZZZX?tag=mdm0c7-20",
-    "descricao": "Cancelamento de ruído ativo e 2 microfones integrados garantem chamadas nítidas e imersão sonora sem interferências externas. Design Over Ear sem fio na cor Azul, com conectividade Bluetooth para liberdade de movimento sem cabos. Compatível com celulares, tablets, notebooks, desktops, televisores, consoles de jogos e alto-falantes inteligentes"
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0GR1DZZZX?tag=mdm0c7-20",
+        "destaque": "Confira a versão Azul, as condições de entrega e a disponibilidade na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Fone over-ear sem fio com Bluetooth 6.0, até 76 horas de bateria e dois microfones para chamadas. Graves marcantes e dobrável para levar na mochila.",
+    "categoria": "Tecnologia",
+    "subtitulo": "Um fone sem fio para quem quer bateria que dura dias e chamadas claras sem ficar procurando carregador",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "O JBL Tune 730BT é uma escolha prática para quem quer um fone sem fio com bateria longa, conexão com dois aparelhos ao mesmo tempo e graves marcantes. Segundo a JBL, ele reproduz música por até 76 horas, e o Trusted Reviews destacou a autonomia como o ponto mais forte. Ele não tem cancelamento de ruído ativo, então vale para uso em casa, no trabalho e na rua, mas não para quem viaja muito de avião ou metrô.",
+    "visao_geral": [
+      "Sabe aquele momento em que a bateria do fone acaba no meio do trajeto, ou a chamada de trabalho falha porque o microfone pega todo o barulho da rua? O JBL Tune 730BT foi pensado para essas situações do dia a dia, sem complicação.",
+      "O grande diferencial dele é a autonomia. Segundo a JBL, a bateria dura até 76 horas com o Bluetooth ligado, e a recarga rápida de 5 minutos entrega até 5 horas de reprodução. No teste do Trusted Reviews, com uso misto, o fone pedia recarga a cada 9 a 11 dias. Ele também conecta a dois aparelhos ao mesmo tempo, com Bluetooth 6.0: você ouve música no celular e atende uma chamada no notebook sem refazer o pareamento.",
+      "No uso diário, o modelo pesa 218 g segundo a JBL e tem almofadas macias, o que ajuda nas horas de home office. Os drivers de 40 mm dão destaque aos graves, bons para pop, rap e eletrônica. Dica prática: para podcast ou aula, ative o preset Vocal no aplicativo JBL Headphones, que deixa as vozes mais à frente.",
+      "Um último cuidado: o fone não tem cancelamento de ruído ativo, então a isolação vem só do encaixe, e o barulho externo passa em ambientes muito movimentados. Ele carrega pela entrada USB-C. A ficha da JBL para o Brasil lista o cabo na caixa, mas outras análises dizem o contrário, então confira no anúncio se o cabo vem incluso. Antes de comprar, confirme também se a cor do anúncio é a Azul."
+    ],
+    "especificacoes": [
+      { "chave": "Fabricante", "valor": "JBL" },
+      { "chave": "Modelo", "valor": "Tune 730BT" },
+      { "chave": "Tipo", "valor": "Over-ear, sem fio, dobrável" },
+      { "chave": "Driver", "valor": "Dinâmico de 40 mm" },
+      { "chave": "Resposta de frequência", "valor": "20 Hz a 20 kHz" },
+      { "chave": "Impedância", "valor": "32 ohm" },
+      { "chave": "Sensibilidade", "valor": "97 dB SPL a 1 kHz" },
+      { "chave": "Versão do Bluetooth", "valor": "6.0 (multiponto)" },
+      { "chave": "Perfis Bluetooth", "valor": "A2DP V1.4, AVRCP V1.6.3, HFP V1.8" },
+      { "chave": "Autonomia de reprodução", "valor": "Até 76 horas (segundo a JBL)" },
+      { "chave": "Tempo de conversação", "valor": "Até 45 horas (segundo a JBL)" },
+      { "chave": "Recarga rápida", "valor": "5 minutos para até 5 horas de reprodução" },
+      { "chave": "Recarga completa", "valor": "Cerca de 2 horas" },
+      { "chave": "Bateria", "valor": "Íon-lítio, 500 mAh / 3,7 V" },
+      { "chave": "Entrada de carregamento", "valor": "USB-C" },
+      { "chave": "Microfones", "valor": "2 beamforming" },
+      { "chave": "Peso", "valor": "218,2 g" },
+      { "chave": "Dimensões (A x L x P)", "valor": "9,63 x 7,88 x 2,1 cm" },
+      { "chave": "Cor", "valor": "Azul" },
+      { "chave": "Certificação Anatel", "valor": "04385-25-07120" }
+    ],
+    "pontos_fortes": [
+      "Bateria de até 76 horas, segundo a JBL, com carga rápida de 5 minutos para até 5 horas de uso.",
+      "Bluetooth 6.0 com multiponto: alterna entre dois aparelhos sem refazer o pareamento.",
+      "Dobrável e leve, com 218 g segundo a JBL, fácil de levar na mochila.",
+      "Dois microfones beamforming para chamadas, com redução de ruído de fundo segundo a JBL.",
+      "Som com foco nos graves (JBL Pure Bass) e presets de equalização no aplicativo JBL Headphones.",
+      "Pareamento rápido com Google Fast Pair no Android e Swift Pair no Windows."
+    ],
+    "pontos_atencao": [
+      "Não tem cancelamento de ruído ativo, segundo a ficha oficial da JBL. A isolação depende só do encaixe, então ruídos externos passam em ambientes barulhentos.",
+      "Em volume alto, os agudos ficam ásperos, segundo a análise do Trusted Reviews. Mantenha o volume em um nível confortável.",
+      "Não tem entrada com fio de 3,5 mm, segundo o Trusted Reviews. Ele funciona apenas sem fio."
+    ],
+    "para_quem_e": "Quem quer um fone sem fio com bateria longa, chamadas claras e graves marcantes, para estudar, trabalhar em home office ou ouvir música no dia a dia.",
+    "para_quem_nao_e": "Quem precisa de cancelamento de ruído ativo para viajar de avião ou metrô, ou quem depende de uma entrada com fio."
   },
   {
     "id": "B09WTLQ53R",
