@@ -3137,20 +3137,62 @@ window.PEDIDOS = [
       "Um último cuidado: confira no anúncio se a versão é a PBV 120 com carregador bivolt e 12 acessórios. A Vonder descreve o mesmo modelo como jogo com 14 peças, contando a ferramenta, a fonte e os 12 itens de acessórios, então a contagem muda conforme a descrição. Quanto à voltagem, o carregador é bivolt automático (127 V ou 220 V), então basta encaixar na tomada sem ajustes."
     ],
     "especificacoes": [
-      { "chave": "Marca / Fabricante", "valor": "Vonder" },
-      { "chave": "Modelo", "valor": "PBV 120 (código 60.01.120.360)" },
-      { "chave": "Tensão da bateria", "valor": "3,6 V" },
-      { "chave": "Tipo de bateria", "valor": "Lítio" },
-      { "chave": "Mandril", "valor": "Sextavado de 1/4 de polegada (6,35 mm)" },
-      { "chave": "Sistema de reversão", "valor": "Sim" },
-      { "chave": "Velocidade", "valor": "Variável, de 0 a 180 rotações por minuto" },
-      { "chave": "Regulagem", "valor": "7 posições de torque e 1 posição de perfuração" },
-      { "chave": "Perfuração", "valor": "Até 3 mm em madeira e metal, com broca adequada (não acompanha)" },
-      { "chave": "Iluminação", "valor": "LED no local de trabalho" },
-      { "chave": "Carregador", "valor": "127 V~ / 220 V~, bivolt automático, 50/60 Hz" },
-      { "chave": "Acessórios", "valor": "Fonte bivolt automático, 11 bits (fendas, Phillips, Pozidriv e Allen) e 1 soquete magnético" },
-      { "chave": "Massa aproximada", "valor": "420 g" },
-      { "chave": "Garantia", "valor": "Legal de 90 dias + contratual de 3 meses (segundo a Vonder)" }
+      {
+        "chave": "Marca / Fabricante",
+        "valor": "Vonder"
+      },
+      {
+        "chave": "Modelo",
+        "valor": "PBV 120 (código 60.01.120.360)"
+      },
+      {
+        "chave": "Tensão da bateria",
+        "valor": "3,6 V"
+      },
+      {
+        "chave": "Tipo de bateria",
+        "valor": "Lítio"
+      },
+      {
+        "chave": "Mandril",
+        "valor": "Sextavado de 1/4 de polegada (6,35 mm)"
+      },
+      {
+        "chave": "Sistema de reversão",
+        "valor": "Sim"
+      },
+      {
+        "chave": "Velocidade",
+        "valor": "Variável, de 0 a 180 rotações por minuto"
+      },
+      {
+        "chave": "Regulagem",
+        "valor": "7 posições de torque e 1 posição de perfuração"
+      },
+      {
+        "chave": "Perfuração",
+        "valor": "Até 3 mm em madeira e metal, com broca adequada (não acompanha)"
+      },
+      {
+        "chave": "Iluminação",
+        "valor": "LED no local de trabalho"
+      },
+      {
+        "chave": "Carregador",
+        "valor": "127 V~ / 220 V~, bivolt automático, 50/60 Hz"
+      },
+      {
+        "chave": "Acessórios",
+        "valor": "Fonte bivolt automático, 11 bits (fendas, Phillips, Pozidriv e Allen) e 1 soquete magnético"
+      },
+      {
+        "chave": "Massa aproximada",
+        "valor": "420 g"
+      },
+      {
+        "chave": "Garantia",
+        "valor": "Legal de 90 dias + contratual de 3 meses (segundo a Vonder)"
+      }
     ],
     "pontos_fortes": [
       "Reversão e 7 posições de torque facilitam apertar e soltar parafusos com controle.",
@@ -3166,5 +3208,14 @@ window.PEDIDOS = [
     ],
     "para_quem_e": "Para quem monta móveis, pendura prateleiras e faz pequenos reparos em casa e quer uma ferramenta leve com kit de bits completo.",
     "para_quem_nao_e": "Para quem precisa furar alvenaria ou concreto, ou usar a ferramenta em obra com parafusos grandes e uso pesado."
+  },
+  {
+    "id": "B0DYJSW17G",
+    "asin": "B0DYJSW17G",
+    "titulo": "Basike Fone de Ouvido Bluetooth, ANC Cancelamento de Ruído, LE15 (Rosa)",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0DYJSW17G?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
