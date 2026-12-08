@@ -2808,5 +2808,14 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0F8R9NDXC?tag=mdm0c7-20",
     "descricao": "AVISO IMPORTANTE: a partir de janeiro de 2028, os novos jogos lançados para o PlayStation serão disponibilizados para compra na PlayStation Store e nas lojas apenas em formato digital. Os discos de jogos lançados antes de janeiro de 2028 poderão continuar a ser jogados neste console.. Na velocidade da luz domine o poder de uma CPU e GPU personalizadas e o SSD com E/S integradas que redefinem as regras do que o console PlayStation pode fazer.. Jogos impressionantes maravilhe-se com os gráficos incríveis e experimente os recursos do novo PS5. Jogue o catálogo de jogos compatíveis com o PS4.. Imersão de tirar o fôlego Descubra uma experiência de jogos mais profunda com compatibilidade com feedback tátil, gatilhos adaptáveis e tecnologia de áudio em 3D2.. Design Slim Com o PS5, os jogadores obtêm tecnologia de jogo poderosa em um design de console compacto e elegante.. 1TB de armazenamento Tenha seus jogos favoritos prontos e esperando para você começar a jogar com 1TB de armazenamento SSD integrado."
+  },
+  {
+    "id": "B0GR1DZZZX",
+    "asin": "B0GR1DZZZX",
+    "titulo": "JBL Tune 730BT Fone Bluetooth Over-Ear Sem Fio Azul",
+    "imagem": "https://m.media-amazon.com/images/I/61UjplmhfJL._AC_SL1500_.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0GR1DZZZX?tag=mdm0c7-20",
+    "descricao": "Cancelamento de ruído ativo e 2 microfones integrados garantem chamadas nítidas e imersão sonora sem interferências externas. Design Over Ear sem fio na cor Azul, com conectividade Bluetooth para liberdade de movimento sem cabos. Compatível com celulares, tablets, notebooks, desktops, televisores, consoles de jogos e alto-falantes inteligentes"
   }
 ];
