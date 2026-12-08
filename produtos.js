@@ -9161,6 +9161,56 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem cozinha para uma ou duas pessoas e quer uma fritadeira compacta, com cuba quadrada e timer.",
     "para_quem_nao_e": "Para quem precisa de uma fritadeira grande para a família ou prefere botões digitais e de toque firme."
+  },
+  {
+    "asin": "B09Y68JDTD",
+    "id": "liquidificador-philco-plq1250p-reverse-turbo-1200w-127v",
+    "titulo": "Liquidificador Philco PLQ1250P Reverse Turbo 1200W com Jarra de 2,7 L (Preto, 127V)",
+    "subtitulo": "Vitamina, suco e preparos para a família: o que o Reverse Turbo da Philco entrega e quando ele pode não ser a melhor escolha",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/liquidificador-philco-plq1250p-reverse-turbo-1200w-127v.jpg",
+    "data_revisao": "2026-12-08",
+    "tempo_leitura": "3 min de leitura",
+    "veredito_resumo": "Um liquidificador preto de 1200W e jarra de 2,7 litros, com movimento Reverse que faz a lâmina girar nos dois sentidos. Serve bem para quem prepara vitaminas e sucos para a família e quer uma jarra transparente. Antes de comprar, confira a voltagem do anúncio, porque esta versão é de 127V.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B09Y68JDTD?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela vitamina que sai com pedaço de fruta sem bater direito? Ou o suco que fica com bagaço e você acaba coando tudo de novo? Esse incômodo aparece justamente quando o liquidificador é fraco para o que você pede a ele.",
+      "O Philco PLQ1250P aposta em dois pontos. O primeiro é a potência de 1200W, que, segundo a Philco, garante os preparos mais difíceis. O segundo é o movimento Reverse, em que a lâmina gira nos dois sentidos para triturar cada parte do alimento, segundo a própria marca.",
+      "No dia a dia, a jarra de 2,7 litros é transparente, então você vê o que está batendo sem abrir a tampa. Cabe bastante preparo de uma vez, o que ajuda quando a casa toda quer vitamina no mesmo horário. O filtro acompanha o aparelho para quem prefere suco sem bagaço, e a tampa tem sobretampa com orifício para colocar um ingrediente sem parar a máquina.",
+      "Uma dica de uso: coloque primeiro os líquidos e depois as frutas e o gelo. Assim a lâmina começa a girar sem sobrecarga, e a mistura fica mais uniforme. Se for usar gelo, faça pulsos curtos no começo.",
+      "Para limpar, o mais seguro é encher a jarra com água morna e uma gota de detergente, bater por alguns segundos e enxaguar. Não mergulhe a base na água. Antes de qualquer limpeza, vale ler o manual de instruções do PLQ1250P, que a Britânia disponibiliza no suporte oficial.",
+      "Um último cuidado: a voltagem. Este anúncio é da versão 127V. A mesma linha existe em 220V, que é outro anúncio e outro código de produto. Confira no anúncio a tensão da sua tomada antes de comprar."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "PLQ1250P, segundo a Philco" },
+      { "chave": "Potência", "valor": "1200 W, segundo a Philco" },
+      { "chave": "Capacidade da jarra", "valor": "2,7 litros, segundo a Philco" },
+      { "chave": "Movimento", "valor": "Reverse, com lâmina que gira nos dois sentidos" },
+      { "chave": "Acessórios", "valor": "Filtro para suco e tampa com sobretampa e orifício" },
+      { "chave": "Cor", "valor": "Preta" },
+      { "chave": "Voltagem desta versão", "valor": "127V" },
+      { "chave": "Garantia", "valor": "360 dias, segundo a Philco" }
+    ],
+    "pontos_fortes": [
+      "Potência de 1200W, que, segundo a Philco, garante os preparos mais difíceis",
+      "Movimento Reverse, com a lâmina girando nos dois sentidos para uma mistura mais homogênea, segundo a Philco",
+      "Jarra de 2,7 litros, que serve para preparar bastante de uma vez",
+      "Jarra transparente, que deixa você ver o preparo sem abrir a tampa",
+      "Filtro incluído para suco sem bagaço",
+      "Tampa com orifício, que permite colocar ingredientes com o aparelho ligado",
+      "Garantia de 360 dias, segundo a Philco"
+    ],
+    "pontos_atencao": [
+      "Não encontrei análise independente de imprensa para este modelo específico, então o desempenho descrito vem da Philco",
+      "Este anúncio é de 127V, e a versão de 220V é outro anúncio, então confira a voltagem antes de comprar",
+      "Peso e dimensões não estão confirmados aqui, então confira no anúncio se cabe na sua bancada",
+      "Para preparos de uma ou duas pessoas, a jarra grande pode ser mais do que você precisa"
+    ],
+    "para_quem_e": "Para quem quer bater vitamina, suco e gelo para a família e prefere uma jarra grande e transparente.",
+    "para_quem_nao_e": "Para quem precisa de um liquidificador compacto ou quer uma análise independente de desempenho antes de comprar."
   }
 ];
 
