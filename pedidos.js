@@ -2938,10 +2938,58 @@ window.PEDIDOS = [
     "id": "B09WTLQ53R",
     "asin": "B09WTLQ53R",
     "titulo": "Ninho Fases 1 - Fórmula Infantil, 1.2 kg (Pacote de 1)",
-    "imagem": "https://m.media-amazon.com/images/I/61v0qgE-ILL._AC_SL1200_.jpg",
+    "subtitulo": "Um complemento lácteo prático para a rotina de crianças de 1 a 3 anos, com os nutrientes listados pelo fabricante",
+    "categoria": "Saúde & Nutrição",
+    "imagem": "assets/logo.png",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "O Ninho Fases 1+ em pacote de 1,2 kg é uma opção prática para a rotina de crianças de 1 a 3 anos, com ficha técnica clara e preparo simples. Vale a pena para quem busca um complemento lácteo com vitaminas, minerais e prebióticos, desde que não haja restrição ao glúten. Antes de comprar, confira a faixa etária e converse com o pediatra sobre a rotina alimentar da criança.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B09WTLQ53R?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Composto lácteo da Nestlé para crianças de 1 a 3 anos, em pacote de 1,2 kg, com vitaminas, minerais e prebióticos.",
+    "visao_geral": [
+      "Sabe aquela fase em que a criança já deixou o bebê para trás, come de um jeito mais imprevisível e você fica sem saber se a alimentação está dando conta de tudo? Ou quando a rotina de lanche e papinha vira uma maratona e você procura algo prático para complementar o dia?",
+      "O Ninho Fases 1+ foi pensado para essa etapa. Segundo a Nestlé, é um composto lácteo desenvolvido para crianças de 1 a 3 anos, com vitaminas, minerais e prebióticos. A marca também diz que os nutrientes contribuem para a imunidade, o que ajuda a entender por que ele é indicado para essa faixa de idade.",
+      "No dia a dia, o preparo é simples. De acordo com a ficha da Nestlé, são 7 colheres-medida (32 g) misturadas em 180 ml de água morna ou fria, até ficar homogêneo. Como o pó é sensível à umidade, a dica é manter a lata bem fechada e a colher sempre seca, para o produto durar até o fim.",
+      "Em 100 g do pó, segundo a Nestlé, há cerca de 13 g de proteínas, 525 mg de cálcio, 7,4 mg de ferro e 9,7 µg de vitamina D. Esses números mostram o papel do produto: ele entra como complemento da rotina, e a base continua sendo uma alimentação variada.",
+      "Um último cuidado: a ficha da Nestlé lista derivados de trigo e glúten entre os alergênicos, então ele não serve para quem precisa evitar glúten. Também não é indicado para menores de 1 ano. Depois de aberta a lata, a Nestlé recomenda consumir o conteúdo em até 30 dias. Antes de comprar, confira no anúncio o peso e a versão do produto."
+    ],
+    "especificacoes": [
+      { "chave": "Marca", "valor": "Nestlé (linha NINHO)" },
+      { "chave": "Produto", "valor": "Ninho Fases 1+ (composto lácteo para primeira infância)" },
+      { "chave": "Faixa etária indicada", "valor": "1 a 3 anos" },
+      { "chave": "Peso líquido", "valor": "1,2 kg" },
+      { "chave": "Modo de preparo", "valor": "7 colheres-medida (32 g) em 180 ml de água morna ou fria, segundo a Nestlé" },
+      { "chave": "Colher-medida", "valor": "4,6 g, segundo a Nestlé" },
+      { "chave": "Proteínas (por 100 g)", "valor": "13 g, segundo a Nestlé" },
+      { "chave": "Cálcio (por 100 g)", "valor": "525 mg, segundo a Nestlé" },
+      { "chave": "Ferro (por 100 g)", "valor": "7,4 mg, segundo a Nestlé" },
+      { "chave": "Vitamina D (por 100 g)", "valor": "9,7 µg, segundo a Nestlé" },
+      { "chave": "Alergênicos", "valor": "Contém derivados de trigo e glúten; pode conter soja, centeio, cevada e aveia, segundo a Nestlé" },
+      { "chave": "Conservação", "valor": "Após aberta, consumir em até 30 dias; sensível à umidade, segundo a Nestlé" }
+    ],
+    "pontos_fortes": [
+      "Indicado pelo fabricante para crianças de 1 a 3 anos, com a faixa etária informada na ficha técnica.",
+      "Traz prebióticos (fruto-oligossacarídeos e inulina) e vitaminas e minerais, segundo a Nestlé.",
+      "Preparo simples: basta misturar a medida indicada em água morna ou fria.",
+      "O pacote de 1,2 kg tem mais quantidade que a lata de 800 g do mesmo produto, o que ajuda a rodar a compra por mais tempo.",
+      "Fornece cálcio, ferro e vitamina D, com os valores por 100 g informados na ficha da Nestlé."
+    ],
+    "pontos_atencao": [
+      "Contém derivados de trigo e glúten, segundo a Nestlé. Não é opção para quem precisa evitar glúten.",
+      "Não é indicado para menores de 1 ano, segundo a Nestlé. Antes de começar, vale conversar com o pediatra.",
+      "O pó é sensível à umidade e pode compactar no transporte. Após aberto, consuma em até 30 dias."
+    ],
+    "para_quem_e": "Pais e responsáveis de crianças de 1 a 3 anos que querem um complemento lácteo prático para a rotina, sempre com orientação do pediatra.",
+    "para_quem_nao_e": "Quem tem crianças menores de 1 ano ou precisa evitar glúten.",
     "preco": null,
-    "link": "https://www.amazon.com.br/dp/B09WTLQ53R?tag=mdm0c7-20",
-    "descricao": "Tamanho: 1,2kg. Sabor: leite. O produto não contém glútenO NINHO Fases 1+ é uma fórmula infantil rica em vitaminas e minerais.. Composição fortalece as defesas naturais das crianças e contribui para o funcionamento adequado do intestino. Faixa etária apropriada 1 a 3 anos"
+    "link": "https://www.amazon.com.br/dp/B09WTLQ53R?tag=mdm0c7-20"
   },
   {
     "id": "B0CJSZN395",
