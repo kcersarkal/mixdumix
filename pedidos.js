@@ -3112,9 +3112,59 @@ window.PEDIDOS = [
     "id": "B0BGNMF1WW",
     "asin": "B0BGNMF1WW",
     "titulo": "Vonder, Parafusadeira a Bateria 3,6 V, Carregador Bivolt, Jogo com 12",
-    "imagem": "https://m.media-amazon.com/images/I/71ZQEMq8N7L._AC_SL1500_.jpg",
+    "imagem": "assets/logo.png",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0BGNMF1WW?tag=mdm0c7-20",
-    "descricao": "6001120360"
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0BGNMF1WW?tag=mdm0c7-20",
+        "destaque": "Confira versão, conteúdo da caixa e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Parafusadeira a bateria 3,6 V da Vonder com carregador bivolt e kit de bits, para montar móveis, pendurar prateleiras e fazer pequenos reparos em casa.",
+    "categoria": "Casa & Eletro",
+    "subtitulo": "Montar móveis e fixar prateleiras sem brigar com parafusos, com ferramenta leve e um kit completo de bits",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "A Vonder PBV 120 é uma escolha prática para quem quer resolver o básico em casa: montagem de móveis, fixação de prateleiras e pequenos reparos. Ela tem reversão, torque ajustável em 7 posições, LED e um kit com 11 bits e soquete magnético. Não é ferramenta para obra pesada, já que a bateria de 3,6 V e a broca de até 3 mm limitam o uso a tarefas leves.",
+    "visao_geral": [
+      "Sabe aquele móvel que chega em caixa, com um saquinho de parafusos e um monte de peças para encaixar? Ou a prateleira que precisa estar pendurada antes da visita chegar? Sem uma ferramenta adequada, cada parafuso vira um sofrimento: o braço cansa, a ponta escorrega e a madeira acaba marcada.",
+      "A parafusadeira Vonder PBV 120 foi pensada justamente para esse tipo de tarefa doméstica. Segundo a Vonder, ela pesa cerca de 420 g, tem mandril sextavado de 1/4 de polegada e sistema de reversão, então você aperta e solta parafusos sem trocar de ferramenta. A velocidade é variável, de 0 a 180 rotações por minuto, o que ajuda a começar devagar e a não estourar a cabeça do parafuso. Há também uma luz de LED para enxergar o ponto de trabalho em armários mais escuros.",
+      "No dia a dia, o que faz diferença é o kit. A caixa traz 11 bits, com fendas, Phillips, Pozidriv e Allen, além de um soquete magnético, que é o que você mais usa para montar móveis e fixar dobradiças. Dica de uso: comece com o torque no nível mais baixo e vá aumentando aos poucos. Quando o parafuso encostar na superfície, solte o gatilho para não afundar a bucha nem riscar a madeira.",
+      "Ela também tem uma posição de perfuração que, segundo a Vonder, faz furos de até 3 mm em madeira e metal, desde que você use uma broca adequada, que não vem na caixa. Para furar alvenaria ou concreto, a ferramenta indicada é outra. A própria fabricante indica o modelo para fixar e soltar parafusos em geral, com uso hobby e doméstico.",
+      "Um último cuidado: confira no anúncio se a versão é a PBV 120 com carregador bivolt e 12 acessórios. A Vonder descreve o mesmo modelo como jogo com 14 peças, contando a ferramenta, a fonte e os 12 itens de acessórios, então a contagem muda conforme a descrição. Quanto à voltagem, o carregador é bivolt automático (127 V ou 220 V), então basta encaixar na tomada sem ajustes."
+    ],
+    "especificacoes": [
+      { "chave": "Marca / Fabricante", "valor": "Vonder" },
+      { "chave": "Modelo", "valor": "PBV 120 (código 60.01.120.360)" },
+      { "chave": "Tensão da bateria", "valor": "3,6 V" },
+      { "chave": "Tipo de bateria", "valor": "Lítio" },
+      { "chave": "Mandril", "valor": "Sextavado de 1/4 de polegada (6,35 mm)" },
+      { "chave": "Sistema de reversão", "valor": "Sim" },
+      { "chave": "Velocidade", "valor": "Variável, de 0 a 180 rotações por minuto" },
+      { "chave": "Regulagem", "valor": "7 posições de torque e 1 posição de perfuração" },
+      { "chave": "Perfuração", "valor": "Até 3 mm em madeira e metal, com broca adequada (não acompanha)" },
+      { "chave": "Iluminação", "valor": "LED no local de trabalho" },
+      { "chave": "Carregador", "valor": "127 V~ / 220 V~, bivolt automático, 50/60 Hz" },
+      { "chave": "Acessórios", "valor": "Fonte bivolt automático, 11 bits (fendas, Phillips, Pozidriv e Allen) e 1 soquete magnético" },
+      { "chave": "Massa aproximada", "valor": "420 g" },
+      { "chave": "Garantia", "valor": "Legal de 90 dias + contratual de 3 meses (segundo a Vonder)" }
+    ],
+    "pontos_fortes": [
+      "Reversão e 7 posições de torque facilitam apertar e soltar parafusos com controle.",
+      "A luz de LED ajuda a enxergar o ponto de trabalho em armários e cantos escuros.",
+      "O kit com 11 bits e soquete magnético cobre a maior parte das montagens domésticas.",
+      "Com cerca de 420 g e cabo emborrachado, cansa menos em trabalhos rápidos e repetidos.",
+      "Carregador bivolt automático, sem precisar de ajuste para 127 V ou 220 V."
+    ],
+    "pontos_atencao": [
+      "A perfuração vai só até 3 mm em madeira e metal, e a broca não acompanha a ferramenta.",
+      "A bateria de 3,6 V é adequada a parafusos e tarefas leves, não substitui ferramentas de maior potência.",
+      "As descrições variam entre 12 e 14 peças, então confira o conteúdo da caixa no anúncio."
+    ],
+    "para_quem_e": "Para quem monta móveis, pendura prateleiras e faz pequenos reparos em casa e quer uma ferramenta leve com kit de bits completo.",
+    "para_quem_nao_e": "Para quem precisa furar alvenaria ou concreto, ou usar a ferramenta em obra com parafusos grandes e uso pesado."
   }
 ];
