@@ -2744,16 +2744,46 @@ window.PEDIDOS = [
       "Um último cuidado: as peças são de uso doméstico e devem ficar longe de crianças, porque as lâminas são afiadas. Antes do primeiro uso, lave e seque todas as peças. Confira no anúncio se a composição do jogo corresponde às quatro peças descritas aqui (faca chef, faca para desossar, faca para legumes e garfo trinchante), e também a garantia de 90 dias para vícios ou defeitos de fabricação, indicada pelo fabricante."
     ],
     "especificacoes": [
-      { "chave": "Marca / Fabricante", "valor": "Tramontina" },
-      { "chave": "Linha", "valor": "Plenus" },
-      { "chave": "Conteúdo do jogo", "valor": "4 peças: faca chef 7 polegadas, faca para desossar 5 polegadas, faca para legumes e frutas 3 polegadas e garfo trinchante" },
-      { "chave": "Material da lâmina", "valor": "Aço inox, com tratamento térmico" },
-      { "chave": "Material do cabo", "valor": "Polipropileno preto" },
-      { "chave": "Lava-louças", "valor": "Sim, segundo a Tramontina" },
-      { "chave": "Dimensões da embalagem", "valor": "38 cm x 16 cm x 2,5 cm (altura x comprimento x largura)" },
-      { "chave": "Peso da embalagem", "valor": "250 g" },
-      { "chave": "Garantia", "valor": "90 dias para vícios ou defeitos de fabricação" },
-      { "chave": "Origem", "valor": "Fabricado no Brasil, segundo a marca" }
+      {
+        "chave": "Marca / Fabricante",
+        "valor": "Tramontina"
+      },
+      {
+        "chave": "Linha",
+        "valor": "Plenus"
+      },
+      {
+        "chave": "Conteúdo do jogo",
+        "valor": "4 peças: faca chef 7 polegadas, faca para desossar 5 polegadas, faca para legumes e frutas 3 polegadas e garfo trinchante"
+      },
+      {
+        "chave": "Material da lâmina",
+        "valor": "Aço inox, com tratamento térmico"
+      },
+      {
+        "chave": "Material do cabo",
+        "valor": "Polipropileno preto"
+      },
+      {
+        "chave": "Lava-louças",
+        "valor": "Sim, segundo a Tramontina"
+      },
+      {
+        "chave": "Dimensões da embalagem",
+        "valor": "38 cm x 16 cm x 2,5 cm (altura x comprimento x largura)"
+      },
+      {
+        "chave": "Peso da embalagem",
+        "valor": "250 g"
+      },
+      {
+        "chave": "Garantia",
+        "valor": "90 dias para vícios ou defeitos de fabricação"
+      },
+      {
+        "chave": "Origem",
+        "valor": "Fabricado no Brasil, segundo a marca"
+      }
     ],
     "pontos_fortes": [
       "Quatro peças com funções diferentes, cobrindo corte geral, desossa, legumes e trinchamento",
@@ -2769,5 +2799,14 @@ window.PEDIDOS = [
     ],
     "para_quem_e": "Para quem está montando a primeira cozinha, quer um conjunto prático com as peças essenciais ou precisa de facas para o uso diário em casa.",
     "para_quem_nao_e": "Para quem cozinha profissionalmente ou busca facas de aço forjado de alto padrão, com lâmina e cabo de maior porte."
+  },
+  {
+    "id": "B0F8R9NDXC",
+    "asin": "B0F8R9NDXC",
+    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
+    "imagem": "https://m.media-amazon.com/images/I/71IkUBtdDGL._AC_SL1500_.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0F8R9NDXC?tag=mdm0c7-20",
+    "descricao": "AVISO IMPORTANTE: a partir de janeiro de 2028, os novos jogos lançados para o PlayStation serão disponibilizados para compra na PlayStation Store e nas lojas apenas em formato digital. Os discos de jogos lançados antes de janeiro de 2028 poderão continuar a ser jogados neste console.. Na velocidade da luz domine o poder de uma CPU e GPU personalizadas e o SSD com E/S integradas que redefinem as regras do que o console PlayStation pode fazer.. Jogos impressionantes maravilhe-se com os gráficos incríveis e experimente os recursos do novo PS5. Jogue o catálogo de jogos compatíveis com o PS4.. Imersão de tirar o fôlego Descubra uma experiência de jogos mais profunda com compatibilidade com feedback tátil, gatilhos adaptáveis e tecnologia de áudio em 3D2.. Design Slim Com o PS5, os jogadores obtêm tecnologia de jogo poderosa em um design de console compacto e elegante.. 1TB de armazenamento Tenha seus jogos favoritos prontos e esperando para você começar a jogar com 1TB de armazenamento SSD integrado."
   }
 ];
