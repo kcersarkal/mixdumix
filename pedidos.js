@@ -2714,5 +2714,14 @@ window.PEDIDOS = [
     ],
     "para_quem_e": "Pessoas com cabelos ressecados, opacos, com frizz ou que usam secador e chapinha com frequência e buscam um óleo finalizador compacto, leve e versátil com proteção térmica e filtro UV.",
     "para_quem_nao_e": "Quem segue rotinas capilares 100% livres de silicones (No Poo estrito) ou prefere óleos vegetais puros prensados a frio para umectação noturna intensiva."
+  },
+  {
+    "id": "B09XFD2YMF",
+    "asin": "B09XFD2YMF",
+    "titulo": "Tramontina Jogo de Facas Inox 4 Peças Plenus Preto",
+    "imagem": "https://m.media-amazon.com/images/I/719FUiUuSTL._AC_SL1500_.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B09XFD2YMF?tag=mdm0c7-20",
+    "descricao": "Lâminas de aço inox com maior durabilidade do fio devido ao tratamento térmico.. Cabos de polipropileno com maior resistência e durabilidade.. Podem ir à máquina de lavar louças facilitando seu dia a dia."
   }
 ];
