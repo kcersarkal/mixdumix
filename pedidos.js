@@ -2995,9 +2995,54 @@ window.PEDIDOS = [
     "id": "B0CJSZN395",
     "asin": "B0CJSZN395",
     "titulo": "Canetas Marca-Texto Compactor Destaq Mentos, Pack com 4 Unidades",
-    "imagem": "https://m.media-amazon.com/images/I/51jdFZ48E0L._AC_SL1000_.jpg",
+    "subtitulo": "Quatro cores, cheirinho de Mentos e ponta chanfrada para destacar o essencial sem perder o ritmo do estudo",
+    "categoria": "Tecnologia",
+    "imagem": "assets/logo.png",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "O pack Destaq Mentos da Compactor reúne quatro marca-textos com ponta chanfrada, clipe para prender em cadernos e tinta de cor intensa. É uma boa escolha para estudantes e para quem lê com caneta na mão e quer destacar trechos com rapidez. O cheiro de Mentos chama a atenção, mas o principal motivo para escolher é ter quatro cores prontas para usar, com traço entre 1 e 4 mm, segundo a Shopee.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0CJSZN395?tag=mdm0c7-20",
+        "destaque": "Confira as cores disponíveis e as condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Pack com 4 marca-textos Compactor com cheiro de Mentos, ponta chanfrada e clipe para prender em cadernos e livros.",
+    "visao_geral": [
+      "Sabe aquele livro da faculdade cheio de trechos importantes, mas com uma caneta que borra, falha ou seca na metade da leitura? Ou o caderno em que você marca tudo e, no fim, nada se destaca de verdade?",
+      "O Destaq Mentos foi pensado para essa rotina. Segundo a Compactor, ele tem ponta chanfrada, corpo anatômico em formato de D para uma pegada mais confortável e tinta com cores intensas e resistentes à luz. O pack traz quatro unidades, então dá para separar uma cor para cada tipo de anotação, como definição, data ou ideia principal.",
+      "Na prática, a ponta chanfrada pode fazer traços de 1 a 4 mm, segundo a Shopee, o que cobre desde um grifo fino até uma marcação mais larga. O clipe na tampa ajuda a prender a caneta na capa do caderno ou no bolso da mochila, o que evita aquela busca por ela no meio da bagunça. Uma dica de uso: marque só a frase que responde à pergunta do exercício. Se tudo estiver destacado, o marca-texto perde a função.",
+      "Um último cuidado: as cores informadas nos anúncios variam entre amarelo, azul, rosa e verde, então confira no anúncio quais tonalidades vêm no pack antes de comprar. A quantidade é de quatro unidades, e o cheiro de Mentos é um detalhe de estilo que pode agradar ou não, dependendo de quem vai usar."
+    ],
+    "especificacoes": [
+      { "chave": "Marca", "valor": "Compactor (linha Destaq Mentos)" },
+      { "chave": "Quantidade", "valor": "4 unidades por pack" },
+      { "chave": "Cores", "valor": "Amarelo, azul, rosa e verde, segundo a Shopee; confira no anúncio" },
+      { "chave": "Ponta", "valor": "Chanfrada, com traço entre 1 e 4 mm, segundo a Shopee" },
+      { "chave": "Formato do corpo", "valor": "Anatômico em formato de D, segundo a Compactor" },
+      { "chave": "Tampa", "valor": "Com clipe para pendurar, segundo a Compactor" },
+      { "chave": "Aroma", "valor": "Cheiro de Mentos, segundo a Compactor" },
+      { "chave": "Uso", "valor": "Serve para destros e canhotos, segundo a Shopee" },
+      { "chave": "Código (EAN)", "valor": "7896572039660, segundo a Lupel" }
+    ],
+    "pontos_fortes": [
+      "Quatro cores em um único pack, o que facilita separar categorias de anotações sem comprar cada cor à parte.",
+      "Ponta chanfrada, que permite traço fino ou grosso conforme a inclinação da mão, segundo a Shopee.",
+      "Corpo anatômico em D, segundo a Compactor, para uma pegada mais confortável em leituras longas.",
+      "Tampa com clipe, que ajuda a prender a caneta no caderno ou na mochila.",
+      "Cores descritas pela fabricante como intensas e resistentes à luz, o que ajuda a manter o destaque legível com o tempo.",
+      "Serve para destros e canhotos, segundo a Shopee."
+    ],
+    "pontos_atencao": [
+      "O cheiro de Mentos é um diferencial de estilo. Quem não gosta do aroma pode achar que incomoda ao marcar muito tempo seguido.",
+      "Como o marca-texto tem tinta fluorescente, o destaque pode atravessar papéis mais finos e manchar a página do verso. Teste antes em um rascunho.",
+      "As cores variam entre anúncios e lotes, segundo as listagens consultadas. Confirme as tonalidades no anúncio antes de comprar."
+    ],
+    "para_quem_e": "Estudantes, professores e leitores que marcam trechos com frequência e querem um pack colorido, prático e com ponta versátil.",
+    "para_quem_nao_e": "Quem precisa de marca-texto sem aroma ou usa papel muito fino, que pode deixar a tinta aparecer no verso.",
     "preco": null,
-    "link": "https://www.amazon.com.br/dp/B0CJSZN395?tag=mdm0c7-20",
-    "descricao": "Caneta marca texto com cheiro de Mentos. Seu design ergonômico em formato \"D\" oferece conforto durante o uso prolongado. Contém um blister com 4 canetas nas cores rosa, verde, azul e amarelo"
+    "link": "https://www.amazon.com.br/dp/B0CJSZN395?tag=mdm0c7-20"
   }
 ];
