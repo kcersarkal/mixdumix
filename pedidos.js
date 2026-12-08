@@ -3213,9 +3213,90 @@ window.PEDIDOS = [
     "id": "B0DYJSW17G",
     "asin": "B0DYJSW17G",
     "titulo": "Basike Fone de Ouvido Bluetooth, ANC Cancelamento de Ruído, LE15 (Rosa)",
-    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
-    "preco": null,
     "link": "https://www.amazon.com.br/dp/B0DYJSW17G?tag=mdm0c7-20",
-    "descricao": ""
+    "imagem": "assets/logo.png",
+    "preco": null,
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0DYJSW17G?tag=mdm0c7-20",
+        "destaque": "Confira cor, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Fone over-ear sem fio com cancelamento ativo de ruído, Bluetooth 5.4 e bateria anunciada de até 30 horas, na cor rosa.",
+    "categoria": "Tecnologia",
+    "subtitulo": "Abafe o barulho do ônibus e da rua com cancelamento de ruído e tenha música e chamadas com bateria de sobra",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "O Basike LE15 é um fone over-ear sem fio com cancelamento ativo de ruído (ANC), drivers de 40 mm, Bluetooth 5.4 e bateria anunciada de até 30 horas. Para quem pega ônibus, trabalha em ambiente barulhento ou faz muitas chamadas, o ANC e o microfone resolvem bem a rotina. Os pontos de atenção são o som via cabo, que fica abaixo do Bluetooth segundo análises, e a autonomia, que cai com o ANC ligado.",
+    "visao_geral": [
+      "Sabe aquele momento em que o motor do ônibus, o ventilador ou a obra da rua tiram sua concentração no meio de um podcast ou de uma chamada? O Basike LE15 foi feito para diminuir esse barulho de fundo sem você precisar aumentar o volume até o limite.",
+      "Ele tem cancelamento ativo de ruído: basta tocar no fone para ligar o recurso. Segundo a descrição do fabricante, o ANC trabalha junto com as almofadas que envolvem a orelha, que também isolam o som de forma passiva. Na prática, ruídos contínuos como motor e ar-condicionado ficam bem mais baixos.",
+      "Os drivers são de 40 mm e a conexão é Bluetooth 5.4, com suporte a dois aparelhos ao mesmo tempo. Assim você deixa o notebook e o celular pareados e alterna entre eles sem reconectar. Segundo análise do site Gato Check, durante uma chamada a música pausa sozinha, o que ajuda quem alterna tarefas o tempo todo.",
+      "A bateria é anunciada em até 30 horas de reprodução e recarrega pela porta USB-C. Se ela acabar no meio do caminho, o fone também aceita cabo P2 de 3,5 mm, que vem na caixa. Vale usar o cabo só como plano B: a mesma análise relata que o som com cabo fica um pouco abaixo do Bluetooth.",
+      "Um último cuidado: confira no anúncio que a cor é o Rosa e que o modelo é o LE15 (Ba-FON785), porque a mesma linha existe em outras cores. O formato over-ear é confortável para sessões longas em casa ou no trajeto, mas não é a melhor escolha para corrida ou treino intenso."
+    ],
+    "especificacoes": [
+      {
+        "chave": "Marca / Modelo",
+        "valor": "Basike LE15 (Ba-FON785)"
+      },
+      {
+        "chave": "Cor",
+        "valor": "Rosa"
+      },
+      {
+        "chave": "Tipo",
+        "valor": "Over-ear (circumaural) sem fio com cancelamento ativo de ruído"
+      },
+      {
+        "chave": "Drivers",
+        "valor": "40 mm, dinâmicos"
+      },
+      {
+        "chave": "Bluetooth",
+        "valor": "5.4, alcance de cerca de 10 metros, multiponto"
+      },
+      {
+        "chave": "Autonomia",
+        "valor": "Até 30 horas (anunciado pelo fabricante)"
+      },
+      {
+        "chave": "Impedância / Sensibilidade",
+        "valor": "32 Ω / 100 dB"
+      },
+      {
+        "chave": "Conexões",
+        "valor": "Bluetooth, entrada P2 de 3,5 mm e USB-C para carregamento"
+      },
+      {
+        "chave": "Recursos",
+        "valor": "ANC, microfone integrado, resistência ao suor"
+      },
+      {
+        "chave": "Certificação",
+        "valor": "Anatel"
+      },
+      {
+        "chave": "Garantia",
+        "valor": "1 ano, segundo a marca"
+      }
+    ],
+    "pontos_fortes": [
+      "Cancelamento ativo de ruído que abafa motor, ar-condicionado e barulho de rua",
+      "Bluetooth 5.4 com dois aparelhos pareados ao mesmo tempo",
+      "Até 30 horas de reprodução anunciadas pelo fabricante",
+      "Entrada P2 para usar com cabo quando a bateria acabar",
+      "Microfone integrado e almofadas macias para sessões longas"
+    ],
+    "pontos_atencao": [
+      "Com o ANC ligado, a bateria rende menos que o valor anunciado",
+      "O som com cabo P2 é percebido como inferior ao Bluetooth por alguns usuários",
+      "Formato over-ear: pouco indicado para corrida e treino intenso",
+      "O peso informado varia entre fontes: confira no anúncio se isso pesa na sua escolha"
+    ],
+    "para_quem_e": "Para quem pega ônibus, trabalha em ambiente barulhento ou faz muitas chamadas e quer foco com bateria longa e conforto no dia a dia.",
+    "para_quem_nao_e": "Para quem busca som de estúdio, quer um fone de treino para correr ou prefere um modelo pequeno de bolso."
   }
 ];
