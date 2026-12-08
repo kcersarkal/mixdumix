@@ -2719,9 +2719,55 @@ window.PEDIDOS = [
     "id": "B09XFD2YMF",
     "asin": "B09XFD2YMF",
     "titulo": "Tramontina Jogo de Facas Inox 4 Peças Plenus Preto",
-    "imagem": "https://m.media-amazon.com/images/I/719FUiUuSTL._AC_SL1500_.jpg",
+    "imagem": "assets/pedidos/B09XFD2YMF.jpg",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B09XFD2YMF?tag=mdm0c7-20",
-    "descricao": "Lâminas de aço inox com maior durabilidade do fio devido ao tratamento térmico.. Cabos de polipropileno com maior resistência e durabilidade.. Podem ir à máquina de lavar louças facilitando seu dia a dia."
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B09XFD2YMF?tag=mdm0c7-20",
+        "destaque": "Confira versão, condições de entrega e disponibilidade na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Kit com chef, faca para desossar, faca para legumes e garfo trinchante, com lâminas de aço inox e cabos pretos de polipropileno. Um conjunto básico e funcional para o preparo do dia a dia.",
+    "categoria": "Cozinha & Utilidades",
+    "subtitulo": "Quatro peças essenciais para cortar, descascar e trinchar sem precisar de um jogo grande ocupando a gaveta",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "O Jogo de Facas Tramontina Plenus é uma boa escolha para quem quer um conjunto prático, com as peças que mais se usam na cozinha: uma faca de chef, uma para desossar, uma pequena para legumes e um garfo trinchante. Segundo a Tramontina, as lâminas de aço inox recebem tratamento térmico para manter o fio por mais tempo, e os cabos de polipropileno são mais resistentes. A ficha do fabricante não informa forjamento, e a faca chef tem tamanho moderado, mas para o uso diário de uma casa ou de quem está montando a primeira cozinha, ele cumpre bem o papel.",
+    "visao_geral": [
+      "Sabe aquela hora em que você precisa picar uma cebola, fatiar um frango e trinchar uma peça de carne, e só encontra uma faca cega e um garfo emprestado? Ou quando a gaveta está cheia de facas diferentes, nenhuma delas adequada para a tarefa certa? Um jogo bem escolhido resolve isso sem ocupar espaço demais.",
+      "É exatamente essa a proposta do Jogo Plenus da Tramontina. As quatro peças cobrem as tarefas mais comuns: a faca chef de 7 polegadas para cortes gerais, a faca para desossar de 5 polegadas para separar carnes e peixes, a faca para legumes e frutas de 3 polegadas para descascar e cortes finos, e o garfo trinchante para segurar e fatiar carnes assadas. Segundo a Tramontina, as lâminas de aço inox passam por tratamento térmico, o que ajuda a manter o fio por mais tempo na rotina.",
+      "No uso diário, a lâmina da faca chef é o que você mais vai usar. Ela pega bem para legumes, carnes e temperos, e a faca de desossar ajuda quando você precisa separar a carne do osso sem forçar. Uma dica prática: mantenha a faca pequena para tarefas delicadas, como tirar a casca de uma maçã ou cortar um tomate, porque a lâmina curta dá mais controle nesses cortes.",
+      "Os cabos são de polipropileno preto, um material leve e resistente. Segundo a Tramontina, eles podem ir à lava-louças, o que facilita a limpeza depois de uma refeição com muita gordura. Ainda assim, a limpeza à mão com detergente neutro e esponja macia, sem abrasivos, é o cuidado indicado para conservar as lâminas, e vale a pena secar bem cada peça antes de guardar, para evitar manchas e ferrugem.",
+      "Um último cuidado: as peças são de uso doméstico e devem ficar longe de crianças, porque as lâminas são afiadas. Antes do primeiro uso, lave e seque todas as peças. Confira no anúncio se a composição do jogo corresponde às quatro peças descritas aqui (faca chef, faca para desossar, faca para legumes e garfo trinchante), e também a garantia de 90 dias para vícios ou defeitos de fabricação, indicada pelo fabricante."
+    ],
+    "especificacoes": [
+      { "chave": "Marca / Fabricante", "valor": "Tramontina" },
+      { "chave": "Linha", "valor": "Plenus" },
+      { "chave": "Conteúdo do jogo", "valor": "4 peças: faca chef 7 polegadas, faca para desossar 5 polegadas, faca para legumes e frutas 3 polegadas e garfo trinchante" },
+      { "chave": "Material da lâmina", "valor": "Aço inox, com tratamento térmico" },
+      { "chave": "Material do cabo", "valor": "Polipropileno preto" },
+      { "chave": "Lava-louças", "valor": "Sim, segundo a Tramontina" },
+      { "chave": "Dimensões da embalagem", "valor": "38 cm x 16 cm x 2,5 cm (altura x comprimento x largura)" },
+      { "chave": "Peso da embalagem", "valor": "250 g" },
+      { "chave": "Garantia", "valor": "90 dias para vícios ou defeitos de fabricação" },
+      { "chave": "Origem", "valor": "Fabricado no Brasil, segundo a marca" }
+    ],
+    "pontos_fortes": [
+      "Quatro peças com funções diferentes, cobrindo corte geral, desossa, legumes e trinchamento",
+      "Lâminas de aço inox com tratamento térmico, que segundo a Tramontina melhoram a durabilidade do fio",
+      "Cabos de polipropileno resistentes e leves, fáceis de segurar no uso diário",
+      "Pode ir à lava-louças, segundo a fabricante, o que simplifica a limpeza",
+      "Formato compacto, que cabe em uma gaveta comum sem ocupar muito espaço"
+    ],
+    "pontos_atencao": [
+      "A faca chef é de tamanho moderado, então para cortes de carne muito grandes ou trabalho pesado, uma faca maior pode ser mais confortável",
+      "Segundo a Tramontina, o jogo pode ir à lava-louças, mas a limpeza à mão ajuda a preservar o fio por mais tempo",
+      "A ficha do fabricante não informa forjamento nem detalhes de geometria da lâmina, então, para uso intenso, vale comparar com outros modelos antes de decidir"
+    ],
+    "para_quem_e": "Para quem está montando a primeira cozinha, quer um conjunto prático com as peças essenciais ou precisa de facas para o uso diário em casa.",
+    "para_quem_nao_e": "Para quem cozinha profissionalmente ou busca facas de aço forjado de alto padrão, com lâmina e cabo de maior porte."
   }
 ];
