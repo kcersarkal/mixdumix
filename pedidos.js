@@ -2961,18 +2961,54 @@ window.PEDIDOS = [
       "Um último cuidado: a ficha da Nestlé lista derivados de trigo e glúten entre os alergênicos, então ele não serve para quem precisa evitar glúten. Também não é indicado para menores de 1 ano. Depois de aberta a lata, a Nestlé recomenda consumir o conteúdo em até 30 dias. Antes de comprar, confira no anúncio o peso e a versão do produto."
     ],
     "especificacoes": [
-      { "chave": "Marca", "valor": "Nestlé (linha NINHO)" },
-      { "chave": "Produto", "valor": "Ninho Fases 1+ (composto lácteo para primeira infância)" },
-      { "chave": "Faixa etária indicada", "valor": "1 a 3 anos" },
-      { "chave": "Peso líquido", "valor": "1,2 kg" },
-      { "chave": "Modo de preparo", "valor": "7 colheres-medida (32 g) em 180 ml de água morna ou fria, segundo a Nestlé" },
-      { "chave": "Colher-medida", "valor": "4,6 g, segundo a Nestlé" },
-      { "chave": "Proteínas (por 100 g)", "valor": "13 g, segundo a Nestlé" },
-      { "chave": "Cálcio (por 100 g)", "valor": "525 mg, segundo a Nestlé" },
-      { "chave": "Ferro (por 100 g)", "valor": "7,4 mg, segundo a Nestlé" },
-      { "chave": "Vitamina D (por 100 g)", "valor": "9,7 µg, segundo a Nestlé" },
-      { "chave": "Alergênicos", "valor": "Contém derivados de trigo e glúten; pode conter soja, centeio, cevada e aveia, segundo a Nestlé" },
-      { "chave": "Conservação", "valor": "Após aberta, consumir em até 30 dias; sensível à umidade, segundo a Nestlé" }
+      {
+        "chave": "Marca",
+        "valor": "Nestlé (linha NINHO)"
+      },
+      {
+        "chave": "Produto",
+        "valor": "Ninho Fases 1+ (composto lácteo para primeira infância)"
+      },
+      {
+        "chave": "Faixa etária indicada",
+        "valor": "1 a 3 anos"
+      },
+      {
+        "chave": "Peso líquido",
+        "valor": "1,2 kg"
+      },
+      {
+        "chave": "Modo de preparo",
+        "valor": "7 colheres-medida (32 g) em 180 ml de água morna ou fria, segundo a Nestlé"
+      },
+      {
+        "chave": "Colher-medida",
+        "valor": "4,6 g, segundo a Nestlé"
+      },
+      {
+        "chave": "Proteínas (por 100 g)",
+        "valor": "13 g, segundo a Nestlé"
+      },
+      {
+        "chave": "Cálcio (por 100 g)",
+        "valor": "525 mg, segundo a Nestlé"
+      },
+      {
+        "chave": "Ferro (por 100 g)",
+        "valor": "7,4 mg, segundo a Nestlé"
+      },
+      {
+        "chave": "Vitamina D (por 100 g)",
+        "valor": "9,7 µg, segundo a Nestlé"
+      },
+      {
+        "chave": "Alergênicos",
+        "valor": "Contém derivados de trigo e glúten; pode conter soja, centeio, cevada e aveia, segundo a Nestlé"
+      },
+      {
+        "chave": "Conservação",
+        "valor": "Após aberta, consumir em até 30 dias; sensível à umidade, segundo a Nestlé"
+      }
     ],
     "pontos_fortes": [
       "Indicado pelo fabricante para crianças de 1 a 3 anos, com a faixa etária informada na ficha técnica.",
@@ -3017,15 +3053,42 @@ window.PEDIDOS = [
       "Um último cuidado: as cores informadas nos anúncios variam entre amarelo, azul, rosa e verde, então confira no anúncio quais tonalidades vêm no pack antes de comprar. A quantidade é de quatro unidades, e o cheiro de Mentos é um detalhe de estilo que pode agradar ou não, dependendo de quem vai usar."
     ],
     "especificacoes": [
-      { "chave": "Marca", "valor": "Compactor (linha Destaq Mentos)" },
-      { "chave": "Quantidade", "valor": "4 unidades por pack" },
-      { "chave": "Cores", "valor": "Amarelo, azul, rosa e verde, segundo a Shopee; confira no anúncio" },
-      { "chave": "Ponta", "valor": "Chanfrada, com traço entre 1 e 4 mm, segundo a Shopee" },
-      { "chave": "Formato do corpo", "valor": "Anatômico em formato de D, segundo a Compactor" },
-      { "chave": "Tampa", "valor": "Com clipe para pendurar, segundo a Compactor" },
-      { "chave": "Aroma", "valor": "Cheiro de Mentos, segundo a Compactor" },
-      { "chave": "Uso", "valor": "Serve para destros e canhotos, segundo a Shopee" },
-      { "chave": "Código (EAN)", "valor": "7896572039660, segundo a Lupel" }
+      {
+        "chave": "Marca",
+        "valor": "Compactor (linha Destaq Mentos)"
+      },
+      {
+        "chave": "Quantidade",
+        "valor": "4 unidades por pack"
+      },
+      {
+        "chave": "Cores",
+        "valor": "Amarelo, azul, rosa e verde, segundo a Shopee; confira no anúncio"
+      },
+      {
+        "chave": "Ponta",
+        "valor": "Chanfrada, com traço entre 1 e 4 mm, segundo a Shopee"
+      },
+      {
+        "chave": "Formato do corpo",
+        "valor": "Anatômico em formato de D, segundo a Compactor"
+      },
+      {
+        "chave": "Tampa",
+        "valor": "Com clipe para pendurar, segundo a Compactor"
+      },
+      {
+        "chave": "Aroma",
+        "valor": "Cheiro de Mentos, segundo a Compactor"
+      },
+      {
+        "chave": "Uso",
+        "valor": "Serve para destros e canhotos, segundo a Shopee"
+      },
+      {
+        "chave": "Código (EAN)",
+        "valor": "7896572039660, segundo a Lupel"
+      }
     ],
     "pontos_fortes": [
       "Quatro cores em um único pack, o que facilita separar categorias de anotações sem comprar cada cor à parte.",
@@ -3044,5 +3107,14 @@ window.PEDIDOS = [
     "para_quem_nao_e": "Quem precisa de marca-texto sem aroma ou usa papel muito fino, que pode deixar a tinta aparecer no verso.",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0CJSZN395?tag=mdm0c7-20"
+  },
+  {
+    "id": "B0BGNMF1WW",
+    "asin": "B0BGNMF1WW",
+    "titulo": "Vonder, Parafusadeira a Bateria 3,6 V, Carregador Bivolt, Jogo com 12",
+    "imagem": "https://m.media-amazon.com/images/I/71ZQEMq8N7L._AC_SL1500_.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0BGNMF1WW?tag=mdm0c7-20",
+    "descricao": "6001120360"
   }
 ];
