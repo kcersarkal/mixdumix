@@ -2817,5 +2817,14 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0GR1DZZZX?tag=mdm0c7-20",
     "descricao": "Cancelamento de ruído ativo e 2 microfones integrados garantem chamadas nítidas e imersão sonora sem interferências externas. Design Over Ear sem fio na cor Azul, com conectividade Bluetooth para liberdade de movimento sem cabos. Compatível com celulares, tablets, notebooks, desktops, televisores, consoles de jogos e alto-falantes inteligentes"
+  },
+  {
+    "id": "B09WTLQ53R",
+    "asin": "B09WTLQ53R",
+    "titulo": "Ninho Fases 1 - Fórmula Infantil, 1.2 kg (Pacote de 1)",
+    "imagem": "https://m.media-amazon.com/images/I/61v0qgE-ILL._AC_SL1200_.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B09WTLQ53R?tag=mdm0c7-20",
+    "descricao": "Tamanho: 1,2kg. Sabor: leite. O produto não contém glútenO NINHO Fases 1+ é uma fórmula infantil rica em vitaminas e minerais.. Composição fortalece as defesas naturais das crianças e contribui para o funcionamento adequado do intestino. Faixa etária apropriada 1 a 3 anos"
   }
 ];
