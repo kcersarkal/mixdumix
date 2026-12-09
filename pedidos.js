@@ -3298,5 +3298,14 @@ window.PEDIDOS = [
     ],
     "para_quem_e": "Para quem pega ônibus, trabalha em ambiente barulhento ou faz muitas chamadas e quer foco com bateria longa e conforto no dia a dia.",
     "para_quem_nao_e": "Para quem busca som de estúdio, quer um fone de treino para correr ou prefere um modelo pequeno de bolso."
+  },
+  {
+    "id": "B0CLDRS18S",
+    "asin": "B0CLDRS18S",
+    "titulo": "WAP Aspirador de Pó Automotivo Car 12V2, Portátil, 420ml, com Recipiente Removível e Filtro Lavável, 180W 12VDC",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0CLDRS18S?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
