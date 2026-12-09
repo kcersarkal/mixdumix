@@ -9261,6 +9261,60 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem cozinha para até quatro pessoas e quer fritura crocante com menos óleo, com a opção de grelhar.",
     "para_quem_nao_e": "Para quem precisa de painel digital, de muita potência ou cozinha para uma família grande."
+  },
+  {
+    "asin": "B0FTYRCKH8",
+    "id": "ferro-estacao-vapor-arno-express-force-ssef-1700w",
+    "titulo": "Ferro com Estação de Vapor Arno Express Force SSEF 1700W (Azul)",
+    "subtitulo": "Vapor pressurizado de 5,7 bar para quem passa montanhas de roupa e não quer passar a tarde no ferro",
+    "categoria": "Casa & Eletro",
+    "imagem": "assets/produtos/ferro-estacao-vapor-arno-express-force-ssef-1700w.jpg",
+    "data_revisao": "2026-12-09",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "A Arno Express Force SSEF é uma estação de vapor de 1700 W para quem passa muita roupa de algodão, jeans e linho. Segundo a Arno, ela entrega até 3x mais vapor que um ferro tradicional, e o reservatório de 1,7 litro reduz as paradas para abastecer. O principal motivo para escolher é a força do vapor. A ressalva é que o ajuste de temperatura é manual, então é preciso atenção para não queimar roupas.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0FTYRCKH8?tag=mdm0c7-20",
+        "destaque": "Confira a versão, a voltagem e as condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela pilha de roupa que parece nunca acabar, com jeans, lençol e camisa de linho amassados? Com um ferro comum, cada peça leva um tempo, e a tarde escorre junto com o vinco.",
+      "O diferencial da Arno Express Force é a caldeira pressurizada de 5,7 bar. Segundo a Arno, ela entrega até 3x mais vapor que um ferro a vapor tradicional. Na prática, o vapor entra no tecido seco com mais força, e isso ajuda a desfazer vincos de peças grossas em menos passadas.",
+      "No dia a dia, o que mais chama atenção é o reservatório removível de 1,7 litro. Você enche na torneira e passa bastante peça sem parar para abastecer. No teste do TechTudo, a pegada foi confortável e a base de cerâmica Xpress Glide deslizou bem, mesmo com peças pesadas.",
+      "Sobre o desempenho, a Arno informa vapor contínuo de 90 g/min e vapor extra de até 280 g/min na versão de 127V. Segundo a mesma marca, o aquecimento leva cerca de 2 minutos, e o modo ECO economiza até 20% de energia.",
+      "Uma dica de uso real: separe as peças por tipo e comece pelas sintéticas, que pedem menos calor, indo para o algodão depois. Segundo o Comprando Melhor, quando você passa de um jeans pesado direto para uma blusa de poliéster, é preciso esperar a base esfriar antes de encostar no tecido.",
+      "O cuidado mais importante é com o disco de temperatura, que é manual. Ainda segundo o Comprando Melhor, se o ferro ficar parado sobre um tecido fino na temperatura máxima, a roupa pode queimar, e o desligamento automático não é rápido o bastante para evitar isso. Desligue a estação assim que terminar.",
+      "Um último cuidado: a voltagem. A Arno indica 127V com 1700 W, e a versão de 220V tem 2010 W, então são códigos diferentes. Confira 127V ou 220V no anúncio antes de comprar, porque o modelo não é bivolt."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "Express Force SSEF, referência 1830009657, segundo a Arno" },
+      { "chave": "Potência", "valor": "1700 W em 127V (2010 W em 220V), segundo a Arno" },
+      { "chave": "Pressão do vapor", "valor": "5,7 bar, segundo a Arno" },
+      { "chave": "Vapor contínuo", "valor": "90 g/min em 127V, segundo a Arno" },
+      { "chave": "Vapor extra", "valor": "até 280 g/min em 127V, segundo a Arno" },
+      { "chave": "Reservatório", "valor": "1,7 litro, removível, segundo a Arno" },
+      { "chave": "Base", "valor": "Cerâmica Xpress Glide, segundo a Arno" },
+      { "chave": "Tempo de aquecimento", "valor": "cerca de 2 minutos, segundo a Arno" },
+      { "chave": "Conexão", "valor": "ferro ligado à estação por cabo, segundo o TechTudo" },
+      { "chave": "Cor", "valor": "azul e branco, segundo a Arno" },
+      { "chave": "Garantia", "valor": "12 meses, segundo a Arno" }
+    ],
+    "pontos_fortes": [
+      "Caldeira pressurizada de 5,7 bar, que faz o vapor penetrar tecidos secos, segundo a Arno",
+      "Reservatório removível de 1,7 litro, para passar muitas peças sem parar para abastecer, segundo a Arno",
+      "Base de cerâmica Xpress Glide, que desliza bem sobre peças pesadas, segundo a Arno e o Comprando Melhor",
+      "Vapor extra de até 280 g/min em 127V, útil para vincos mais difíceis, segundo a Arno",
+      "Pegada confortável e bom deslizamento, segundo o TechTudo",
+      "Modo ECO, que economiza até 20% de energia, segundo a Arno",
+      "Desligamento automático, para mais segurança quando a estação fica ligada, segundo a Arno"
+    ],
+    "pontos_atencao": [
+      "O ajuste de temperatura é manual, por disco, sem controle inteligente, segundo o Comprando Melhor",
+      "Se esquecido sobre um tecido fino em temperatura alta, pode queimar a roupa, segundo o Comprando Melhor",
+      "O conjunto ocupa mais espaço que um ferro comum, e o ferro fica ligado à estação por cabo, segundo o TechTudo",
+      "Exige cuidado com o sistema de água e com a limpeza da base, seguindo as orientações da fabricante, segundo o TechTudo"
+    ],
+    "para_quem_e": "Para quem passa muita roupa de algodão, jeans e linho e quer ganhar tempo com um vapor forte.",
+    "para_quem_nao_e": "Para quem passa pouca roupa, tem pouco espaço em casa ou usa muitos tecidos delicados e quer um ferro sem ajuste manual de temperatura."
   }
 ];
 
