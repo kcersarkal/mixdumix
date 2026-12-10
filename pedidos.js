@@ -3307,5 +3307,14 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0CLDRS18S?tag=mdm0c7-20",
     "descricao": ""
+  },
+  {
+    "id": "B0DNRC3F27",
+    "asin": "B0DNRC3F27",
+    "titulo": "Eco Orange - Desengraxante ? base de D'Limoneno -(Nova Embalagem)1 Litro - Renko",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0DNRC3F27?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
