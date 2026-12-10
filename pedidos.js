@@ -3312,9 +3312,54 @@ window.PEDIDOS = [
     "id": "B0DNRC3F27",
     "asin": "B0DNRC3F27",
     "titulo": "Eco Orange - Desengraxante ? base de D'Limoneno -(Nova Embalagem)1 Litro - Renko",
-    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "imagem": "assets/pedidos/B0DNRC3F27.jpg",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0DNRC3F27?tag=mdm0c7-20",
-    "descricao": ""
+    "descricao": "Desengraxante concentrado de base D'Limoneno, da Renko, para tirar graxa, óleo e fuligem de peças, pisos e até roupas, com diluição ajustável.",
+    "categoria": "Casa & Eletro",
+    "subtitulo": "Tire graxa, óleo e fuligem de peças, pisos e roupas com um concentrado de base natural, sem depender de alcalinos fortes",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "O Eco-Orange é um desengraxante concentrado de base D'Limoneno para quem precisa tirar sujeira pesada com uma opção que, segundo a Renko, dispensa alcalinos fortes e solventes clorados. Seu principal diferencial é a diluição flexível: você ajusta a força da solução conforme o nível de sujeira. Não é um produto pronto para uso, então vale para quem aceita diluir e seguir as indicações do fabricante.",
+    "visao_geral": [
+      "Sabe aquela gordura grudada no motor, na peça da oficina ou no chão da garagem que parece não sair de jeito nenhum? Ou a mancha de batom e o chiclete que ficaram presos na roupa? Para esses casos, muita gente recorre a produtos muito alcalinos ou a solventes fortes, que incomodam a pele e podem agredir a superfície.",
+      "Segundo a Renko, o Eco-Orange é formulado com tensoativos biodegradáveis e D'Limoneno, um solvente de origem natural. O fabricante afirma que ele dissolve graxas, óleos e fuligem sem danificar o substrato nem a tinta de superfícies pintadas, e que os agentes antirredepositantes impedem que a sujeira volte a grudar durante a lavagem.",
+      "Por ser concentrado, ele precisa ser diluído antes do uso. O boletim técnico indica 1 parte de produto para 39 de água (1:40) em sujeira leve, 1:20 em sujeira média e de 1:5 a 1:10 em sujeira pesada. Pode ser usado frio ou a quente, até 60 °C, por imersão, pulverização ou manualmente. Aplique a solução, deixe agir de 5 a 10 minutos, esfregue com esponja, escova ou mop e enxágue com água.",
+      "Uma dica de uso real: comece sempre pela diluição mais fraca e só aumente a concentração se a sujeira resistir. Para roupas, o fabricante indica o produto na remoção de chiclete, cola, batom e graxa, e diz que ele pode ser colocado no processo de lavagem de máquinas industriais.",
+      "Um último cuidado: a Renko indica o produto principalmente para pisos frios industriais, motores, máquinas e peças metálicas. Confira se a embalagem é a de 1 litro, porque a marca também vende 5 litros e 20 litros. Antes de usar, leia o rótulo e a ficha de segurança (FDS) no site da Renko, e lembre que o pH é alcalino, entre 9,0 e 11,4 segundo o boletim técnico."
+    ],
+    "especificacoes": [
+      { "chave": "Fabricante", "valor": "Renko" },
+      { "chave": "Produto", "valor": "Eco-Orange Desengraxante a base de D'Limoneno" },
+      { "chave": "Tipo", "valor": "Concentrado, deve ser diluído antes do uso" },
+      { "chave": "Aparência", "valor": "Líquido" },
+      { "chave": "Cor", "valor": "Alaranjado" },
+      { "chave": "Odor", "valor": "Característico (cítrico)" },
+      { "chave": "pH", "valor": "9,0 a 11,40 (segundo o boletim técnico)" },
+      { "chave": "Densidade", "valor": "0,950 a 0,980 g/mL" },
+      { "chave": "Brix", "valor": "Acima de 30%" },
+      { "chave": "Ingrediente ativo", "valor": "D'Limoneno e ácido dodecil benzeno sulfonato de sódio" },
+      { "chave": "Diluição", "valor": "1:40 (sujeira leve), 1:20 (média), 1:5 a 1:10 (pesada)" },
+      { "chave": "Temperatura de uso", "valor": "Frio ou até 60 °C" },
+      { "chave": "Embalagem deste modelo", "valor": "1 litro, em plástico" },
+      { "chave": "Embalagens disponíveis", "valor": "6 x 1 L, 2 x 5 L e 20 L" },
+      { "chave": "Prazo de validade", "valor": "36 meses a partir da fabricação" },
+      { "chave": "Registro", "valor": "Saneante notificado na Anvisa, nº 25351.723771/2018-57" }
+    ],
+    "pontos_fortes": [
+      "Base de D'Limoneno, um solvente de origem natural e prontamente biodegradável (segundo a Renko).",
+      "Diluição ajustável, de 1:40 para sujeira leve até 1:5 para sujeira pesada (boletim técnico).",
+      "Dissolve graxas, óleos e fuligem sem danificar o substrato nem a tinta de superfícies pintadas (segundo a Renko).",
+      "Dispensa desengraxantes fortemente alcalinos e solventes clorados, segundo o fabricante.",
+      "Também serve para tecidos, na remoção de chiclete, cola, batom e graxa.",
+      "Embalagem reciclável, segundo o boletim técnico."
+    ],
+    "pontos_atencao": [
+      "É concentrado: o resultado depende de diluir na proporção certa para cada nível de sujeira.",
+      "O pH é alcalino (9,0 a 11,4). Teste em uma área pequena antes de usar em superfícies delicadas.",
+      "A indicação principal é industrial e profissional. Para uso doméstico, confira a indicação no rótulo."
+    ],
+    "para_quem_e": "Para quem precisa de um desengraxante de base natural para garagem, oficina, máquinas, pisos frios ou roupas com chiclete e graxa, e quer ajustar a força da solução conforme a sujeira.",
+    "para_quem_nao_e": "Para quem procura um produto pronto para uso em spray, sem diluição, ou quer usar em superfícies delicadas sem fazer teste antes."
   }
 ];
