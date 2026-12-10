@@ -9315,6 +9315,59 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem passa muita roupa de algodão, jeans e linho e quer ganhar tempo com um vapor forte.",
     "para_quem_nao_e": "Para quem passa pouca roupa, tem pouco espaço em casa ou usa muitos tecidos delicados e quer um ferro sem ajuste manual de temperatura."
+  },
+  {
+    "asin": "B0CX1TKC62",
+    "id": "liquidificador-philips-walita-serie-3000-hr2270-1000w-110v",
+    "titulo": "Liquidificador Philips Walita Série 3000 Turbo 1000W (Preto, 110V, HR2270/91)",
+    "subtitulo": "Potência de sobra para gelo e frutas, com uma jarra grande e lavável na lava-louças",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/liquidificador-philips-walita-serie-3000-hr2270-1000w-110v.jpg",
+    "data_revisao": "2026-12-10",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Para quem quer um liquidificador potente para o dia a dia, com lâminas que trituram gelo e uma jarra de 3 litros que cabe receitas para a família toda. Segundo a Philips Walita, o motor de 1000W e as 4 lâminas ProBlend são o principal motivo para escolher este modelo. Confirme a voltagem no anúncio antes de comprar.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0CX1TKC62?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquele suco de manhã que sempre sai com pedaços de gelo ou fibras que grudam no copo? Ou aquela sopa que fica granulada porque o liquidificador não deu conta? Esse tipo de problema é o que mais aborrece quem usa o aparelho todo dia.",
+      "Segundo a Philips Walita, o Liquidificador Série 3000 Turbo tem motor de 1000W e 4 lâminas de aço inox com a tecnologia ProBlend. Na prática, a jarra em formato de diamante faz o alimento voltar para as lâminas, o que ajuda a triturar frutas, legumes e até gelo sem precisar ficar parando para empurrar os ingredientes.",
+      "No uso do dia a dia, a jarra de plástico SAN tem capacidade total de 3 litros e cerca de 2 litros úteis, segundo a Walita. Isso ajuda quando você faz uma receita grande para a família e não precisa dividir em duas batidas. A tampa tem abertura para colocar ingredientes com o aparelho ligado, útil para ir adicionando água ou gelo aos poucos.",
+      "Uma dica de uso real: quando for bater algo mais denso, como gelo ou cenoura crua, comece na velocidade baixa e use a função pulsar em curtos intervalos. Assim você evita que a mistura fique presa na parte de cima da jarra e ainda ganha uma textura mais uniforme.",
+      "Na hora de limpar, as peças removíveis e a jarra são indicadas para lava-louças, segundo a Walita, o que facilita bastante a rotina. O aparelho também tem trava de segurança: ele só funciona quando a jarra está bem travada, o que protege você e o motor.",
+      "Um último cuidado: a voltagem é o ponto que mais exige atenção. O anúncio da Amazon indica 110V, mas o catálogo da Walita lista a versão HR2270/91 como 127V, e a versão 220V aparece como HR2270/90. Confira no anúncio, antes de comprar, se a voltagem informada é a sua, porque ligar no sistema errado pode danificar o motor."
+    ],
+    "especificacoes": [
+      { "chave": "Potência", "valor": "1000W (segundo a Philips Walita)" },
+      { "chave": "Lâminas", "valor": "4 lâminas de aço inox, tecnologia ProBlend" },
+      { "chave": "Velocidades", "valor": "5 velocidades com função pulsar" },
+      { "chave": "Capacidade da jarra", "valor": "3 litros total, cerca de 2 litros úteis (jarra SAN)" },
+      { "chave": "Peças", "valor": "Jarra e peças removíveis, indicadas para lava-louças" },
+      { "chave": "Segurança", "valor": "Trava de segurança na jarra e pés antiderrapantes" },
+      { "chave": "Garantia", "valor": "2 anos, segundo a Walita (confira as condições no anúncio)" },
+      { "chave": "Voltagem", "valor": "Confira no anúncio: 110V na Amazon, 127V no catálogo da Walita para o modelo HR2270/91" },
+      { "chave": "Cor", "valor": "Preta" }
+    ],
+    "pontos_fortes": [
+      "Motor de 1000W, segundo a fabricante, para triturar gelo e frutas com mais facilidade",
+      "Tecnologia ProBlend com 4 lâminas, que mantém a mistura circulando para uma textura mais uniforme",
+      "Jarra de 3 litros, útil para receitas grandes sem precisar bater em duas etapas",
+      "Função pulsar e 5 velocidades para controlar a textura de cada preparo",
+      "Peças removíveis que podem ir na lava-louças, segundo a Walita, o que facilita a limpeza",
+      "Trava de segurança que impede o funcionamento com a jarra mal encaixada"
+    ],
+    "pontos_atencao": [
+      "A voltagem do anúncio (110V) precisa ser conferida com o catálogo do fabricante, que lista o HR2270/91 como 127V",
+      "A jarra é de plástico SAN, então não é a melhor opção para quem prefere vidro",
+      "Confira no anúncio o número de velocidades e a voltagem da versão que você está comprando, já que a Walita publica mais de uma variação do mesmo modelo"
+    ],
+    "para_quem_e": "Para quem prepara sucos, vitaminas, molhos e receitas para a família e quer um liquidificador potente com jarra grande.",
+    "para_quem_nao_e": "Para quem prefere jarra de vidro ou não consegue conferir a voltagem antes da compra."
   }
 ];
 
