@@ -9368,6 +9368,65 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem prepara sucos, vitaminas, molhos e receitas para a família e quer um liquidificador potente com jarra grande.",
     "para_quem_nao_e": "Para quem prefere jarra de vidro ou não consegue conferir a voltagem antes da compra."
+  },
+  {
+    "asin": "B09SVR1XR5",
+    "id": "liquidificador-electrolux-ebs30-700w-127v",
+    "titulo": "Liquidificador Electrolux EBS30 Experience 700W com Jarra de Vidro 1,5L (Inox, 127V)",
+    "subtitulo": "Vitamina, suco e gelo triturado numa jarra de vidro que não absorve odores e é fácil de limpar",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/liquidificador-electrolux-ebs30-700w-127v.jpg",
+    "data_revisao": "2026-12-10",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem quer trocar o liquidificador de plástico manchado por um modelo de vidro que dure, o Electrolux EBS30 é uma escolha sólida. A jarra de vidro não absorve odor nem mancha, as lâminas de inox são removíveis para a limpeza e o motor de 700 W dá conta de vitaminas, sucos, molhos e gelo para a família. Não é o motor mais forte da prateleira, então para massas muito pesadas vale olhar um modelo mais potente, mas no dia a dia é um aparelho prático e bonito na bancada.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B09SVR1XR5?tag=mdm0c7-20",
+        "destaque": "Confira preço, voltagem e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Quem faz vitamina de manhã conhece a cena: o liquidificador de plástico que ainda cheira à cebola do jantar de ontem, a jarra arranhada que já não brilha e o copo que parece pequeno demais para a família toda. O Electrolux EBS30 foi pensado para quem quer resolver essas três coisas de uma vez, com um copo de vidro que pode ir na lava-louças.",
+      "A jarra de vidro é o grande diferencial. Segundo a Electrolux, ela não absorve odores nem manchas, o que faz diferença para quem bate suco de acerola num dia e sopa de cenoura no outro. A capacidade útil é de 1,5 litro e a total de 1,95 litro, um volume que atende bem o café da manhã da casa.",
+      "No uso diário, o painel tem 5 velocidades e a função pulsar, que é a melhor aliada na hora de triturar gelo ou ingredientes duros. Dica de uso: para gelo ou frutas congeladas, comece na velocidade baixa e use pulsos curtos antes de subir a velocidade, assim o motor não fica forçado de uma vez.",
+      "As quatro lâminas de aço inox são do sistema TruFlow, que, segundo a Electrolux, cria um efeito de giro para misturar os ingredientes de forma mais homogênea. As lâminas são removíveis, e isso agrada quem lava louça à mão: basta soltar e enxaguar, sem o risco de deixar resíduo grudado no fundo.",
+      "Na limpeza, além da jarra e das lâminas, a tampa e o copo de medição podem ir na lava-louças, segundo a Electrolux. A tampa tem dosador para colocar ingredientes com o aparelho ligado, e a base tem pés antiderrapantes e enrolador de cabo, o que deixa a bancada organizada.",
+      "Um último cuidado: a Electrolux recomenda não bater líquido muito quente no copo de vidro. Espere esfriar um pouco antes de bater sopa ou caldo e deixe a tampa aberta para sair o vapor. Também confira no anúncio a voltagem de 127V, porque existe versão de 220V do mesmo modelo."
+    ],
+    "especificacoes": [
+      { "chave": "Marca / Modelo", "valor": "Electrolux Experience EBS30" },
+      { "chave": "Potência", "valor": "700 W" },
+      { "chave": "Voltagem", "valor": "127V (existe versão 220V do mesmo modelo)" },
+      { "chave": "Jarra", "valor": "Vidro, 1,5 L útil e 1,95 L total" },
+      { "chave": "Lâminas", "valor": "4 lâminas de aço inox removíveis, sistema TruFlow" },
+      { "chave": "Velocidades", "valor": "5 velocidades com função pulsar" },
+      { "chave": "Tampa", "valor": "Com dosador para adicionar ingredientes" },
+      { "chave": "Acabamento", "valor": "Aço inox escovado e preto" },
+      { "chave": "Peças laváveis", "valor": "Copo, tampa e lâminas na lava-louças, segundo a Electrolux" },
+      { "chave": "Recursos", "valor": "Pés antiderrapantes e enrolador de cabo" },
+      { "chave": "Dimensões (A x L x P)", "valor": "39,5 x 19,5 x 19,6 cm" },
+      { "chave": "Peso", "valor": "2,98 kg" },
+      { "chave": "Garantia", "valor": "1 ano, segundo a Electrolux" }
+    ],
+    "pontos_fortes": [
+      "Jarra de vidro que não absorve odores nem manchas, segundo a Electrolux",
+      "Motor de 700 W para vitaminas, sucos, molhos e gelo",
+      "Cinco velocidades e função pulsar para controlar a textura",
+      "Lâminas de inox removíveis, mais fáceis de limpar",
+      "Tampa com dosador para adicionar ingredientes sem desligar",
+      "Copo, tampa e lâminas podem ir na lava-louças, segundo a Electrolux",
+      "Pés antiderrapantes e enrolador de cabo para deixar a bancada organizada"
+    ],
+    "pontos_atencao": [
+      "Com 700 W, o motor é mais modesto que o de modelos de 1000 W ou mais, então massas muito pesadas pedem outro aparelho",
+      "Não é indicado para bater líquidos muito quentes no copo de vidro",
+      "Não tem programas automáticos nem timer",
+      "Nesta versão é 127V: confira a voltagem no anúncio antes de comprar"
+    ],
+    "para_quem_e": "Para quem quer um liquidificador de vidro para o dia a dia, com jarra grande, lâminas fáceis de tirar e limpeza sem complicação.",
+    "para_quem_nao_e": "Para quem prepara massa de pão ou bolo com frequência, ou precisa bater muito gelo e ingredientes duros todos os dias."
   }
 ];
 
