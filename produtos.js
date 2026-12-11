@@ -9427,6 +9427,58 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer um liquidificador de vidro para o dia a dia, com jarra grande, lâminas fáceis de tirar e limpeza sem complicação.",
     "para_quem_nao_e": "Para quem prepara massa de pão ou bolo com frequência, ou precisa bater muito gelo e ingredientes duros todos os dias."
+  },
+  {
+    "asin": "B08R94FWP4",
+    "id": "fritadeira-britania-bfr21p-4l-127v",
+    "titulo": "Fritadeira Britânia Air Fry BFR21P 4L (Preta, 1500 W, 127V)",
+    "subtitulo": "Batata crocante com pouquíssimo óleo, sem tela nem complicação, para quem quer começar a usar air fryer agora",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/fritadeira-britania-bfr21p-4l-127v.jpg",
+    "data_revisao": "2026-12-11",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "A Britânia BFR21P é uma air fryer simples, que faz o básico muito bem: fritura com pouco óleo, controle fácil e desligamento automático no tempo certo. Para casais, para quem mora sozinho ou para quem está comprando a primeira fritadeira, é uma escolha prática. O ponto de atenção é que o revestimento da base pode descascar com o uso contínuo.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B08R94FWP4?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela vontade de comer batata frita em casa sem encher a panela de óleo e passar a noite limpando a cozinha? É exatamente para isso que uma air fryer existe.",
+      "A BFR21P usa ar quente circulando dentro do cesto para cozinhar a comida. A Britânia promete fritar com pouquíssimo ou nenhum óleo pela tecnologia Air Flow 360°, que o TechTudo descreve como uma circulação de ar mais eficiente no preparo. Menos óleo, na prática, quer dizer menos gordura no prato e menos cheiro de fritura pela casa.",
+      "O controle é todo manual: um seletor de temperatura de 80 °C a 200 °C e um timer de 60 minutos. Quando o tempo acaba, ela apita e desliga sozinha, então dá para ficar de olho em outra coisa sem medo de queimar. O cesto é removível e antiaderente, o que facilita servir direto da mesa e lavar depois.",
+      "No teste do TechTudo, o aparelho aqueceu rápido e preparou batata, frango empanado e pão de queijo com textura crocante e cozimento uniforme. A mesma análise indica que a capacidade de 4 litros atende bem casais ou famílias pequenas, e que para mais gente é preciso fazer em etapas.",
+      "Uma dica de uso: para batata congelada, o TechTudo sugere 200 °C por 12 a 50 minutos, sacudindo o cesto na metade do preparo para dourar por igual. Para filé, hambúrguer ou coxa de frango, a faixa indicada é de 160 °C, com tempos entre 9 e 28 minutos, conforme a quantidade.",
+      "Para manter o aparelho bonito e a antiaderência por mais tempo, a Britânia recomenda limpar com água morna, detergente neutro e esponja macia, sem palha de aço. A base nunca deve ser colocada na água, e é melhor esperar esfriar antes de limpar.",
+      "Um último cuidado: a voltagem. Este artigo é da versão 127V. O mesmo modelo existe em 220V, com outro código, então confira no anúncio antes de comprar."
+    ],
+    "especificacoes": [
+      { "chave": "Potência", "valor": "1500 W, segundo a Britânia" },
+      { "chave": "Capacidade da cuba", "valor": "4 litros" },
+      { "chave": "Capacidade do cesto", "valor": "3,4 litros" },
+      { "chave": "Controle de temperatura", "valor": "80 °C a 200 °C" },
+      { "chave": "Timer", "valor": "60 minutos, com desligamento automático" },
+      { "chave": "Cesto", "valor": "Removível, com revestimento antiaderente" },
+      { "chave": "Voltagem desta versão", "valor": "127V" },
+      { "chave": "Cor", "valor": "Preta, com detalhes prateados" },
+      { "chave": "Garantia", "valor": "12 meses, segundo a Britânia" }
+    ],
+    "pontos_fortes": [
+      "Fritura com pouquíssimo ou nenhum óleo, segundo a Britânia",
+      "Controle simples: seletor de temperatura e timer, sem precisar aprender menus",
+      "Aviso sonoro e desligamento automático ao fim do tempo, como constatado no teste do TechTudo",
+      "Aquece rápido e cozinha de forma uniforme, segundo o mesmo teste",
+      "Cesto removível e antiaderente, prático para servir e lavar",
+      "Proteção contra superaquecimento e trava de segurança no encaixe do cesto",
+      "Tamanho compacto, que cabe bem em bancadas pequenas"
+    ],
+    "pontos_atencao": [
+      "O revestimento da base pode descascar com o tempo: no teste do TechTudo, após cerca de três anos de uso contínuo, a antiaderência caiu. Formas de silicone ou papel próprio para air fryer ajudam a prolongar a vida útil",
+      "O controle é totalmente manual, sem tela, modos prontos nem programas automáticos",
+      "A capacidade de 4 litros atende bem 2 ou 3 pessoas; para família maior, o preparo será em etapas",
+      "Nesta versão é 127V: confira a voltagem no anúncio antes de comprar"
+    ],
+    "para_quem_e": "Para quem quer fritar com menos óleo, em porções pequenas ou médias, e precisa de um aparelho simples e fácil de operar.",
+    "para_quem_nao_e": "Para quem quer telas digitais, modos automáticos ou cozinha para uma família grande com frequência."
   }
 ];
 
