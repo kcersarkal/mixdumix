@@ -3329,22 +3329,70 @@ window.PEDIDOS = [
       "Um último cuidado: a Renko indica o produto principalmente para pisos frios industriais, motores, máquinas e peças metálicas. Confira se a embalagem é a de 1 litro, porque a marca também vende 5 litros e 20 litros. Antes de usar, leia o rótulo e a ficha de segurança (FDS) no site da Renko, e lembre que o pH é alcalino, entre 9,0 e 11,4 segundo o boletim técnico."
     ],
     "especificacoes": [
-      { "chave": "Fabricante", "valor": "Renko" },
-      { "chave": "Produto", "valor": "Eco-Orange Desengraxante a base de D'Limoneno" },
-      { "chave": "Tipo", "valor": "Concentrado, deve ser diluído antes do uso" },
-      { "chave": "Aparência", "valor": "Líquido" },
-      { "chave": "Cor", "valor": "Alaranjado" },
-      { "chave": "Odor", "valor": "Característico (cítrico)" },
-      { "chave": "pH", "valor": "9,0 a 11,40 (segundo o boletim técnico)" },
-      { "chave": "Densidade", "valor": "0,950 a 0,980 g/mL" },
-      { "chave": "Brix", "valor": "Acima de 30%" },
-      { "chave": "Ingrediente ativo", "valor": "D'Limoneno e ácido dodecil benzeno sulfonato de sódio" },
-      { "chave": "Diluição", "valor": "1:40 (sujeira leve), 1:20 (média), 1:5 a 1:10 (pesada)" },
-      { "chave": "Temperatura de uso", "valor": "Frio ou até 60 °C" },
-      { "chave": "Embalagem deste modelo", "valor": "1 litro, em plástico" },
-      { "chave": "Embalagens disponíveis", "valor": "6 x 1 L, 2 x 5 L e 20 L" },
-      { "chave": "Prazo de validade", "valor": "36 meses a partir da fabricação" },
-      { "chave": "Registro", "valor": "Saneante notificado na Anvisa, nº 25351.723771/2018-57" }
+      {
+        "chave": "Fabricante",
+        "valor": "Renko"
+      },
+      {
+        "chave": "Produto",
+        "valor": "Eco-Orange Desengraxante a base de D'Limoneno"
+      },
+      {
+        "chave": "Tipo",
+        "valor": "Concentrado, deve ser diluído antes do uso"
+      },
+      {
+        "chave": "Aparência",
+        "valor": "Líquido"
+      },
+      {
+        "chave": "Cor",
+        "valor": "Alaranjado"
+      },
+      {
+        "chave": "Odor",
+        "valor": "Característico (cítrico)"
+      },
+      {
+        "chave": "pH",
+        "valor": "9,0 a 11,40 (segundo o boletim técnico)"
+      },
+      {
+        "chave": "Densidade",
+        "valor": "0,950 a 0,980 g/mL"
+      },
+      {
+        "chave": "Brix",
+        "valor": "Acima de 30%"
+      },
+      {
+        "chave": "Ingrediente ativo",
+        "valor": "D'Limoneno e ácido dodecil benzeno sulfonato de sódio"
+      },
+      {
+        "chave": "Diluição",
+        "valor": "1:40 (sujeira leve), 1:20 (média), 1:5 a 1:10 (pesada)"
+      },
+      {
+        "chave": "Temperatura de uso",
+        "valor": "Frio ou até 60 °C"
+      },
+      {
+        "chave": "Embalagem deste modelo",
+        "valor": "1 litro, em plástico"
+      },
+      {
+        "chave": "Embalagens disponíveis",
+        "valor": "6 x 1 L, 2 x 5 L e 20 L"
+      },
+      {
+        "chave": "Prazo de validade",
+        "valor": "36 meses a partir da fabricação"
+      },
+      {
+        "chave": "Registro",
+        "valor": "Saneante notificado na Anvisa, nº 25351.723771/2018-57"
+      }
     ],
     "pontos_fortes": [
       "Base de D'Limoneno, um solvente de origem natural e prontamente biodegradável (segundo a Renko).",
@@ -3361,5 +3409,14 @@ window.PEDIDOS = [
     ],
     "para_quem_e": "Para quem precisa de um desengraxante de base natural para garagem, oficina, máquinas, pisos frios ou roupas com chiclete e graxa, e quer ajustar a força da solução conforme a sujeira.",
     "para_quem_nao_e": "Para quem procura um produto pronto para uso em spray, sem diluição, ou quer usar em superfícies delicadas sem fazer teste antes."
+  },
+  {
+    "id": "B07Y5M2YXJ",
+    "asin": "B07Y5M2YXJ",
+    "titulo": "vonixx REVOX 500ML",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B07Y5M2YXJ?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
