@@ -3411,12 +3411,88 @@ window.PEDIDOS = [
     "para_quem_nao_e": "Para quem procura um produto pronto para uso em spray, sem diluição, ou quer usar em superfícies delicadas sem fazer teste antes."
   },
   {
-    "id": "B07Y5M2YXJ",
+    "id": "vonixx-revox-selante-sintetico-pneus-500ml",
     "asin": "B07Y5M2YXJ",
-    "titulo": "vonixx REVOX 500ML",
-    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "titulo": "Vonixx REVOX Selante Sintético para Pneus 500ml",
+    "imagem": "assets/pedidos/B07Y5M2YXJ.jpg",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B07Y5M2YXJ?tag=mdm0c7-20",
-    "descricao": ""
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B07Y5M2YXJ?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Selante sintético para pneus da Vonixx, 500 ml, pronto para uso: dá brilho natural, repele água e lama e dura até 45 dias.",
+    "categoria": "Casa & Eletro",
+    "subtitulo": "Pneu escuro e protegido por até 45 dias, sem aquele aspecto cinza e ressecado depois da lavagem",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "3 min de leitura",
+    "veredito_resumo": "O Vonixx REVOX 500 ml é um selante sintético para pneus, pronto para uso, que dá acabamento natural sem brilho exagerado. Segundo a fabricante, ele repele água e lama e a proteção dura até 45 dias. Para quem quer pneus com aparência cuidada e reaplica de tempos em tempos, é uma escolha simples. Ele é indicado apenas para pneus, não para partes plásticas.",
+    "visao_geral": [
+      "Quem lava o carro no fim de semana conhece a cena: o pneu fica preto e bonito por uns dias, depois volta a ficar cinza e opaco, e a lama da chuva gruda em tudo. Um selante para pneus resolve isso de um jeito rápido, sem precisar esfregar nada.",
+      "O REVOX é um selante sintético pensado para proteger a borracha, renovar o aspecto e criar uma camada que repele água. Segundo a Vonixx, a fórmula é livre de solventes, não é inflamável e resiste à lama e à chuva, deixando o pneu limpo por mais tempo. Ele vem pronto para uso, sem precisar diluir.",
+      "Na prática, a aplicação é simples. Primeiro, limpe bem os pneus. Depois, com uma espuma aplicadora ou um aplicador específico, espalhe o produto de forma uniforme, cobrindo tudo sem falhas. Se quiser mais brilho, a marca recomenda uma segunda camada depois de cerca de 5 minutos. Como quanto mais produto, mais brilho, dá para ajustar o acabamento ao seu gosto.",
+      "Segundo a Vonixx, a durabilidade é de até 45 dias. Nas perguntas frequentes do site, a marca fala em 30 a 45 dias, conforme o uso e as condições. Ou seja, é uma proteção que pede reaplicação periódica, e não um tratamento permanente.",
+      "Um último cuidado: existe também a versão de 1,5 litro, então confira no anúncio se é o frasco de 500 ml. E a marca não recomenda aplicar o REVOX em partes plásticas, como para-choques e molduras, pois ele é indicado somente para pneus."
+    ],
+    "especificacoes": [
+      {
+        "chave": "Marca / Linha",
+        "valor": "Vonixx REVOX"
+      },
+      {
+        "chave": "Tipo",
+        "valor": "Selante sintético para pneus"
+      },
+      {
+        "chave": "Volume",
+        "valor": "500 ml (16,9 fl oz)"
+      },
+      {
+        "chave": "Diluição",
+        "valor": "Pronto para uso"
+      },
+      {
+        "chave": "Durabilidade",
+        "valor": "Até 45 dias, segundo a Vonixx"
+      },
+      {
+        "chave": "Acabamento",
+        "valor": "Natural, com brilho médio regulável pela quantidade aplicada"
+      },
+      {
+        "chave": "Superfície indicada",
+        "valor": "Pneus (não recomendado para partes plásticas)"
+      },
+      {
+        "chave": "Características",
+        "valor": "Hidrorrepelente, resistente à lama e à chuva, proteção UV, livre de solventes e não inflamável"
+      },
+      {
+        "chave": "Base",
+        "valor": "Polímeros sintéticos"
+      },
+      {
+        "chave": "Aplicação",
+        "valor": "Espuma aplicadora ou aplicador específico para pneus"
+      }
+    ],
+    "pontos_fortes": [
+      "Pronto para uso, sem precisar diluir",
+      "Repele água e lama, deixando o pneu limpo por mais tempo",
+      "Acabamento natural, com brilho que você regula pela quantidade aplicada",
+      "Durabilidade de até 45 dias, segundo a fabricante",
+      "Fórmula livre de solventes e não inflamável, segundo a Vonixx"
+    ],
+    "pontos_atencao": [
+      "Indicado somente para pneus: a marca não recomenda usar em partes plásticas",
+      "O acabamento é natural, não de alto brilho; para mais brilho, a própria marca indica outro produto",
+      "A proteção dura de 30 a 45 dias, então pede reaplicação periódica"
+    ],
+    "para_quem_e": "Para quem quer pneus com aparência cuidada e proteção contra lama e chuva, sem brilho exagerado e com reaplicação de tempos em tempos.",
+    "para_quem_nao_e": "Para quem quer um pneu de alto brilho ou pretende usar o produto em plásticos e outras partes do carro."
   }
 ];
