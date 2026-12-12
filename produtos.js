@@ -9531,6 +9531,59 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem cozinha em família ou prepara vitaminas, molhos e bebidas com gelo com frequência.",
     "para_quem_nao_e": "Para quem precisa de um liquidificador compacto ou usa pouca quantidade por vez."
+  },
+  {
+    "asin": "B0CQKK5SMS",
+    "id": "air-fryer-britania-dura-mais-bfr38-4-2l-1500w-220v",
+    "titulo": "Air Fryer Britânia Dura Mais BFR38 4,2L (Preta, 1500 W, 220V)",
+    "subtitulo": "Cesto de 4,2 litros, revestimento antiaderente e timer que desliga sozinho: a fritadeira para quem cozinha para a família",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/air-fryer-britania-dura-mais-bfr38-4-2l-1500w-220v.jpg",
+    "data_revisao": "2026-12-12",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "A Britânia BFR38 é uma boa escolha para quem prepara porções maiores no dia a dia e quer um cesto antiaderente fácil de limpar, com controles simples de girar. Para quem cozinha só para uma ou duas pessoas, um modelo menor costuma ocupar menos espaço na bancada. Confira a voltagem do anúncio antes de comprar.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0CQKK5SMS?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquele jantar corrido, em que você precisa fritar um pacote de batata ou um frango sem sujar a casa inteira de óleo? É para esse tipo de rotina que a air fryer foi pensada, e a BFR38 da Britânia encaixa bem nesse cenário.",
+      "O diferencial está no tamanho. Segundo a Britânia, a cuba comporta 4,2 litros e o cesto tem capacidade de 4 litros, o que dá espaço para uma refeição para três ou quatro pessoas em uma única fornada. Com 1500 W de potência, também segundo a fabricante, o aquecimento acontece rápido, e isso encurta a espera de quem está com fome.",
+      "No uso do dia a dia, o funcionamento é simples. Você ajusta a temperatura entre 80 °C e 200 °C no seletor e programa o tempo no timer de até 60 minutos. Ao final do tempo, o aparelho desliga sozinho, então dá para se afastar da cozinha sem medo de passar do ponto. Uma dica prática: nas receitas de batata, mexa o cesto na metade do preparo para que a fritura fique uniforme dos dois lados.",
+      "O cesto tem revestimento antiaderente da linha Dura Mais e é removível, o que facilita a limpeza, já que dá para tirá-lo e lavá-lo separado do corpo do aparelho. Confira no manual as recomendações de limpeza. A base antiderrapante ajuda a manter o aparelho firme na bancada, e a luz indicadora mostra quando ele está em funcionamento.",
+      "Um cuidado importante na hora de usar é não encher o cesto além do recomendado. Se você colocar ingredientes demais, eles cozinham de forma desigual e o ar não circula direito. Divida a comida em duas etapas quando a porção for grande.",
+      "Um último cuidado: este anúncio é da versão 220V, que é o que a Amazon indica no título. A Britânia também vende o mesmo modelo em 127V, com outro código. Antes de finalizar a compra, confira a voltagem da sua tomada, porque trocar o aparelho depois dá trabalho."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "BFR38" },
+      { "chave": "Potência", "valor": "1500 W (segundo a Britânia)" },
+      { "chave": "Capacidade da cuba", "valor": "4,2 litros" },
+      { "chave": "Capacidade do cesto", "valor": "4 litros" },
+      { "chave": "Controle de temperatura", "valor": "80 °C a 200 °C" },
+      { "chave": "Timer", "valor": "Até 60 minutos, com desligamento automático" },
+      { "chave": "Tipo de controle", "valor": "Analógico (seletores giratórios)" },
+      { "chave": "Cesto", "valor": "Removível, com revestimento antiaderente Dura Mais" },
+      { "chave": "Cor", "valor": "Preta" },
+      { "chave": "Voltagem", "valor": "220V" },
+      { "chave": "Garantia", "valor": "360 dias (segundo a Britânia)" }
+    ],
+    "pontos_fortes": [
+      "Cuba de 4,2 litros, suficiente para uma refeição para três ou quatro pessoas em uma fornada",
+      "Potência de 1500 W, segundo a Britânia, para um aquecimento rápido",
+      "Timer de 60 minutos com desligamento automático, para você se afastar sem preocupação",
+      "Faixa de temperatura de 80 °C a 200 °C para preparar desde alimentos delicados até porções que pedem mais calor",
+      "Cesto removível com revestimento antiaderente, mais fácil de lavar no dia a dia",
+      "Base antiderrapante e luz indicadora de funcionamento",
+      "Garantia de 360 dias, segundo a Britânia"
+    ],
+    "pontos_atencao": [
+      "Os controles são analógicos, então não há visor digital nem programas prontos: você ajusta temperatura e tempo na mão",
+      "Este anúncio é 220V: confira a voltagem da sua tomada antes de comprar",
+      "Porções muito grandes pedem preparo em etapas, porque encher demais o cesto prejudica o cozimento",
+      "Para ver as instruções de limpeza e as recomendações de uso do revestimento, consulte o manual no anúncio ou no site da Britânia"
+    ],
+    "para_quem_e": "Para famílias pequenas ou quem cozinha para mais de uma pessoa com frequência e quer um aparelho de capacidade média.",
+    "para_quem_nao_e": "Para quem mora sozinho ou tem pouco espaço na bancada e prefere um modelo compacto."
   }
 ];
 
