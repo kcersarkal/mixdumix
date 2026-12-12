@@ -9479,6 +9479,58 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer fritar com menos óleo, em porções pequenas ou médias, e precisa de um aparelho simples e fácil de operar.",
     "para_quem_nao_e": "Para quem quer telas digitais, modos automáticos ou cozinha para uma família grande com frequência."
+  },
+  {
+    "asin": "B0C5YF36GN",
+    "id": "liquidificador-britania-blq1380p-pro-maxx-6-3l-1200w-220v",
+    "titulo": "Liquidificador Britânia BLQ1380P Pro Maxx 6 Inox 3L 1200W (Preto, 220V)",
+    "subtitulo": "Copo de 3 litros e 1200W para quem bate vitamina, molho e bebida com gelo quase todo dia.",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/liquidificador-britania-blq1380p-pro-maxx-6-3l-1200w-220v.jpg",
+    "data_revisao": "2026-12-12",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Para famílias ou para quem prepara porções grandes de vitamina, sopa e molho, o BLQ1380P une 1200W, copo de 3 litros e seis lâminas. Antes de comprar, confira se a sua tomada é de 220V, porque este anúncio é dessa voltagem.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0C5YF36GN?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela vitamina que sai com pedacinhos de fruta, ou o molho de tomate que você precisa peneirar no fim? Quem cozinha todo dia sente essa perda de tempo, e o liquidificador certo resolve boa parte disso.",
+      "O diferencial do BLQ1380P é a tecnologia Pro Maxx 6, com seis lâminas que trituram com força. Segundo a Britânia, o conjunto de facas fica integrado ao copo, o que ajuda a evitar vazamentos. O filtro separa sementes e bagaço, então o suco sai mais liso.",
+      "No dia a dia, você tem 12 velocidades e a função pulsar para controlar a textura, e a função Ice ajuda a bater gelo para bebidas geladas. Dica de uso: coloque os líquidos primeiro no copo e os sólidos por cima, e comece no pulsar para o motor não pegar tudo de uma vez.",
+      "A sobretampa permite colocar ingredientes durante o preparo sem tirar a tampa inteira. O copo é de acrílico, com capacidade total de 3 litros e útil de 2 litros. Ou seja, a capacidade que você realmente usa para bater é a útil, então faça a conta com as receitas que costuma preparar.",
+      "Para a limpeza, a função autolimpeza facilita a rotina. Siga as instruções do manual antes de usar. Segundo a Britânia, a base é antiderrapante e tem porta-fio, o que deixa o aparelho mais seguro na bancada e mais organizado no armário.",
+      "Um último cuidado: este anúncio é da versão 220V. A mesma página da loja oficial da Britânia também tem a versão 127V, então confira a voltagem da sua tomada antes de finalizar a compra."
+    ],
+    "especificacoes": [
+      { "chave": "Potência", "valor": "1200 W (segundo a Britânia)" },
+      { "chave": "Capacidade total", "valor": "3 litros" },
+      { "chave": "Capacidade útil", "valor": "2 litros" },
+      { "chave": "Velocidades", "valor": "12, com pulsar" },
+      { "chave": "Lâminas", "valor": "6 (tecnologia Pro Maxx 6)" },
+      { "chave": "Funções", "valor": "Ice, pulsar e autolimpeza" },
+      { "chave": "Acessórios", "valor": "Filtro para sementes e bagaço e sobretampa" },
+      { "chave": "Material do copo", "valor": "Acrílico" },
+      { "chave": "Voltagem", "valor": "220V" },
+      { "chave": "Garantia", "valor": "360 dias (segundo a Britânia)" }
+    ],
+    "pontos_fortes": [
+      "Potência de 1200 W, segundo a Britânia, para triturar gelo e alimentos mais firmes",
+      "Copo de 3 litros de capacidade total, bom para receitas em maior quantidade",
+      "12 velocidades e pulsar para controlar a textura do preparo",
+      "Função Ice para bebidas geladas",
+      "Filtro que separa sementes e bagaço para sucos mais lisos",
+      "Sobretampa para acrescentar ingredientes durante o preparo",
+      "Base antiderrapante e porta-fio para organizar a bancada"
+    ],
+    "pontos_atencao": [
+      "A capacidade útil de 2 litros pede preparo em etapas para volumes maiores",
+      "A versão deste anúncio é 220V e não é bivolt: confira a voltagem antes de comprar",
+      "O copo é de acrílico: confira no manual as recomendações de uso e limpeza antes de bater preparos quentes",
+      "Confira as condições da garantia e do vendedor na página do produto"
+    ],
+    "para_quem_e": "Para quem cozinha em família ou prepara vitaminas, molhos e bebidas com gelo com frequência.",
+    "para_quem_nao_e": "Para quem precisa de um liquidificador compacto ou usa pouca quantidade por vez."
   }
 ];
 
