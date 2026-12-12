@@ -3494,5 +3494,64 @@ window.PEDIDOS = [
     ],
     "para_quem_e": "Para quem quer pneus com aparência cuidada e proteção contra lama e chuva, sem brilho exagerado e com reaplicação de tempos em tempos.",
     "para_quem_nao_e": "Para quem quer um pneu de alto brilho ou pretende usar o produto em plásticos e outras partes do carro."
+  },
+  {
+    "id": "B0BWLRY7Q2",
+    "asin": "B0BWLRY7Q2",
+    "titulo": "Roteador HUAWEI AX2S, Wi-Fi 6, HarmonyOS Mesh+, 4 Amplificadores, Diagnóstico Wi-Fi com Mapa de Calor, Preto",
+    "imagem": "assets/pedidos/B0BWLRY7Q2.jpg",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0BWLRY7Q2?tag=mdm0c7-20",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0BWLRY7Q2?tag=mdm0c7-20",
+        "destaque": "Confira versão, condições de entrega e disponibilidade na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Roteador Wi-Fi 6 de 5 GHz com HarmonyOS Mesh+ para espalhar o sinal pela casa, controle parental e diagnóstico com mapa de cobertura pelo app.",
+    "categoria": "Tecnologia",
+    "subtitulo": "Wi-Fi que cai no quarto do fundo, vídeo que trava na hora do jogo e uma rede que você não sabe por onde começar a resolver",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "O HUAWEI WiFi AX2S é uma boa escolha para casas de tamanho médio que sofrem com sinal fraco em alguns cômodos e querem controle parental sem complicação. A banda de 5 GHz com Wi-Fi 6 e o app com mapa de cobertura são os principais motivos para considerá-lo. Ele pede atenção a dois pontos: o Mesh só funciona com outros roteadores Huawei compatíveis, e as velocidades de 300 Mbps e 1201 Mbps são teóricas, segundo a própria marca.",
+    "visao_geral": [
+      "Sabe aquela situação de estar assistindo a uma série no sofá e o vídeo travar toda hora, enquanto no quarto o Wi-Fi nem aparece? Ou quando a internet está boa, mas os filhos ficam online até tarde sem que você consiga controlar nada? Um roteador comum costuma resolver só metade desse problema.",
+      "É para isso que o HUAWEI WiFi AX2S foi pensado. Ele trabalha com as bandas de 2,4 GHz e 5 GHz ao mesmo tempo e alterna os aparelhos automaticamente entre elas, então o celular e a TV ficam na faixa mais rápida sem que você precise mexer em nada. Segundo a Huawei, a banda de 5 GHz com Wi-Fi 6 chega a 1201 Mbps em condições ideais, e a de 2,4 GHz, a 300 Mbps. Na prática, a faixa de 5 GHz é a que você sente em jogos e streaming, enquanto a de 2,4 GHz cobre melhor distâncias maiores.",
+      "No dia a dia, a maior diferença aparece com o HarmonyOS Mesh+. Se você tiver outro roteador Huawei compatível, pode ligar os dois na mesma rede Wi-Fi, e o aparelho troca de ponto de acesso conforme você anda pela casa, sem precisar reconectar. Pelo app HUAWEI AI Life, dá para ver um mapa de cobertura do sinal, conferir o status de cada dispositivo conectado e receber sugestões quando algo não está bem. O controle parental também fica ali: você bloqueia sites inadequados e limita o acesso de crianças a aparelhos específicos.",
+      "Um detalhe útil é a adaptação automática das portas WAN/LAN. O roteador identifica sozinho qual cabo vem da internet e qual vai para os aparelhos, o que facilita a instalação. Esse recurso, porém, está disponível somente na versão consumidor do produto. Também vale saber que, se uma das portas Gigabit for usada como WAN, as outras só funcionam como LAN.",
+      "Um último cuidado: a ficha técnica oficial informa alimentação de 12 V DC com 1 A na saída, e a tensão de entrada do adaptador (110 V, 220 V ou bivolt) deve ser conferida na etiqueta do adaptador do modelo que você recebe, no anúncio ou no manual. Antes de comprar, confira também se a versão anunciada é a consumidor, se você precisa de adaptação automática WAN/LAN, e se os outros roteadores que pretende usar em Mesh são da Huawei e compatíveis com HarmonyOS Mesh+."
+    ],
+    "especificacoes": [
+      { "chave": "Padrão Wi-Fi", "valor": "802.11ax/ac/a/n 2x2 (5 GHz) e 802.11b/g/n 2x2 (2,4 GHz), com MU-MIMO e OFDMA, segundo a Huawei" },
+      { "chave": "Bandas", "valor": "2,4 GHz e 5 GHz, simultâneas" },
+      { "chave": "Velocidade teórica", "valor": "Até 300 Mb/s em 2,4 GHz e até 1201 Mb/s em 5 GHz, segundo a Huawei" },
+      { "chave": "Portas", "valor": "Quatro portas Gigabit (100/1000 Mbps) com adaptação automática WAN/LAN" },
+      { "chave": "Memória", "valor": "128 MB de RAM e 128 MB de ROM" },
+      { "chave": "Segurança", "valor": "WPA3, firewall, controle de acesso Wi-Fi, Wi-Fi para convidados, SSID oculto e controle para os pais" },
+      { "chave": "Alimentação", "valor": "12 V DC, 1 A (consumo de até 12 W)" },
+      { "chave": "Dimensões", "valor": "205 × 120 × 39 mm" },
+      { "chave": "Peso", "valor": "Cerca de 240 g, sem embalagem" },
+      { "chave": "Cores", "valor": "Branco e Preto" },
+      { "chave": "Aplicativo", "valor": "HUAWEI AI Life" },
+      { "chave": "Temperatura de operação", "valor": "0 °C a 40 °C" }
+    ],
+    "pontos_fortes": [
+      "Banda de 5 GHz com Wi-Fi 6, indicada pela Huawei para jogos e streaming de alta velocidade",
+      "HarmonyOS Mesh+ permite ampliar a cobertura com outros roteadores Huawei compatíveis na mesma rede",
+      "Mapa de cobertura do sinal e diagnóstico dos dispositivos pelo app, sem precisar entender de configuração",
+      "Controle parental completo, com bloqueio de sites e limite de acesso por aparelho",
+      "Adaptação automática WAN/LAN na versão consumidor, o que simplifica a instalação",
+      "Segurança com WPA3 e firewall integrado"
+    ],
+    "pontos_atencao": [
+      "O recurso Mesh só funciona com roteadores Huawei compatíveis com HarmonyOS Mesh+",
+      "As velocidades de 300 Mbps e 1201 Mbps são teóricas; a velocidade real depende do plano, do cabo e dos aparelhos",
+      "A adaptação automática WAN/LAN está disponível somente na versão consumidor",
+      "O gerenciamento completo depende do app HUAWEI AI Life"
+    ],
+    "para_quem_e": "Para quem tem casa média ou com vários cômodos, sofre com Wi-Fi fraco em alguns pontos e quer controle parental e diagnóstico simples pelo celular.",
+    "para_quem_nao_e": "Para quem mora em casa grande que exige vários pontos de rede ou quer usar roteadores de outras marcas no Mesh."
   }
 ];
