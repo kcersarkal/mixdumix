@@ -9636,6 +9636,67 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem passa roupas no dia a dia, em quantidade moderada, e quer sair de casa com a roupa arrumada sem esperar o ferro esquentar.",
     "para_quem_nao_e": "Para quem passa grandes volumes de uma vez, como lençóis e toalhas da família inteira, ou prefere um reservatório maior."
+  },
+  {
+    "asin": "B07DQCC7PL",
+    "id": "liquidificador-cadence-robust-preto-liq400-1000w",
+    "titulo": "Liquidificador Cadence Robust Preto LIQ400 (1000W, 3,3 L, 110V)",
+    "subtitulo": "Jarra de 3,3 litros e 1000 W para quem bate vitaminas, sopas e receitas em volume",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/liquidificador-cadence-robust-preto-liq400-1000w.jpg",
+    "data_revisao": "2026-12-13",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "O Cadence Robust LIQ400 é um liquidificador grande, indicado para famílias ou casais que cozinham com frequência. Ele bate bem vitaminas e líquidos, tem filtro para sucos sem bagaço e porta-fio para guardar o cabo. O cuidado fica com a tampa, que fica frouxa ao servir, e com a jarra de plástico fino.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B07DQCC7PL?tag=mdm0c7-20",
+        "destaque": "Confira voltagem, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe quando a receita pede meio litro de caldo, uma sopa para a família inteira e ainda sobra vitamina para a semana? Com um liquidificador pequeno, você acaba fazendo tudo em três rodadas e esperando a máquina esfriar. O Robust foi pensado para esse dia a dia de quem cozinha em volume.",
+      "O grande diferencial é a jarra. Segundo a Cadence, a capacidade total é de 3,3 litros, com volume útil de 1,5 litro. Na prática, você bate uma receita grande de uma vez, sem precisar dividir a mistura no meio do caminho.",
+      "No uso, o motor de 1000 W, as 12 velocidades e a função pulsar permitem acertar a textura. Uma dica: para vitaminas e sucos, comece na velocidade mais baixa e suba aos poucos, deixando a fruta se misturar antes de acelerar.",
+      "O filtro acompanha o aparelho e separa bagaço e sementes do suco, o que ajuda quem gosta de bebida natural sem pedaços. A sobretampa é graduada e funciona como medidor para receitas, e a base tem um porta-fio para o cabo não ficar embolado na bancada.",
+      "Na limpeza, vale tomar cuidado com as lâminas, que são afiadas. Segundo a Cadence, a jarra tem agente antimicrobiano. Já a avaliação da Harpyja, feita em 2018 com um modelo da mesma linha Robust, apontou que as nervuras internas da jarra dificultam a lavagem diária.",
+      "Em desempenho, a mesma avaliação destacou o resultado em vitaminas, mas registrou que, para moer grãos secos, o aparelho fica abaixo da média e solta material pela tampa dosadora. Ou seja, ele brilha com líquidos e frutas, e menos com grãos.",
+      "Um último cuidado: o título deste anúncio indica 110 V, e a Cadence vende o mesmo modelo em 127 V e 220 V. A Leroy Merlin indica 127 V (110 V) na ficha. Confira a voltagem escrita na caixa e na página de compra antes de finalizar, porque o aparelho não é bivolt."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "LIQ400" },
+      { "chave": "Potência", "valor": "1000 W, segundo a Cadence" },
+      { "chave": "Velocidades", "valor": "12, com função pulsar" },
+      { "chave": "Capacidade total da jarra", "valor": "3,3 litros" },
+      { "chave": "Volume útil", "valor": "1,5 litro, segundo a Cadence" },
+      { "chave": "Lâminas", "valor": "Aço inox" },
+      { "chave": "Acessórios", "valor": "Filtro para suco, sobretampa graduada e porta-fio" },
+      { "chave": "Tensão", "valor": "110 V no anúncio (127 V nas variações da Cadence); não é bivolt" },
+      { "chave": "Comprimento do cabo", "valor": "0,78 m, segundo a Leroy Merlin" },
+      { "chave": "Dimensões (LxAxP)", "valor": "224 x 410 x 220 mm, segundo a Cadence" },
+      { "chave": "Peso", "valor": "1,97 kg, segundo a Cadence" },
+      { "chave": "Garantia", "valor": "1 ano, segundo a Cadence" },
+      { "chave": "Certificação", "valor": "Inmetro" }
+    ],
+    "pontos_fortes": [
+      "A jarra de 3,3 litros bate receitas grandes de uma vez, sem dividir a mistura",
+      "Com 1000 W, o motor dá conta de vitaminas e líquidos, segundo a Harpyja",
+      "As 12 velocidades e a função pulsar ajudam a acertar a textura",
+      "O filtro separa bagaço e sementes e deixa o suco mais limpo",
+      "A sobretampa graduada serve de medidor para receitas",
+      "O porta-fio na base mantém o cabo organizado na bancada",
+      "A garantia é de 1 ano, segundo a Cadence"
+    ],
+    "pontos_atencao": [
+      "Não é bivolt: confira a voltagem do anúncio e a da sua tomada antes de comprar",
+      "A tampa encaixa fácil, mas fica frouxa ao servir; segure-a ao virar a jarra",
+      "A jarra é de plástico fino e pode trincar com uma queda, segundo a Harpyja",
+      "Para moer grãos secos o desempenho é limitado, segundo a Harpyja",
+      "Não é portátil e ocupa espaço na bancada, segundo o Buscapé"
+    ],
+    "para_quem_e": "Para famílias ou casais que preparam vitaminas, sopas e receitas em volume e querem um liquidificador grande com filtro para suco.",
+    "para_quem_nao_e": "Para quem mora sozinho, tem pouco espaço na bancada ou costuma moer grãos secos com frequência."
   }
 ];
 
