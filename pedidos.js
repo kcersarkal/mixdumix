@@ -3524,18 +3524,54 @@ window.PEDIDOS = [
       "Um último cuidado: a ficha técnica oficial informa alimentação de 12 V DC com 1 A na saída, e a tensão de entrada do adaptador (110 V, 220 V ou bivolt) deve ser conferida na etiqueta do adaptador do modelo que você recebe, no anúncio ou no manual. Antes de comprar, confira também se a versão anunciada é a consumidor, se você precisa de adaptação automática WAN/LAN, e se os outros roteadores que pretende usar em Mesh são da Huawei e compatíveis com HarmonyOS Mesh+."
     ],
     "especificacoes": [
-      { "chave": "Padrão Wi-Fi", "valor": "802.11ax/ac/a/n 2x2 (5 GHz) e 802.11b/g/n 2x2 (2,4 GHz), com MU-MIMO e OFDMA, segundo a Huawei" },
-      { "chave": "Bandas", "valor": "2,4 GHz e 5 GHz, simultâneas" },
-      { "chave": "Velocidade teórica", "valor": "Até 300 Mb/s em 2,4 GHz e até 1201 Mb/s em 5 GHz, segundo a Huawei" },
-      { "chave": "Portas", "valor": "Quatro portas Gigabit (100/1000 Mbps) com adaptação automática WAN/LAN" },
-      { "chave": "Memória", "valor": "128 MB de RAM e 128 MB de ROM" },
-      { "chave": "Segurança", "valor": "WPA3, firewall, controle de acesso Wi-Fi, Wi-Fi para convidados, SSID oculto e controle para os pais" },
-      { "chave": "Alimentação", "valor": "12 V DC, 1 A (consumo de até 12 W)" },
-      { "chave": "Dimensões", "valor": "205 × 120 × 39 mm" },
-      { "chave": "Peso", "valor": "Cerca de 240 g, sem embalagem" },
-      { "chave": "Cores", "valor": "Branco e Preto" },
-      { "chave": "Aplicativo", "valor": "HUAWEI AI Life" },
-      { "chave": "Temperatura de operação", "valor": "0 °C a 40 °C" }
+      {
+        "chave": "Padrão Wi-Fi",
+        "valor": "802.11ax/ac/a/n 2x2 (5 GHz) e 802.11b/g/n 2x2 (2,4 GHz), com MU-MIMO e OFDMA, segundo a Huawei"
+      },
+      {
+        "chave": "Bandas",
+        "valor": "2,4 GHz e 5 GHz, simultâneas"
+      },
+      {
+        "chave": "Velocidade teórica",
+        "valor": "Até 300 Mb/s em 2,4 GHz e até 1201 Mb/s em 5 GHz, segundo a Huawei"
+      },
+      {
+        "chave": "Portas",
+        "valor": "Quatro portas Gigabit (100/1000 Mbps) com adaptação automática WAN/LAN"
+      },
+      {
+        "chave": "Memória",
+        "valor": "128 MB de RAM e 128 MB de ROM"
+      },
+      {
+        "chave": "Segurança",
+        "valor": "WPA3, firewall, controle de acesso Wi-Fi, Wi-Fi para convidados, SSID oculto e controle para os pais"
+      },
+      {
+        "chave": "Alimentação",
+        "valor": "12 V DC, 1 A (consumo de até 12 W)"
+      },
+      {
+        "chave": "Dimensões",
+        "valor": "205 × 120 × 39 mm"
+      },
+      {
+        "chave": "Peso",
+        "valor": "Cerca de 240 g, sem embalagem"
+      },
+      {
+        "chave": "Cores",
+        "valor": "Branco e Preto"
+      },
+      {
+        "chave": "Aplicativo",
+        "valor": "HUAWEI AI Life"
+      },
+      {
+        "chave": "Temperatura de operação",
+        "valor": "0 °C a 40 °C"
+      }
     ],
     "pontos_fortes": [
       "Banda de 5 GHz com Wi-Fi 6, indicada pela Huawei para jogos e streaming de alta velocidade",
@@ -3553,5 +3589,14 @@ window.PEDIDOS = [
     ],
     "para_quem_e": "Para quem tem casa média ou com vários cômodos, sofre com Wi-Fi fraco em alguns pontos e quer controle parental e diagnóstico simples pelo celular.",
     "para_quem_nao_e": "Para quem mora em casa grande que exige vários pontos de rede ou quer usar roteadores de outras marcas no Mesh."
+  },
+  {
+    "id": "B0GMLBH8X6",
+    "asin": "B0GMLBH8X6",
+    "titulo": "Smartphone Motorola Edge 70 Fusion 5G - 256GB 8GB RAM + 16GB RAM Boost, camera 50MP Sony Lytia 710, Tela 1.5K extreme Amoled 144hz - Verde Claro",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0GMLBH8X6?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
