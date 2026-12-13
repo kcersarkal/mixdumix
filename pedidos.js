@@ -3594,9 +3594,65 @@ window.PEDIDOS = [
     "id": "B0GMLBH8X6",
     "asin": "B0GMLBH8X6",
     "titulo": "Smartphone Motorola Edge 70 Fusion 5G - 256GB 8GB RAM + 16GB RAM Boost, camera 50MP Sony Lytia 710, Tela 1.5K extreme Amoled 144hz - Verde Claro",
-    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "subtitulo": "Pouco espaço no celular e tela que trava na rolagem? Esta versão de 256 GB com 144 Hz tenta resolver as duas coisas.",
+    "categoria": "Tecnologia",
+    "imagem": "assets/pedidos/B0GMLBH8X6.jpg",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "O Motorola Edge 70 Fusion 5G na versão de 256 GB com 8 GB de RAM e cor Verde Claro é um intermediário com tela AMOLED de 144 Hz, câmera principal de 50 MP e bateria de 5200 mAh, segundo a Motorola. Para quem quer espaço de sobra e uma tela fluida sem partir para um topo de linha, é uma escolha equilibrada. Antes de comprar, confira no anúncio se a cor e a capacidade são exatamente as que você quer.",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0GMLBH8X6?tag=mdm0c7-20",
-    "descricao": ""
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0GMLBH8X6?tag=mdm0c7-20",
+        "destaque": "Confira a versão, a cor e as condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquela situação de o celular travar justo na hora de postar uma foto, ou de você precisar apagar vídeos toda semana só para caber mais um aplicativo? Quem usa o celular o dia inteiro sente isso rápido, e é esse o problema que este modelo tenta resolver.",
+      "Esta versão tem 256 GB de armazenamento e 8 GB de RAM, e a Motorola informa que dá para somar mais 16 GB com o recurso RAM Boost Inteligente. Na prática, isso ajuda a manter mais aplicativos abertos sem precisar recarregar tudo quando você volta para eles. O processador é o Snapdragon 7s Gen 3, segundo a Motorola.",
+      "A tela é uma Extreme AMOLED de 6,8 polegadas, com resolução 1.5K e taxa de atualização de até 144 Hz. Para você, isso significa rolar o feed de redes sociais com mais suavidade e ver as cores com mais vida. A câmera principal tem 50 MP com sensor Sony LYTIA 710 e estabilização óptica (OIS), e a frontal tem 32 MP, boa para selfies e videochamadas.",
+      "A bateria tem 5200 mAh e o carregador TurboPower de 68 W já vem na caixa, o que ajuda a recuperar a carga sem ficar muito tempo na tomada. O aparelho também tem certificação IP68 e IP69 contra água e poeira, segundo a Motorola, então um respingo na pia ou uma chuva rápida não são motivo de pânico.",
+      "Um último cuidado: o Edge 70 Fusion é um modelo diferente do Edge 70 de linha regular, com outras capacidades e configurações. Confira no anúncio que a versão é a de 256 GB com 8 GB de RAM, na cor Verde Claro, e que o carregador de 68 W está incluso na caixa."
+    ],
+    "especificacoes": [
+      { "chave": "Sistema operacional", "valor": "Android 16" },
+      { "chave": "Processador", "valor": "Snapdragon 7s Gen 3 (2,5 GHz octa-core), GPU Adreno 810" },
+      { "chave": "Memória RAM", "valor": "8 GB + 16 GB de RAM Boost Inteligente (segundo a Motorola)" },
+      { "chave": "Armazenamento", "valor": "256 GB" },
+      { "chave": "Tela", "valor": "6,8 polegadas, 1.5K (1272 x 2772), Extreme AMOLED, 144 Hz, HDR10+" },
+      { "chave": "Câmera traseira", "valor": "50 MP principal (Sony LYTIA 710, f/1.8, OIS), 13 MP ultra-wide/macro (120°)" },
+      { "chave": "Câmera frontal", "valor": "32 MP, f/2.2" },
+      { "chave": "Zoom digital", "valor": "10x" },
+      { "chave": "Bateria", "valor": "5200 mAh" },
+      { "chave": "Carregamento", "valor": "TurboPower de 68 W (carregador incluso na caixa)" },
+      { "chave": "Conectividade", "valor": "5G, Wi-Fi 6E, Bluetooth 6.0, NFC" },
+      { "chave": "Cartão SIM", "valor": "Nano SIM e eSIM" },
+      { "chave": "Proteção", "valor": "IP68 e IP69 contra água e poeira" },
+      { "chave": "Sensores de desbloqueio", "valor": "Reconhecimento facial e impressão digital na tela" },
+      { "chave": "Dimensões", "valor": "162,76 x 75,60 x 7,21 mm" },
+      { "chave": "Peso", "valor": "177 g" },
+      { "chave": "Cores", "valor": "Grafite, Branco, Verde e Verde Claro" },
+      { "chave": "Garantia", "valor": "12 meses (segundo a Motorola)" }
+    ],
+    "pontos_fortes": [
+      "Tela AMOLED de 6,8 polegadas com 144 Hz, para rolagem fluida em redes sociais e vídeos",
+      "256 GB de armazenamento, espaço para fotos, vídeos e aplicativos sem apagar nada toda semana",
+      "Câmera principal de 50 MP com sensor Sony LYTIA 710 e estabilização óptica",
+      "Bateria de 5200 mAh com carregador TurboPower de 68 W na caixa",
+      "Certificação IP68 e IP69 contra água e poeira, segundo a Motorola",
+      "Wi-Fi 6E, Bluetooth 6.0 e NFC para conectividade atual"
+    ],
+    "pontos_atencao": [
+      "O RAM Boost soma 16 GB à memória, mas o ganho real depende do uso e não substitui a RAM física",
+      "A ficha técnica lista apenas zoom digital de 10x, sem zoom óptico",
+      "Pesa 177 g, então pode parecer pesado para quem prefere celulares mais leves",
+      "Existem versões de 512 GB e outras cores; confira no anúncio se é exatamente a de 256 GB com 8 GB e Verde Claro"
+    ],
+    "para_quem_e": "Para quem quer um intermediário com tela fluida, câmera de 50 MP e bastante espaço, e pretende usar o aparelho por bastante tempo.",
+    "para_quem_nao_e": "Para quem precisa de zoom óptico para fotografar de longe ou quer um celular compacto e leve.",
+    "descricao": "Motorola Edge 70 Fusion 5G com 256 GB, 8 GB de RAM, tela AMOLED de 144 Hz e câmera de 50 MP, na cor Verde Claro."
   }
 ];
