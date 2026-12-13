@@ -9584,6 +9584,58 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para famílias pequenas ou quem cozinha para mais de uma pessoa com frequência e quer um aparelho de capacidade média.",
     "para_quem_nao_e": "Para quem mora sozinho ou tem pouco espaço na bancada e prefere um modelo compacto."
+  },
+  {
+    "asin": "B0G4V8GFLG",
+    "id": "ferro-de-passar-a-vapor-wap-fast-pass-wfp02-127v",
+    "titulo": "Ferro de Passar a Vapor WAP Fast Pass WFP02 (Preto/Azul, Base Cerâmica, 1250W, 127V)",
+    "subtitulo": "Pronto para usar em segundos, com vapor vertical para desamassar a roupa ainda no cabide",
+    "categoria": "Casa & Eletro",
+    "imagem": "assets/produtos/ferro-de-passar-a-vapor-wap-fast-pass-wfp02-127v.jpg",
+    "data_revisao": "2026-12-13",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem não tem paciência de esperar o ferro esquentar e quer resolver o amassado da camisa em poucos minutos, o Fast Pass é uma boa escolha. O principal motivo é a combinação de aquecimento rápido, segundo a WAP, com o vapor vertical, que dispensa a tábua para os retoques do dia a dia.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0G4V8GFLG?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela camisa que você tira do armário meia hora antes de sair, toda amassada, e não tem tempo de montar a tábua? Esse é o tipo de situação que um ferro de passar a vapor bem prático resolve.",
+      "Segundo a WAP, o Fast Pass fica pronto para uso em cerca de 15 segundos. A base de cerâmica Fast Glide desliza com menos atrito sobre o tecido. Na prática, você pega o ferro e começa a passar, sem ficar olhando a luzinha piloto.",
+      "O recurso que mais muda a rotina é o vapor vertical. Você pendura a peça no cabide e aplica o vapor à distância, sem encostar a base quente na roupa. Serve para camisa, vestido, blazer e até cortina. Uma dica: segure o botão de vapor vertical por no máximo 5 segundos e espere pelo menos 1 minuto antes de usar de novo, para a água não pingar da base.",
+      "Segundo o manual da WAP, o reservatório tem capacidade útil de 430 ml, o que dá para passar várias peças sem reabastecer. O cabo tem 1,8 m e gira 360°, então ele não enrola enquanto você passa. A base também tem salva-botões na borda, que protege botões, rendas e aplicações.",
+      "Para manter o aparelho em bom estado, use só água limpa. Nada de amaciante ou produto químico no reservatório, porque eles podem entupir os canais internos. Se a água da sua região for dura, a própria WAP recomenda misturar com água destilada. De tempos em tempos, use a função de autolimpeza, que ajuda a remover os resíduos deixados pela água.",
+      "Um último cuidado: este anúncio é da versão 127 V, com 1250 W. A versão de 220 V tem 2200 W e outro código. Antes de comprar, confira a voltagem da sua tomada, porque o manual da WAP alerta que ligar em tensão diferente da indicada pode danificar o aparelho e tirar a garantia. Algumas lojas listam o modelo como 110 V / 220 V e informam que não é bivolt, então vale conferir a descrição do anúncio."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "WFP02 (Fast Pass)" },
+      { "chave": "Voltagem deste anúncio", "valor": "127 V" },
+      { "chave": "Potência", "valor": "1250 W em 127 V (2200 W em 220 V, segundo a WAP)" },
+      { "chave": "Capacidade do reservatório", "valor": "430 ml (útil, segundo o manual)" },
+      { "chave": "Base", "valor": "Cerâmica Fast Glide" },
+      { "chave": "Cabo elétrico", "valor": "1,8 m, giratório 360°" },
+      { "chave": "Peso líquido", "valor": "1,1 kg" },
+      { "chave": "Dimensões montado", "valor": "14,7 x 12,2 x 30,5 cm (segundo o manual)" },
+      { "chave": "Código EAN (127 V)", "valor": "7899831314287" }
+    ],
+    "pontos_fortes": [
+      "Fica pronto para uso em cerca de 15 segundos, segundo a WAP, então dá para começar a passar quase na hora",
+      "O vapor vertical desamassa a roupa pendurada no cabide, sem precisar da tábua",
+      "A base de cerâmica desliza com menos atrito e ajuda a evitar marcas no tecido",
+      "O seletor de temperatura tem guias por tipo de tecido, o que facilita acertar o ponto",
+      "O sistema corta-pingos evita que gotas escorram pela base e manchem peças mais sensíveis",
+      "O salva-botões protege botões, rendas e aplicações durante a passada",
+      "A função Self Clean ajuda a remover os resíduos deixados pela água com o uso"
+    ],
+    "pontos_atencao": [
+      "Este anúncio é de 127 V: confira a voltagem da sua tomada, porque o aparelho não é bivolt",
+      "Com reservatório de 430 ml, lençóis e toalhas em grande quantidade pedem reabastecimento frequente",
+      "Use só água limpa ou destilada: água dura deixa calcário dentro da base",
+      "Em roupas com vincos muito marcados, o vapor vertical pode precisar de mais de uma passada",
+      "Nunca apoie o ferro quente diretamente sobre superfícies metálicas, segundo o manual"
+    ],
+    "para_quem_e": "Para quem passa roupas no dia a dia, em quantidade moderada, e quer sair de casa com a roupa arrumada sem esperar o ferro esquentar.",
+    "para_quem_nao_e": "Para quem passa grandes volumes de uma vez, como lençóis e toalhas da família inteira, ou prefere um reservatório maior."
   }
 ];
 
