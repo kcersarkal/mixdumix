@@ -9755,6 +9755,60 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer um lanche quente e rápido para uma ou duas pessoas, sem ocupar muito espaço na bancada.",
     "para_quem_nao_e": "Para quem prepara grandes quantidades ou precisa de chapas maiores para carnes e sanduíches em família."
+  },
+  {
+    "asin": "B0DPNHNFPY",
+    "id": "liquidificador-portatil-oster-power-blender-obld700-127v",
+    "titulo": "Liquidificador Portátil Oster Power Blender com 2 Jarras To Go OBLD700 (127V, 700 W)",
+    "subtitulo": "Um smoothie no treino ou no caminho para o trabalho, sem sujar louça",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/liquidificador-portatil-oster-power-blender-obld700-127v.jpg",
+    "data_revisao": "2026-12-14",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "É um liquidificador portátil pensado para quem prepara vitaminas, shakes e sucos de manhã e quer levar a bebida no copo. Ele resolve a rotina corrida com pouca louça, com 700 W e lâminas de aço inox. Vale a pena para uma ou duas pessoas; para receitas grandes, um liquidificador de jarra é mais indicado.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0DPNHNFPY?tag=mdm0c7-20",
+        "destaque": "Confira a versão 127V e as condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela manhã em que você sai correndo, pula o café e acaba comendo qualquer coisa no caminho? Um copo de vitamina pronto na mão resolve isso, desde que o preparo não dê mais trabalho do que o próprio lanche.",
+      "O grande diferencial desse Oster é que o copo que bate a receita também é o copo para levar. Ele vem com duas jarras To Go com tampa: uma de Tritan, plástico resistente e leve, e outra que mantém a bebida mais fresca, segundo a Oster. Você prepara, tampa e sai, sem passar a bebida para outro recipiente.",
+      "No dia a dia, a rotina é simples: coloque frutas, iogurte ou leite, feche a jarra, encaixe na base, segure o botão Power e solte quando estiver no ponto. Uma dica de uso: ponha os líquidos primeiro e os ingredientes congelados por último, para a lâmina de aço inox girar sem travar.",
+      "Com 700 W e quatro lâminas de aço inox, o aparelho tritura frutas, vegetais e gelo com bastante rapidez, segundo a Oster. Na prática, isso significa menos pedaços na bebida e menos tempo esperando a mistura ficar lisa.",
+      "Depois de usar, o corpo é totalmente desmontável, o que facilita a limpeza. Lave as jarras e as lâminas com cuidado, sem esfregar com palha de aço, e deixe secar antes de guardar. A base tem porta-fio, que ajuda a manter a bancada organizada.",
+      "Um último cuidado: a versão 127V e a 220V têm códigos diferentes, então confira a voltagem escrita na caixa e na página de compra antes de finalizar. Para não correr riscos, ligue sempre com a trava de segurança bem encaixada."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "OBLD700 (127 V)" },
+      { "chave": "Potência", "valor": "700 W, segundo a Oster" },
+      { "chave": "Lâminas", "valor": "4 em aço inox" },
+      { "chave": "Jarras", "valor": "2 jarras To Go com tampa; a de Tritan é ultrarresistente e leve" },
+      { "chave": "Velocidades", "valor": "Controle pelo botão Power, sem seleção de velocidades, segundo a Americanas" },
+      { "chave": "Dimensões [LxAxP]", "valor": "130 x 365 x 125 mm, segundo a Oster" },
+      { "chave": "Peso", "valor": "1,1 kg, segundo a Oster" },
+      { "chave": "Consumo", "valor": "0,7 kWh, segundo a Oster" },
+      { "chave": "Voltagem", "valor": "127 V (220 V é outra versão, código OBLD700-220)" },
+      { "chave": "Garantia", "valor": "12 meses, segundo a Oster" },
+      { "chave": "Certificação", "valor": "Inmetro" }
+    ],
+    "pontos_fortes": [
+      "Prepara e leva a bebida no mesmo copo, sem louça extra",
+      "As jarras To Go têm tampa, o que ajuda a levar a bebida na bolsa ou na mochila",
+      "Quatro lâminas de aço inox para frutas, vegetais e gelo, segundo a Oster",
+      "O botão Power é prático: você controla o tempo de preparo mantendo o botão pressionado",
+      "É totalmente desmontável, o que facilita a limpeza depois do uso",
+      "Ocupa pouco espaço na bancada e tem porta-fio na base",
+      "Trava de segurança que impede o funcionamento com a jarra mal encaixada"
+    ],
+    "pontos_atencao": [
+      "Não serve para receitas grandes: a capacidade das jarras é pequena para família",
+      "A capacidade exata das jarras varia entre as fichas. Confira o volume no anúncio antes de comprar",
+      "Não tem seleção de velocidades; o botão Power é o controle principal, segundo a Americanas",
+      "Versões 127 V e 220 V têm códigos diferentes; confira a sua antes de finalizar",
+      "Gelo em excesso pode sobrecarregar o aparelho; prefira adicionar aos poucos"
+    ],
+    "para_quem_e": "Para quem toma vitamina, shake ou suco todo dia e quer levar a bebida no copo sem perder tempo com louça.",
+    "para_quem_nao_e": "Para quem precisa preparar receitas grandes, sopas ou molhos para a família, já que as jarras são pequenas."
   }
 ];
 
