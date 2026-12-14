@@ -9697,6 +9697,64 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para famílias ou casais que preparam vitaminas, sopas e receitas em volume e querem um liquidificador grande com filtro para suco.",
     "para_quem_nao_e": "Para quem mora sozinho, tem pouco espaço na bancada ou costuma moer grãos secos com frequência."
+  },
+  {
+    "asin": "B0H1D9727F",
+    "id": "sanduicheira-e-grill-philco-pgr26a-inox-800w-127v",
+    "titulo": "Sanduicheira e Grill Philco 2 em 1 Inox 800W PGR26A 127V (Revestimento Maxx Clean)",
+    "subtitulo": "Lanche quente em poucos minutos, sem sujar a cozinha inteira",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/sanduicheira-e-grill-philco-pgr26a-inox-800w-127v.jpg",
+    "data_revisao": "2026-12-14",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "A Philco PGR26A é uma sanduicheira e grill compacta para quem faz lanches rápidos para uma ou duas pessoas. Ela traz trava de fechamento, botão liga e desliga e revestimento antiaderente que o fabricante diz ser mais resistente. O principal motivo para escolher é reunir duas funções em um aparelho pequeno, de uma marca conhecida.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0H1D9727F?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquele lanche rápido do café da manhã que vira uma bagunça? O pão esfarela, o queijo escorre para a chapa e você acaba sujando a frigideira só para esquentar um sanduíche. Um aparelho pequeno resolve isso em poucos minutos.",
+      "A Philco PGR26A junta duas funções em um aparelho só. A chapa de cima é do tipo grill, ondulada, para marcar carnes e legumes, e a de baixo é lisa, boa para sanduíches. Segundo a Philco, as duas chapas têm aquecimento superior e inferior, o que ajuda o recheio a esquentar no mesmo ritmo da parte de fora.",
+      "No dia a dia, a trava de fechamento faz diferença: ela mantém as placas fechadas com o recheio dentro, sem você precisar segurar. O botão liga e desliga evita tirar o aparelho da tomada a cada uso. Dica de uso: passe manteiga também nas faces externas do pão, não só no recheio, para dourar por igual.",
+      "Sobre a antiaderência, a Philco diz que o revestimento Maxx Clean é até quatro vezes mais resistente. Na prática, a limpeza costuma ser com um pano úmido, sem muito esforço para tirar restos de queijo. A potência é de 800 W e a chapa mede 21 x 13,8 cm, segundo a ficha do fabricante, que indica o preparo de duas porções por vez.",
+      "Para usar com segurança, deixe o aparelho em uma bancada firme e seca, longe da beirada. Use espátula de plástico ou de madeira para retirar o lanche, porque objetos de metal podem riscar o antiaderente. Trate o aparelho inteiro como quente durante o uso, espere esfriar por completo antes de limpar e nunca o mergulhe na água.",
+      "Um último cuidado: a Philco vende este modelo em 127 V e em 220 V, em versões separadas. Confira a voltagem escrita na caixa e na página de compra antes de finalizar, porque ligar na tensão errada pode danificar o aparelho. A ficha oficial também não informa o comprimento do cabo, então meça a distância até a tomada antes de comprar."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "PGR26A" },
+      { "chave": "Potência", "valor": "800 W, segundo a Philco" },
+      { "chave": "Dimensão da chapa", "valor": "21 x 13,8 cm, segundo a Philco" },
+      { "chave": "Tipo de chapa", "valor": "Superior tipo grill, inferior lisa" },
+      { "chave": "Revestimento", "valor": "Maxx Clean antiaderente, segundo a Philco" },
+      { "chave": "Quantidade por vez", "valor": "2 porções, segundo a ficha técnica da Philco" },
+      { "chave": "Acabamento", "valor": "Inox, com corpo preto" },
+      { "chave": "Trava de fechamento", "valor": "Sim" },
+      { "chave": "Base antiderrapante", "valor": "Sim" },
+      { "chave": "Alça", "valor": "Não" },
+      { "chave": "Luz indicadora", "valor": "Azul; fica acesa e desliga ao atingir a temperatura máxima, segundo a Philco" },
+      { "chave": "Suporte para o cordão", "valor": "Sim" },
+      { "chave": "Voltagem", "valor": "127 V (220 V é outra versão)" },
+      { "chave": "Garantia", "valor": "360 dias, segundo a Philco" },
+      { "chave": "Comprimento do cabo", "valor": "Não informado pelo fabricante" }
+    ],
+    "pontos_fortes": [
+      "Faz sanduíche e grelhado no mesmo aparelho, sem precisar de outro eletrodoméstico",
+      "A trava de fechamento mantém o recheio no lugar durante o preparo",
+      "O botão liga e desliga dispensa tirar o aparelho da tomada a cada uso",
+      "A base antiderrapante ajuda a manter o aparelho firme na bancada",
+      "O suporte guarda o cordão e deixa a bancada mais organizada",
+      "Segundo a Philco, o revestimento Maxx Clean é até quatro vezes mais resistente, o que facilita a limpeza",
+      "A luz azul mostra que o aparelho está ligado e apaga ao atingir a temperatura máxima, segundo a Philco"
+    ],
+    "pontos_atencao": [
+      "A chapa de 21 x 13,8 cm é pequena para pães grandes ou peças grandes de carne",
+      "Não tem alça: abra com cuidado e segure pela área indicada",
+      "O fabricante não informa o comprimento do cabo; confira a distância até a tomada antes de comprar",
+      "O antiaderente pede espátula de plástico ou madeira; objetos de metal podem riscar a superfície",
+      "As versões são separadas por voltagem, segundo a Philco; confira a sua antes de comprar"
+    ],
+    "para_quem_e": "Para quem quer um lanche quente e rápido para uma ou duas pessoas, sem ocupar muito espaço na bancada.",
+    "para_quem_nao_e": "Para quem prepara grandes quantidades ou precisa de chapas maiores para carnes e sanduíches em família."
   }
 ];
 
