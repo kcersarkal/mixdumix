@@ -9809,6 +9809,56 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem toma vitamina, shake ou suco todo dia e quer levar a bebida no copo sem perder tempo com louça.",
     "para_quem_nao_e": "Para quem precisa preparar receitas grandes, sopas ou molhos para a família, já que as jarras são pequenas."
+  },
+  {
+    "asin": "B0H8FG5827",
+    "id": "mixer-philco-velocity-pro-control-pmx81a-800w-127v",
+    "titulo": "Mixer Philco 3 em 1 Velocity Pro Control 800W PMX81A (800 W, 127V)",
+    "subtitulo": "Mixer, processador e batedor num aparelho só, com velocidade que sobe aos poucos",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/mixer-philco-velocity-pro-control-pmx81a-800w-127v.jpg",
+    "data_revisao": "2026-12-15",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "O Philco PMX81A é para quem quer trocar vários utensílios por um aparelho só: misturar, triturar e bater claras em neve. O diferencial é o Velocity Pro Control, que aumenta a velocidade aos poucos e dá mais controle ao preparo. Para receitas grandes, porém, o copo é pequeno.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0H8FG5827?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela hora em que você precisa picar uma cebola, bater um suco ou fazer um creme e não quer tirar o liquidificador grande do armário só para isso? Esse mixer foi pensado justamente para essa rotina pequena e repetida.",
+      "O diferencial do PMX81A é o Velocity Pro Control. Em vez de ir direto para a potência máxima, o aparelho aumenta a velocidade e a potência de forma gradual, segundo a Philco. Na prática, você começa devagar e sobe conforme a receita pede.",
+      "No dia a dia, a lógica é simples: o corpo do mixer é o mesmo e você troca só o acessório. O copo tem 1.050 ml de capacidade total (cerca de 800 ml úteis) e serve para vitaminas e sopas. O processador, de 1.150 ml (cerca de 600 ml úteis), ajuda a picar cebola, alho e temperos. O batedor de claras em neve completa o conjunto.",
+      "Os 800 W são a potência declarada pela Philco, com 6 velocidades e quatro lâminas de aço inox. Para ingredientes mais duros, a dica é começar na velocidade baixa e ir adicionando aos poucos, sem encher o copo até a borda.",
+      "Na limpeza, o corpo é desmontável e a Philco informa que os acessórios podem ir à lava-louças. Desmonte tudo antes de lavar e siga as recomendações do manual que acompanha o aparelho.",
+      "Um último cuidado: confira a voltagem. Este guia trata da versão de 127 V (código PMX81A 127V). A Philco também tem uma versão de 220 V com código diferente, então confirme no anúncio antes de finalizar a compra."
+    ],
+    "especificacoes": [
+      { "chave": "Potência", "valor": "800 W, segundo a Philco" },
+      { "chave": "Velocidades", "valor": "6, com controle Velocity Pro Control de aumento gradual" },
+      { "chave": "Lâminas", "valor": "4 em aço inox" },
+      { "chave": "Copo mixer", "valor": "1.050 ml de capacidade total (800 ml úteis)" },
+      { "chave": "Processador", "valor": "1.150 ml de capacidade total (600 ml úteis)" },
+      { "chave": "Acessórios", "valor": "Batedor de claras em neve, processador e copo com tampa" },
+      { "chave": "Corpo", "valor": "Desmontável" },
+      { "chave": "Voltagem", "valor": "127 V" }
+    ],
+    "pontos_fortes": [
+      "Três funções num só aparelho: mixer, processador e batedor de claras, segundo a Philco",
+      "O Velocity Pro Control sobe a velocidade aos poucos, o que dá mais controle em cada preparo",
+      "O copo de 1.050 ml é prático para vitaminas, sopas e cremes",
+      "O corpo desmontável facilita a limpeza e o armazenamento",
+      "Os acessórios podem ir à lava-louças, segundo a Philco",
+      "Um corpo só para três tarefas, o que economiza espaço no armário"
+    ],
+    "pontos_atencao": [
+      "Não substitui um liquidificador grande para receitas para a família, já que o copo útil tem 800 ml",
+      "Nas fichas consultadas, a Philco não detalha o uso com alimentos muito duros; confira no anúncio antes de comprar para esse fim",
+      "O processador tem 600 ml úteis, o que limita o volume de cada preparo",
+      "127 V e 220 V são códigos diferentes; confira a voltagem da sua tomada",
+      "A cor pode variar entre anúncios; confirme no anúncio antes de comprar"
+    ],
+    "para_quem_e": "Para quem cozinha no dia a dia, faz vitaminas, sopas e cremes e quer um só aparelho para misturar, picar e bater claras.",
+    "para_quem_nao_e": "Para quem prepara receitas grandes para a família ou precisa triturar alimentos muito duros com frequência."
   }
 ];
 
