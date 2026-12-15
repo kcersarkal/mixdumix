@@ -9859,6 +9859,58 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem cozinha no dia a dia, faz vitaminas, sopas e cremes e quer um só aparelho para misturar, picar e bater claras.",
     "para_quem_nao_e": "Para quem prepara receitas grandes para a família ou precisa triturar alimentos muito duros com frequência."
+  },
+  {
+    "asin": "B0GTC6Y6ND",
+    "id": "ventilador-de-coluna-philco-pvc41d-40cm-175w-127v",
+    "titulo": "Ventilador de Coluna Philco 6 Pás de 40cm 175W PVC41D 127V",
+    "subtitulo": "Para as noites quentes em que o ventilador de mesa já não dá conta",
+    "categoria": "Casa & Eletro",
+    "imagem": "assets/produtos/ventilador-de-coluna-philco-pvc41d-40cm-175w-127v.jpg",
+    "data_revisao": "2026-12-15",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "O PVC41D é um ventilador de coluna de 40 cm, com 175 W, três velocidades e oscilação automática. Vale a pena para quem quer cobrir quarto ou sala com uma marca conhecida e precisa de altura ajustável. Antes de comprar, confirme se o anúncio é de 127 V, porque a Philco vende a versão em 127 V e 220 V.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0GTC6Y6ND?tag=mdm0c7-20",
+        "destaque": "Confira a voltagem, a cor e as condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela noite em que o ventilador de mesa só mexe o ar de um lado para o outro e você continua suando na cama? Quando o calor pega, a diferença está em ter uma hélice maior, que empurra mais ar para o ambiente inteiro.",
+      "O PVC41D tem hélice de 40 cm com seis pás de plástico e 175 W de potência. Segundo a Philco, ele foi pensado para refrescar ambientes com boa vazão de ar, e a grade de 48 cm cobre bem a área de vento.",
+      "No dia a dia, a oscilação horizontal automática é o que faz diferença: o ar passa de um lado para o outro sem você precisar girar o aparelho. Já a inclinação vertical ajustável ajuda a mirar o vento na altura do sofá ou da cama. São três velocidades, da mais suave à mais intensa, para você escolher o nível de frescor sem barulho exagerado.",
+      "Um detalhe prático: a grade é removível. Isso facilita tirar a poeira das pás, que costuma acumular rápido e deixa o ar menos agradável. Para a limpeza, desligue da tomada, retire a grade conforme o manual e passe um pano levemente úmido nas pás.",
+      "Na montagem, o aparelho vem com os componentes necessários, mas precisa ser montado antes do primeiro uso. Pegue o manual, encaixe a coluna na base e prenda a cabeça do ventilador antes de ligar. Leve alguns minutos e sem pressa, porque a estabilidade é o que evita tombos.",
+      "Um último cuidado: a Philco publica o PVC41D em 127 V e 220 V, e alguns anúncios de revendedores mostram 110 V. Antes de fechar a compra, confirme a voltagem no título do anúncio e a da sua tomada, porque ligar no código errado pode danificar o aparelho."
+    ],
+    "especificacoes": [
+      { "chave": "Potência", "valor": "175 W" },
+      { "chave": "Diâmetro da hélice", "valor": "40 cm" },
+      { "chave": "Quantidade de pás", "valor": "6, em plástico" },
+      { "chave": "Diâmetro da grade", "valor": "48 cm, removível" },
+      { "chave": "Velocidades", "valor": "3 (suave, moderada e intensa)" },
+      { "chave": "Oscilação", "valor": "Horizontal automática" },
+      { "chave": "Inclinação", "valor": "Vertical ajustável" },
+      { "chave": "Controle", "valor": "Manual" },
+      { "chave": "Cores", "valor": "Estrutura preta e pás cinzas (segundo a Philco)" },
+      { "chave": "Garantia", "valor": "360 dias (segundo a Philco)" }
+    ],
+    "pontos_fortes": [
+      "Hélice de 40 cm com seis pás, para cobrir um quarto ou uma sala",
+      "Oscilação horizontal automática, sem precisar mexer no aparelho",
+      "Inclinação vertical ajustável para mirar o vento na altura certa",
+      "Três velocidades, da brisa suave ao vento forte",
+      "Grade removível, o que facilita tirar a poeira das pás",
+      "Sistema de travamento entre as grades, para a grade não abrir durante o uso"
+    ],
+    "pontos_atencao": [
+      "Não tem função repelente, segundo a ficha técnica da Philco",
+      "Precisa de montagem antes do uso",
+      "Controle manual, sem controle remoto",
+      "A cor pode variar entre anúncios e lotes; confirme no anúncio",
+      "A voltagem muda o código do produto: confira 127 V antes de comprar"
+    ],
+    "para_quem_e": "Para quem quer refrescar um quarto ou uma sala com uma marca conhecida, altura ajustável e oscilação automática.",
+    "para_quem_nao_e": "Para quem busca função repelente, controle remoto ou um modelo pronto para uso sem montagem."
   }
 ];
 
