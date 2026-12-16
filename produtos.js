@@ -9911,6 +9911,60 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer refrescar um quarto ou uma sala com uma marca conhecida, altura ajustável e oscilação automática.",
     "para_quem_nao_e": "Para quem busca função repelente, controle remoto ou um modelo pronto para uso sem montagem."
+  },
+  {
+    "asin": "B0FTYM7R5K",
+    "id": "mixer-arno-quick-chef-mx41-500w",
+    "titulo": "Mixer Misturador Arno Quick Chef+ MX41 (500W, Inox e Preto, 20 Velocidades, 110V)",
+    "subtitulo": "Sopa, molho e purê prontos mais rápido, sem sujar a cozinha inteira",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/mixer-arno-quick-chef-mx41-500w.jpg",
+    "data_revisao": "2026-12-16",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "O Arno Quick Chef+ MX41 é um mixer de imersão de 500 W com painel de 20 velocidades e modo silencioso. Ele faz sentido para quem prepara sopas, molhos e purês com frequência e quer uma ferramenta compacta. O principal motivo para escolher é o controle de textura, somado a um kit com copo, processador e batedor de claras.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0FTYM7R5K?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela sopa de legumes com pedaços que não desmancham, ou o molho de tomate que você precisa passar na peneira? Ou a panela de purê que vira uma bagunça na hora de amassar? Um mixer de imersão resolve boa parte disso sem precisar transferir tudo para um liquidificador.",
+      "O Arno Quick Chef+ MX41 tem motor de 500 W e lâminas com a tecnologia Powelix. Segundo a Arno, ele é até 3 vezes mais eficiente no preparo de receitas do que um item de linha do mesmo fabricante. Na prática, isso significa menos tempo batendo até chegar na textura lisa.",
+      "O painel digital tem 20 velocidades, e isso faz diferença no uso diário. Dica: comece na velocidade baixa, com a haste mergulhada na panela, e vá subindo aos poucos. Assim o líquido quente não espirra na bancada, e o protetor anti-respingos ajuda a manter a área limpa.",
+      "Ele também tem modo silencioso. No review do Gato Check, o aparelho reduz o barulho em relação à potência máxima, mas não o elimina por completo. Isso ajuda quando alguém ainda está dormindo em casa ou quando a cozinha é aberta para a sala.",
+      "No kit vêm o copo medidor de 800 ml, um processador de 500 ml para picar cebola e ervas, e um batedor de claras. A haste e as lâminas são de aço inox, e o pé removível facilita a limpeza. Segundo o Gato Check, o copo e algumas peças podem ir à lava-louças, mas vale seguir o manual.",
+      "Um último cuidado: o anúncio da Amazon que usamos é de 110 V, mas a Arno lista o mixer em 127 V e 220 V. Confira a voltagem do modelo antes de comprar. Também vale conferir se todos os acessórios vêm na caixa, porque há relatos de processador faltando em alguma embalagem."
+    ],
+    "especificacoes": [
+      { "chave": "Potência", "valor": "500 W (segundo a Arno)" },
+      { "chave": "Tecnologia de lâminas", "valor": "Powelix" },
+      { "chave": "Velocidades", "valor": "20, com painel digital" },
+      { "chave": "Modo", "valor": "Silencioso" },
+      { "chave": "Acessórios", "valor": "Copo medidor de 800 ml, processador de 500 ml e batedor de claras" },
+      { "chave": "Material", "valor": "Aço inox na haste e nas lâminas, com partes em plástico" },
+      { "chave": "Peso", "valor": "1,3 kg (segundo a Arno)" },
+      { "chave": "Dimensões", "valor": "7 x 7 x 41,5 cm (segundo a Arno)" },
+      { "chave": "Cor", "valor": "Inox e preto" },
+      { "chave": "Voltagem", "valor": "110 V no anúncio da Amazon; a Arno lista 127 V e 220 V, confira antes de comprar" },
+      { "chave": "Garantia", "valor": "12 meses (segundo a Arno)" }
+    ],
+    "pontos_fortes": [
+      "Motor de 500 W com lâminas Powelix, que a Arno diz triturar com mais rapidez",
+      "Painel com 20 velocidades, de pulsos leves a rotação forte, para acertar a textura",
+      "Modo silencioso, útil para preparar cedo ou em cozinha aberta",
+      "Três acessórios: copo de 800 ml, processador de 500 ml e batedor de claras",
+      "Haste de aço inox com pé removível, o que facilita a limpeza",
+      "Protetor anti-respingos, que mantém a bancada mais limpa",
+      "Corpo compacto de 1,3 kg, fácil de guardar na gaveta ou no armário"
+    ],
+    "pontos_atencao": [
+      "O processador é pequeno: serve para cebola, ervas e porções menores, não para grandes volumes",
+      "O modo silencioso reduz o barulho, mas não o elimina",
+      "Uso intenso ou em grande escala pede um equipamento mais robusto",
+      "Há relatos de acessório faltando em alguma embalagem, então confira tudo ao receber",
+      "A Arno lista 127 V e 220 V, enquanto o anúncio da Amazon é de 110 V: confirme antes de comprar"
+    ],
+    "para_quem_e": "Para quem faz sopas, molhos e purês com frequência e quer textura no ponto sem tirar a panela do fogão.",
+    "para_quem_nao_e": "Para quem precisa processar grandes volumes todos os dias ou usar o aparelho de forma profissional."
   }
 ];
 
