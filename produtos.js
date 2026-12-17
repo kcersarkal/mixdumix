@@ -9965,6 +9965,61 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem faz sopas, molhos e purês com frequência e quer textura no ponto sem tirar a panela do fogão.",
     "para_quem_nao_e": "Para quem precisa processar grandes volumes todos os dias ou usar o aparelho de forma profissional."
+  },
+  {
+    "asin": "B0BRL93TYM",
+    "id": "air-fryer-philips-walita-essential-xl-ri9270-6-2l-110v",
+    "titulo": "Fritadeira Airfryer Philips Walita Essential XL Digital RI9270 6,2L (Preta, 2000 W, 110 V)",
+    "subtitulo": "Quando o jantar da família não cabe em uma única fritura, esta é a conta que resolve",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/air-fryer-philips-walita-essential-xl-ri9270-6-2l-110v.jpg",
+    "data_revisao": "2026-12-17",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para família de três a seis pessoas que quer preparar uma refeição inteira de uma vez, a Philips Walita Essential XL RI9270 é uma escolha sólida. Ela junta 6,2 litros de capacidade, 2000 W, painel touch e garantia de dois anos da própria marca. O cuidado fica com a voltagem, que precisa bater com a sua tomada.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0BRL93TYM?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela sexta à noite em que todo mundo chega com fome e você precisa fazer batata, frango e mais alguma coisa ao mesmo tempo? Com uma fritadeira pequena, são duas ou três levas, e o jantar esfria antes de sair da cozinha.",
+      "A Philips Walita Essential XL RI9270 tem 6,2 litros de capacidade total e 4,6 litros úteis, segundo a própria Walita. Na prática, cabe um frango pequeno de até 1,2 kg ou uma porção de batata para a família toda em uma única fritura. O diferencial é a tecnologia RapidAir, que a Philips descreve como ar quente circulando por todos os lados do alimento, e a cesta com fundo em formato de estrela.",
+      "No dia a dia, a tela touch tem predefinições para batata, carne, peixe, coxa de frango e vegetais, além da função Manter Aquecido, que segura a comida por até 30 minutos, segundo a Philips. Você escolhe o programa, ajusta o tempo se quiser e o aparelho desliga sozinho quando o timer de até 60 minutos termina. Dica de uso: para batatas, sacuda a cesta na metade do tempo e elas ficam douradas de forma mais uniforme.",
+      "No teste do Detalhei, 400 g de batata ficaram prontos em pouco mais de 17 minutos a 200 °C, mas o resultado ficou melhor a 180 °C, em 23 minutos, com mais sabor e crocância. No mesmo teste, o ruído ficou em cerca de 51 dBA, o menor já medido pela revista, o que faz diferença em uma cozinha pequena ou em casa com gente dormindo.",
+      "Na limpeza, a cesta e a gaveta antiaderentes são removíveis e podem ir na lava-louças, segundo a Walita. Vale ter cuidado com o coletor de gordura: o Detalhei apontou que a borracha de vedação pode vazar se a cesta ficar de molho, então lave sem deixar a água escorrer por dentro do aparelho.",
+      "Um último cuidado: a voltagem. O anúncio de referência traz 110 V, mas a ficha técnica da Walita lista 127 V e tomada de 20 A para este modelo, e o aparelho não é bivolt. Antes de comprar, confira no anúncio a voltagem exata e veja se ela bate com a tomada da sua casa."
+    ],
+    "especificacoes": [
+      { "chave": "Capacidade total", "valor": "6,2 litros, segundo a Walita" },
+      { "chave": "Capacidade útil", "valor": "4,6 litros, segundo a Walita" },
+      { "chave": "Potência", "valor": "2000 W" },
+      { "chave": "Temperatura", "valor": "80 a 200 °C, segundo a Walita" },
+      { "chave": "Timer", "valor": "Até 60 minutos, com desligamento automático" },
+      { "chave": "Tecnologia", "valor": "RapidAir, segundo a Philips" },
+      { "chave": "Dimensões", "valor": "36,6 x 31,6 x 40,5 cm (altura x largura x profundidade), segundo a Walita" },
+      { "chave": "Peso", "valor": "5,5 kg, segundo a Walita" },
+      { "chave": "Cabo de alimentação", "valor": "Cerca de 80 cm, segundo a Walita" },
+      { "chave": "Ruído", "valor": "Cerca de 51 dBA no teste do Detalhei" },
+      { "chave": "Garantia", "valor": "2 anos, segundo a Walita" },
+      { "chave": "Voltagem", "valor": "Confira no anúncio (110 V no anúncio de referência; 127 V na ficha da Walita)" }
+    ],
+    "pontos_fortes": [
+      "Capacidade de 6,2 litros, o suficiente para uma refeição inteira de uma vez para até seis pessoas, segundo a Walita",
+      "Potência de 2000 W, o que acelera o preparo, segundo a ficha técnica",
+      "Painel touch com predefinições para batata, carne, peixe e frango, e ajuste de temperatura de 80 a 200 °C",
+      "Função Manter Aquecido, que mantém a comida na temperatura por até 30 minutos, segundo a Philips",
+      "Ruído baixo no teste do Detalhei, cerca de 51 dBA",
+      "Cesta e gaveta antiaderentes e removíveis, laváveis na lava-louças, segundo a Walita",
+      "Garantia de 2 anos pela Walita"
+    ],
+    "pontos_atencao": [
+      "Não é bivolt: a voltagem precisa ser a mesma da sua tomada, e isso deve ser conferido no anúncio antes da compra",
+      "O cabo tem cerca de 80 cm, segundo a Walita; planeje a posição do aparelho perto da tomada",
+      "O aparelho é grande e pesa 5,5 kg, então pede um espaço fixo na bancada",
+      "O coletor pode vazar se ficar de molho, segundo o Detalhei",
+      "A carcaça brilhante risca com facilidade, segundo o Detalhei"
+    ],
+    "para_quem_e": "Para família de três a seis pessoas que quer fazer batata, frango e outros pratos juntos, sem fritar em duas ou três levas.",
+    "para_quem_nao_e": "Para quem mora sozinho ou tem pouco espaço na bancada, uma fritadeira menor costuma bastar."
   }
 ];
 
