@@ -10020,6 +10020,59 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para família de três a seis pessoas que quer fazer batata, frango e outros pratos juntos, sem fritar em duas ou três levas.",
     "para_quem_nao_e": "Para quem mora sozinho ou tem pouco espaço na bancada, uma fritadeira menor costuma bastar."
+  },
+  {
+    "asin": "B0BRNX1MWY",
+    "id": "cafeteira-britania-duo-coffee-450w-220v",
+    "titulo": "Cafeteira Britânia Duo Coffee 250 ml (Preto/Inox, 450 W, 220 V)",
+    "subtitulo": "Dois cafés prontos de uma vez, sem comprar filtro de papel todo mês",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/cafeteira-britania-duo-coffee-450w-220v.jpg",
+    "data_revisao": "2026-12-17",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem divide o café da manhã com outra pessoa ou só quer dois cafezinhos sem preparar duas vezes, a Britânia Duo Coffee resolve bem numa bancada pequena. Ela tem filtro permanente, dois bicos, 2 xícaras de cerâmica e um corpo compacto. O cuidado fica com a voltagem, que precisa ser 220 V, e com a ausência de recursos como timer e corta-pingo.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0BRNX1MWY?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela manhã em que você prepara um café, serve a sua xícara, e a outra pessoa da casa acorda cinco minutos depois e tem que esperar tudo de novo? Ou a cafeteira que só faz uma xícara por vez e você fica com a sensação de estar sempre atrasado?",
+      "A Britânia Duo Coffee foi pensada para esse cenário. Segundo a própria Britânia, ela prepara duas xícaras de café ao mesmo tempo, usando um bico duplo. Ela acompanha duas xícaras de cerâmica, e o reservatório de água tem 250 ml, com níveis internos para uma ou duas xícaras.",
+      "No dia a dia, o uso é simples: você coloca a água até o nível da medida, usa a colher dosadora que vem na caixa para o pó e liga o aparelho pelo botão luminoso, que acende enquanto ele está funcionando. O filtro é permanente e removível, então você não precisa comprar filtro de papel. Dica de uso: meça o pó com a colher dosadora e use sempre a mesma medida, assim o café sai com o mesmo sabor todos os dias.",
+      "A marca também cita recursos de segurança. Segundo a ficha técnica da Britânia, a cafeteira tem proteção contra superaquecimento e base antiderrapante removível, que ajuda a manter as xícaras firmes na hora de servir. O porta-filtro também é removível, e a bandeja pode ser tirada para facilitar a limpeza.",
+      "Na limpeza, a regra mais importante é não colocar o aparelho na lava-louças. A Britânia não indica o item para essa máquina, então lave as peças à mão, deixe secar e confira o manual antes de guardar. Vale também fazer a descalcificação de vez em quando, principalmente se a água da sua região for dura.",
+      "Um último cuidado: a voltagem. O anúncio desta versão é de 220 V, e a Britânia lista a mesma cafeteira em 127 V com código de modelo diferente. Antes de comprar, confira no anúncio que a voltagem é 220 V e se ela bate com a tomada da sua casa. Os códigos de modelo também aparecem de forma diferente entre os documentos da marca, então confira a referência exibida na página do produto."
+    ],
+    "especificacoes": [
+      { "chave": "Marca", "valor": "Britânia" },
+      { "chave": "Modelo", "valor": "Duo Coffee" },
+      { "chave": "Potência", "valor": "450 W, segundo a Britânia" },
+      { "chave": "Capacidade do reservatório", "valor": "250 ml, com níveis para 1 ou 2 cafés" },
+      { "chave": "Xícaras", "valor": "2 de cerâmica, incluídas" },
+      { "chave": "Filtro", "valor": "Permanente e removível" },
+      { "chave": "Dimensões", "valor": "19,2 (P) x 16 (L) x 21,5 (A) cm, segundo a Britânia" },
+      { "chave": "Acabamento", "valor": "Aço escovado com corpo preto" },
+      { "chave": "Voltagem", "valor": "220 V (confira no anúncio)" },
+      { "chave": "Garantia", "valor": "1 ano, segundo a Britânia" }
+    ],
+    "pontos_fortes": [
+      "Prepara duas xícaras de café ao mesmo tempo, segundo a Britânia",
+      "Filtro permanente e removível, sem gasto com filtro de papel",
+      "Acompanha 2 xícaras de cerâmica e colher dosadora",
+      "Base antiderrapante removível, que deixa a xícara mais firme na bancada",
+      "Botão luminoso que indica quando o aparelho está funcionando",
+      "Proteção contra superaquecimento, segundo a ficha técnica da Britânia",
+      "Ocupa pouco espaço, com cerca de 19 cm de profundidade"
+    ],
+    "pontos_atencao": [
+      "Não tem corta-pingo, então tenha um pano por perto para retirar a xícara",
+      "O reservatório de 250 ml serve para até duas xícaras; para uma visita grande, será preciso fazer mais de uma leva",
+      "Não tem timer, display digital nem placa de aquecimento: o café não fica quente por muito tempo",
+      "A Britânia não indica lava-louças para o aparelho",
+      "A voltagem precisa bater com a tomada: confira 220 V antes de comprar"
+    ],
+    "para_quem_e": "Para casais, moradores de apartamento ou quem toma café em dose dupla e quer preparar tudo de uma vez, sem ocupar muito espaço.",
+    "para_quem_nao_e": "Para quem recebe muita gente ou precisa de café quente por horas, porque o reservatório é pequeno e não há placa de aquecimento."
   }
 ];
 
