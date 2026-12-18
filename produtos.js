@@ -10073,6 +10073,59 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para casais, moradores de apartamento ou quem toma café em dose dupla e quer preparar tudo de uma vez, sem ocupar muito espaço.",
     "para_quem_nao_e": "Para quem recebe muita gente ou precisa de café quente por horas, porque o reservatório é pequeno e não há placa de aquecimento."
+  },
+  {
+    "asin": "B0B4KPV7F7",
+    "id": "batedeira-planetaria-electrolux-ekm30-750w-5l",
+    "titulo": "Batedeira Planetária Electrolux Experience EKM30 5L 750W (Preta, 127V)",
+    "subtitulo": "Para quem faz bolo, pão e merengue com frequência e cansou de bater na mão",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/batedeira-planetaria-electrolux-ekm30-750w-5l.jpg",
+    "data_revisao": "2026-12-18",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "A EKM30 é uma batedeira planetária de bancada para quem prepara receitas caseiras em volume médio, como bolos para a família, massas de pão e pizza e merengues. A tigela de 5 litros, o motor de 750 W e os três batedores dão conta do dia a dia. O principal motivo para escolhê-la é a combinação de capacidade e estabilidade para o uso caseiro. Vale ficar atento às limitações de massas muito pequenas.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0B4KPV7F7?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela receita que pede 'bata até ficar cremoso' e você passa vinte minutos com a batedeira de mão, com o braço cansado e a massa respingando na bancada? Uma planetária resolve isso, porque o próprio aparelho segura a tigela e mexe a massa sozinho enquanto você cuida do resto.",
+      "A EKM30 tem motor de 750 W e tigela de 5 litros. Segundo a Electrolux, o batedor gira em volta da tigela e ajuda a misturar a massa de forma mais homogênea. Na prática, a massa tende a ficar mais uniforme, desde que a quantidade seja razoável. A capacidade também permite fazer uma receita grande de uma vez, como um bolo para a festa de fim de semana.",
+      "No uso do dia a dia, a partida suave faz diferença. O motor começa devagar e vai aumentando a velocidade, então a farinha não sai voando para fora da tigela no primeiro segundo. A tampa antirrespingos tem um bocal, e você consegue colocar açúcar ou óleo aos poucos sem desligar a máquina. Os pés antiderrapantes seguram o aparelho na bancada quando a massa fica mais pesada.",
+      "São 12 velocidades mais a função pulsar, o que ajuda a controlar a textura. Para merengue, a Electrolux indica que dá para montar claras em neve com apenas duas claras. Para massa de pão e pizza, no teste do Comprando Melhor a batedeira sofreu um pouco, reduziu a rotação e aguentou 15 a 20 minutos seguidos com massa de 65% a 70% de hidratação, sem superaquecer de forma crítica.",
+      "Uma dica de uso: se você bater uma quantidade pequena, como a massa de um bolo pequeno ou poucas claras, o batedor empurra a mistura para as laterais. Pare, passe uma espátula juntando tudo no centro e volte a bater. Segundo a Electrolux, os acessórios podem ir na lava-louças, o que facilita a limpeza depois de uma receita cheia de creme.",
+      "Vale lembrar também que a sova de massa pesada tem limite. O manual indica no máximo 7 minutos de sova contínua para massa de pão, segundo o Comprando Melhor. Se você usa a batedeira todos os dias para massa pesada, o motor trabalha no limite e a vida útil tende a ser menor.",
+      "Um último cuidado: o modelo desta página é a versão de 127 V. Confira a voltagem da sua tomada antes de comprar, porque a Electrolux também vende a versão de 220 V com outro código de produto."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "EKM30, segundo a Electrolux" },
+      { "chave": "Potência", "valor": "750 W, segundo a Electrolux" },
+      { "chave": "Capacidade da tigela", "valor": "5 litros" },
+      { "chave": "Velocidades", "valor": "12 velocidades + função pulsar" },
+      { "chave": "Batedores", "valor": "3 (batedor de claras, batedor médio e gancho para massas pesadas)" },
+      { "chave": "Cor", "valor": "Preta" },
+      { "chave": "Voltagem", "valor": "127 V" },
+      { "chave": "Dimensões", "valor": "33,7 x 37,9 x 22,6 cm (A x L x P), segundo a Electrolux" },
+      { "chave": "Peso", "valor": "3,45 kg, segundo a Electrolux" }
+    ],
+    "pontos_fortes": [
+      "Tigela de 5 litros para preparar receitas grandes de uma vez, segundo a Electrolux",
+      "Motor de 750 W que aguenta massas médias e pesadas no dia a dia",
+      "Partida suave, que evita farinha e líquidos voando no início",
+      "Tampa antirrespingos com bocal para adicionar ingredientes sem desligar",
+      "Pés antiderrapantes que mantêm a batedeira firme na bancada",
+      "Três batedores para massas leves, médias e pesadas, segundo a Electrolux",
+      "Acessórios compatíveis com lava-louças, segundo a Electrolux"
+    ],
+    "pontos_atencao": [
+      "O batedor não alcança bem o fundo com pouca massa, então é preciso parar e raspar com espátula",
+      "Para massa de pão, o manual indica no máximo 7 minutos de sova contínua",
+      "A tigela é de plástico, segundo o Comprando Melhor, e não de inox",
+      "Massa pesada usada todos os dias no limite do motor pode reduzir a vida útil",
+      "A voltagem precisa bater com a tomada: confira 127 V antes de comprar"
+    ],
+    "para_quem_e": "Para famílias e quem faz bolos, pães e merengues em quantidades médias e não quer bater tudo na mão.",
+    "para_quem_nao_e": "Para quem prepara só pequenas porções, como uma ou duas claras, ou usa a batedeira diariamente para massa de pão pesada."
   }
 ];
 
