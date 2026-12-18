@@ -10126,6 +10126,60 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para famílias e quem faz bolos, pães e merengues em quantidades médias e não quer bater tudo na mão.",
     "para_quem_nao_e": "Para quem prepara só pequenas porções, como uma ou duas claras, ou usa a batedeira diariamente para massa de pão pesada."
+  },
+  {
+    "asin": "B0DCN2JSY3",
+    "id": "multiprocessador-arno-multichef-mp72-700w-24-funcoes-220v",
+    "titulo": "Multiprocessador Arno Multichef MP72 700W 24 Funções (Preto, 220V)",
+    "subtitulo": "Sete peças e 24 funções para trocar a bagunça de utensílios por um único aparelho",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/multiprocessador-arno-multichef-mp72-700w-24-funcoes-220v.jpg",
+    "data_revisao": "2026-12-18",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "O Multiprocessador Arno Multichef MP72 é um aparelho de bancada para quem cozinha no dia a dia e quer picar, ralar, fatiar, bater e liquidificar sem juntar vários equipamentos. O principal motivo para escolhê-lo é o conjunto de 24 funções com sete acessórios, segundo a Arno. Para quem faz receitas em grande volume, a capacidade de 1,5 L do processador pede atenção.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0DCN2JSY3?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela tarde em que você quer fazer um bolo, um molho e uma vitamina, e termina com cinco aparelhos diferentes espalhados pela bancada? É para essa rotina que o Multiprocessador Arno Multichef MP72 foi pensado: tirar da frente o monte de utensílios e resolver quase tudo com uma única base.",
+      "O diferencial está na quantidade de funções. Segundo a Arno, são 24 funções com sete acessórios: picar, ralar, fatiar, bater massas pesadas, emulsionar molhos e claras, espremer sucos e liquidificar. Na prática, você troca a peça e segue o preparo, sem precisar de um liquidificador e um processador separados.",
+      "No uso do dia a dia, a rotina é simples: encaixe a jarra ou o recipiente do processador, escolha o acessório e use uma das duas velocidades. A função pulsar ajuda a controlar a textura. Uma dica prática: para picar cebola ou cenoura sem virar papa, use pulsos curtos e confira a cada um.",
+      "Os números declarados pela Arno ajudam a imaginar o uso: 700 W de potência, 1,5 L de capacidade total no recipiente do processador e 3,1 L no copo do liquidificador. Na bancada, o aparelho mede 22,6 cm de largura, 21,8 cm de altura e 38,1 cm de profundidade, com cabo de 1 metro.",
+      "Para cuidar bem do aparelho, monte a jarra e a tampa sempre antes de ligar e deixe a base com o motor longe da água. As peças são desmontáveis, o que facilita a limpeza depois do preparo. Vale seguir o manual para a limpeza de cada acessório.",
+      "Um último cuidado: este anúncio é da versão de 220 V. A Arno vende o MP72 também em 127 V, então confira a voltagem da sua tomada e a voltagem escrita no anúncio antes de finalizar a compra."
+    ],
+    "especificacoes": [
+      { "chave": "Potência", "valor": "700 W, segundo a Arno" },
+      { "chave": "Funções", "valor": "24, segundo a Arno" },
+      { "chave": "Acessórios", "valor": "7 peças, incluindo ralador, fatiador, emulsificador e espremedor de suco" },
+      { "chave": "Velocidades", "valor": "2 velocidades com função pulsar" },
+      { "chave": "Capacidade do processador", "valor": "1,5 L de capacidade total" },
+      { "chave": "Capacidade do liquidificador", "valor": "3,1 L de capacidade total" },
+      { "chave": "Voltagem", "valor": "220 V" },
+      { "chave": "Cabo", "valor": "100 cm" },
+      { "chave": "Dimensões (L x A x P)", "valor": "22,6 x 21,8 x 38,1 cm" },
+      { "chave": "Peso", "valor": "2,08 kg, segundo a Arno" },
+      { "chave": "Garantia", "valor": "1 ano, segundo a Arno" },
+      { "chave": "Registro no INMETRO", "valor": "UL-BR 24.0718" }
+    ],
+    "pontos_fortes": [
+      "24 funções em um único aparelho, segundo a Arno, o que reduz a quantidade de utensílios na bancada",
+      "Sete peças na caixa, com nomes listados na ficha técnica, o que facilita conferir o que vem",
+      "Motor de 700 W com duas velocidades e função pulsar, para controlar a textura do preparo",
+      "Peças desmontáveis, o que ajuda na limpeza depois do uso",
+      "Jarra de 3,1 L no liquidificador, para preparos em volume maior",
+      "Registro no INMETRO declarado (UL-BR 24.0718)",
+      "Garantia de 1 ano segundo a Arno"
+    ],
+    "pontos_atencao": [
+      "A ficha da Arno não informa o material das lâminas nem se a jarra tem trava de segurança, então confira essas informações no manual antes de usar",
+      "A ficha informa só a capacidade total das jarras, sem a capacidade útil",
+      "É um aparelho de bancada: com 38,1 cm de profundidade, ele precisa de espaço para a jarra e a tampa",
+      "A voltagem precisa bater com a tomada: confira 220 V antes de comprar"
+    ],
+    "para_quem_e": "Para quem cozinha no dia a dia e quer trocar vários utensílios por um único aparelho, principalmente para picar, ralar, bater massas e fazer sucos.",
+    "para_quem_nao_e": "Para quem precisa de uma tigela grande para receitas de família inteira ou para massas pesadas todos os dias, já que o recipiente do processador tem 1,5 L."
   }
 ];
 
