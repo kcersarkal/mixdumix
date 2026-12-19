@@ -10233,6 +10233,63 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem alisa ou finaliza o cabelo em casa e quer uma prancha de marca com controle de temperatura e bivolt.",
     "para_quem_nao_e": "Para quem faz selagem ou progressiva com frequência em cabelo muito grosso e precisa de aquecimento rápido."
+  },
+  {
+    "asin": "B0GZQTLQ9S",
+    "id": "motorola-razr-fold-5g-1tb-16gb-preto",
+    "titulo": "Smartphone Motorola Razr Fold 5G (1 TB, 16 GB RAM, Preto, Tela Dobrável 8,1 polegadas)",
+    "subtitulo": "Um celular dobrável que vira tela grande para assistir, trabalhar e fotografar sem precisar carregar um tablet",
+    "categoria": "Tecnologia",
+    "imagem": "assets/produtos/motorola-razr-fold-5g-1tb-16gb-preto.jpg",
+    "data_revisao": "2026-12-19",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem quer um celular grande no bolso e não abre mão de bateria longa, câmeras boas e armazenamento de sobra. O Razr Fold junta uma tela interna de 8,1 polegadas com uma externa de 6,6 e um conjunto de câmeras com zoom periscópio. Para quem usa o aparelho só como telefone de tela pequena, ele é mais do que o necessário.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0GZQTLQ9S?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela vontade de ter uma tela grande para ver um vídeo, responder um e-mail ou ler um documento, mas sem carregar um tablet na bolsa? Quando o celular comum fica pequeno demais para isso, é fácil acabar levando dois aparelhos.",
+      "O Motorola Razr Fold tenta resolver essa questão com um formato dobrável de livro. Segundo a Motorola, a tela interna tem 8,1 polegadas, enquanto a externa, usada quando o aparelho está fechado, tem 6,6 polegadas. Quando aberto, ele fica com 4,55 mm de espessura. Fechado, a espessura sobe para 9,89 mm, o que ainda é razoável para caber no bolso.",
+      "No dia a dia, a ideia é simples: você usa a tela externa para ver notificações e mensagens e abre o aparelho quando precisa de mais espaço. Dica prática: aproveite a tela interna para visualizar duas janelas lado a lado, por exemplo uma conversa e um mapa, porque o espaço extra facilita muito a rotina.",
+      "Nas câmeras, a Motorola informa um sistema com três lentes de 50 MP, incluindo uma teleobjetiva com zoom óptico de 3x e uma grande-angular de 122°. No teste de bateria do Canaltech, o aparelho passou mais de 28 horas longe da tomada, com 15% de carga restante, o que mostra que a duração é um dos seus pontos fortes.",
+      "Para o armazenamento, a ficha da Motorola informa 1 TB e 16 GB de memória RAM, com mais 16 GB de RAM Boost. Isso significa espaço para fotos, vídeos e aplicativos sem precisar apagar nada tão cedo. A proteção contra água é IP49, segundo a Motorola, o que cobre respingos e jatos de água, mas não imersão.",
+      "Um último cuidado: a ficha da Motorola informa 90 W para o carregador, enquanto o Tecnoblog lista 80 W. Confira a potência no anúncio antes de comprar. Também confirme se a caneta Moto Pen Ultra vem incluída, porque a ficha da Motorola a lista na caixa."
+    ],
+    "especificacoes": [
+      { "chave": "Tela interna", "valor": "8,1 polegadas, Extreme AMOLED, 2K, 120 Hz, segundo a Motorola" },
+      { "chave": "Tela externa", "valor": "6,6 polegadas, FHD+, segundo a Motorola" },
+      { "chave": "Processador", "valor": "Snapdragon 8 Gen 5, segundo a Motorola" },
+      { "chave": "Memória RAM", "valor": "16 GB, mais 16 GB de RAM Boost" },
+      { "chave": "Armazenamento", "valor": "1 TB" },
+      { "chave": "Câmera traseira", "valor": "3 lentes de 50 MP: principal, teleobjetiva 3x e grande-angular de 122°" },
+      { "chave": "Câmera frontal", "valor": "Duas câmeras: 32 MP interna e 20 MP externa" },
+      { "chave": "Bateria", "valor": "6.000 mAh" },
+      { "chave": "Carregamento", "valor": "Com fio 90 W, sem fio 50 W, segundo a Motorola" },
+      { "chave": "Sistema", "valor": "Android 16, com 7 versões de atualização, segundo o Tecnoblog" },
+      { "chave": "Peso", "valor": "243 g" },
+      { "chave": "Dimensões fechado", "valor": "160,05 x 73,6 x 9,89 mm" },
+      { "chave": "Resistência", "valor": "IP49, segundo a Motorola" },
+      { "chave": "Garantia", "valor": "12 meses, segundo a Motorola" }
+    ],
+    "pontos_fortes": [
+      "Tela interna grande de 8,1 polegadas, boa para vídeos, leitura e fazer duas tarefas ao mesmo tempo",
+      "Bateria de 6.000 mAh: no teste do Canaltech, o aparelho ficou 28 horas e 29 minutos longe da tomada, com 15% restante",
+      "Zoom periscópio de 3x e lente grande-angular de 122°, segundo a ficha técnica",
+      "1 TB de armazenamento, para guardar fotos e vídeos sem apagar nada tão cedo",
+      "Carregamento rápido com fio, de até 90 W segundo a Motorola",
+      "Sete versões de atualização do Android, segundo o Tecnoblog",
+      "Proteção IP49 contra respingos e jatos de água, segundo a Motorola"
+    ],
+    "pontos_atencao": [
+      "Pesa 243 g, então é mais pesado que um celular comum de tela grande",
+      "A potência do carregador diverge entre fontes: 90 W na Motorola e 80 W no Tecnoblog, então confira no anúncio",
+      "Quando fechado, ele fica com 9,89 mm de espessura e 73,6 mm de largura, o que pede um bolso maior",
+      "A proteção IP49 não é de imersão, então evite levar o aparelho para a piscina ou para a chuva forte",
+      "A ficha da Motorola lista a caneta Moto Pen Ultra na caixa, mas confirme no anúncio se ela vem incluída"
+    ],
+    "para_quem_e": "Para quem quer uma tela grande para vídeos, leitura e trabalho sem carregar um tablet, e também valoriza bateria longa e muito armazenamento.",
+    "para_quem_nao_e": "Para quem prefere um celular pequeno e leve no bolso ou não vai aproveitar a tela dobrável no dia a dia."
   }
 ];
 
