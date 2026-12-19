@@ -10180,6 +10180,59 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem cozinha no dia a dia e quer trocar vários utensílios por um único aparelho, principalmente para picar, ralar, bater massas e fazer sucos.",
     "para_quem_nao_e": "Para quem precisa de uma tigela grande para receitas de família inteira ou para massas pesadas todos os dias, já que o recipiente do processador tem 1,5 L."
+  },
+  {
+    "asin": "B08R93CQZ2",
+    "id": "prancha-de-cabelo-philco-ppr10-titanium-chrome-rose-bivolt",
+    "titulo": "Prancha de Cabelo Philco Titanium Chrome Rose PPR10 Bivolt (Rosa, Titânio, até 230 °C)",
+    "subtitulo": "Alisar o cabelo em casa sem depender de uma temperatura única que queima o fio fino",
+    "categoria": "Saúde & Beleza",
+    "imagem": "assets/produtos/prancha-de-cabelo-philco-ppr10-titanium-chrome-rose-bivolt.jpg",
+    "data_revisao": "2026-12-19",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem alisa ou finaliza o cabelo em casa e cansou de usar a mesma temperatura para todo tipo de fio, a Philco PPR10 oferece cinco níveis de calor, display digital e placas de titânio, numa prancha bivolt de marca conhecida. Ela atende bem o uso doméstico e as viagens. Não é a escolha para quem faz selagem ou progressiva com frequência em cabelo muito grosso.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B08R93CQZ2?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquele momento em que você quer o cabelo liso para sair, mas a chapinha só tem uma temperatura: ou não alisa direito, ou deixa o fio ressecado? Quem tem cabelo fino, tingido ou descolorido sente isso ainda mais.",
+      "A Philco PPR10 tenta resolver justamente essa questão. Segundo a ficha técnica da própria Philco, ela tem cinco níveis de temperatura: 150, 170, 190, 210 e 230 °C. Você começa pelo nível mais baixo que resolve o seu cabelo e só sobe quando precisar. As placas são de titânio e a ficha informa pintura com íons tourmaline, que a Philco associa à redução do frizz.",
+      "No dia a dia, o uso é simples. Você liga, escolhe a temperatura no display digital e passa mechas finas, uma de cada vez. Dica prática: não repita a passada na mesma mecha seguidas vezes, porque é justamente isso que mais agride o fio. Use protetor térmico antes de começar.",
+      "A ficha também traz bons recursos de segurança e conforto. O desligamento automático, de acordo com a Philco, acontece após 1 hora, o que ajuda quando você esquece a prancha ligada. O cabo tem 1,80 m e é giratório, então não enrola enquanto você alisa. Há ainda um anel para pendurar e uma trava que mantém as placas fechadas na hora de guardar.",
+      "Vale saber também que a ficha da loja oficial diz que a PPR10 acompanha bolsa para transporte. Para quem viaja, o combo de bivolt, bolsa e trava de fechamento resolve os problemas mais comuns de levar uma prancha na mala.",
+      "Na análise de especificações do Review Eletrônicos, o ponto fraco apontado é a potência, que deixa o aquecimento mais lento que o de pranchas profissionais. Por isso, se o seu cabelo é muito grosso ou você faz progressiva toda semana, esse modelo pode exigir mais paciência.",
+      "Um último cuidado: a ficha oficial informa bivolt automático, mas confira a etiqueta no corpo do aparelho antes de ligar pela primeira vez. Também vale conferir no anúncio o prazo de garantia, que a Philco informa como 12 meses, e a cor do modelo, que a ficha descreve como rosa."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "PPR10 (linha Titanium Chrome Rose)" },
+      { "chave": "Placas", "valor": "Titânio, com pintura de íons tourmaline" },
+      { "chave": "Temperatura", "valor": "5 níveis: 150, 170, 190, 210 e 230 °C" },
+      { "chave": "Controle", "valor": "Display digital" },
+      { "chave": "Voltagem", "valor": "Bivolt automático" },
+      { "chave": "Cordão", "valor": "1,80 m, giratório" },
+      { "chave": "Desligamento automático", "valor": "Após 1 hora, segundo a Philco" },
+      { "chave": "Garantia", "valor": "12 meses, segundo a Philco" },
+      { "chave": "Acompanha", "valor": "Bolsa para transporte" }
+    ],
+    "pontos_fortes": [
+      "Cinco níveis de temperatura, de 150 a 230 °C, para adaptar o calor ao tipo de fio",
+      "Display digital, então você sabe exatamente a temperatura escolhida",
+      "Placas de titânio que, segundo a Philco, aquecem de forma uniforme por toda a placa",
+      "Bivolt automático, prático para quem viaja",
+      "Cabo de 1,80 m giratório, que evita enroscar durante o uso",
+      "Desligamento automático após 1 hora, um alívio para quem esquece a prancha ligada",
+      "Bolsa para transporte inclusa, segundo a ficha da loja oficial"
+    ],
+    "pontos_atencao": [
+      "Não encontrei teste independente de desempenho; as análises que consultei se baseiam em ficha técnica e avaliações públicas",
+      "São cinco degraus fixos de temperatura, não um ajuste contínuo: quem quer 180 °C precisa escolher entre 170 e 190 °C",
+      "A potência informada pela Philco e pelas análises não bate entre as fontes, então confira o valor no anúncio se isso pesar para você",
+      "Para cabelo muito grosso ou química pesada, o aquecimento pode ser mais lento que o de uma prancha profissional",
+      "A ficha não traz garantia de forma clara em todas as lojas, por isso guarde a nota fiscal"
+    ],
+    "para_quem_e": "Para quem alisa ou finaliza o cabelo em casa e quer uma prancha de marca com controle de temperatura e bivolt.",
+    "para_quem_nao_e": "Para quem faz selagem ou progressiva com frequência em cabelo muito grosso e precisa de aquecimento rápido."
   }
 ];
 
