@@ -10344,6 +10344,60 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer um lanche quente rápido no dia a dia, tem uma cozinha pequena e gosta de um aparelho com acabamento em inox.",
     "para_quem_nao_e": "Para quem precisa de placas removíveis, de desligamento automático ou de um grill maior para preparar várias porções de uma vez."
+  },
+  {
+    "asin": "B0HHJZBVJ5",
+    "id": "cafeteira-expresso-philco-pcf06a-20-bar-127v",
+    "titulo": "Cafeteira Expresso Philco 20 Bar 10 Funções Inox PCF06A (Preto/Inox, 1250W, 127V)",
+    "subtitulo": "Café de cafeteria na sua cozinha, com um toque no painel",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/cafeteira-expresso-philco-pcf06a-20-bar-127v.jpg",
+    "data_revisao": "2026-12-20",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem quer um cappuccino ou um expresso de verdade em casa, sem aprender a moer, tampar e tirar o café na mão. A PCF06A moe os grãos, faz o leite e prepara oito bebidas com um toque no painel. O principal motivo para escolher é ter tudo no mesmo aparelho. Antes de comprar, confira se a versão 127V é a que você precisa.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0HHJZBVJ5?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela manhã em que você precisa de um café bem feito, mas não tem paciência para mexer em moedor, prensa e leiteira? É para essa rotina que a cafeteira expresso Philco PCF06A foi pensada.",
+      "O grande diferencial dela é juntar tudo num aparelho só. Tem moedor integrado com 20 níveis de moagem, pressão de 20 bar e um painel touch com 8 bebidas: expresso curto e duplo, cappuccino pequeno e longo, latte pequeno e longo, leite quente e café gelado. Como o moinho fica dentro da máquina, o café é moído na hora, o que ajuda a preservar o aroma, segundo a análise do Gato Check. Na prática, você escolhe a bebida no painel e deixa a máquina trabalhar.",
+      "No dia a dia, o reservatório de água de 2,7 litros é removível e dura bastante tempo, então você não precisa encher a máquina toda hora. O leite vai no reservatório próprio de 500 ml, que vaporiza e faz a espuma sem precisar de jarra. Quando alguém chega para o café, ela serve dois expressos ao mesmo tempo. Uma dica: depois de usar o vaporizador, limpe a saída de leite logo em seguida, para não secar resíduo na peça.",
+      "Segundo a Philco, o aparelho tem 1250 W de potência na versão 127V e pressão de 20 bar para extrair o café. A área superior serve para aquecer as xícaras antes de servir, o que ajuda o café a não esfriar tão rápido. Tem também coletor de resíduos com indicador, para você saber a hora de esvaziar.",
+      "Os cuidados de rotina são pouca coisa, mas precisam ser feitos. Lave o reservatório de leite com frequência, esvazie o coletor de resíduos quando o indicador pedir e use a escova de limpeza que acompanha o aparelho. Como o moinho é parte da máquina, a limpeza regular também evita acúmulo de pó de café.",
+      "Um último cuidado: este anúncio é da versão de 127V. A Philco também vende a mesma cafeteira em 220V, então confira a voltagem da sua tomada e a voltagem indicada no título antes de finalizar a compra."
+    ],
+    "especificacoes": [
+      { "chave": "Pressão", "valor": "20 bar" },
+      { "chave": "Potência", "valor": "1250 W em 127V, segundo a Philco" },
+      { "chave": "Voltagem desta versão", "valor": "127V" },
+      { "chave": "Moedor", "valor": "Integrado, com 20 níveis de moagem" },
+      { "chave": "Bebidas", "valor": "8 no painel: expresso curto e duplo, cappuccino, latte, leite quente e café gelado" },
+      { "chave": "Reservatório de água", "valor": "2,7 L, removível" },
+      { "chave": "Reservatório de leite", "valor": "500 ml, com vaporizador" },
+      { "chave": "Painel", "valor": "Touch colorido, com display digital" },
+      { "chave": "Acabamento", "valor": "Inox (preto com inox)" },
+      { "chave": "Dimensões", "valor": "29,3 x 29,5 x 36,5 cm (P x L x A), segundo o Gato Check" },
+      { "chave": "Peso", "valor": "7,38 kg, segundo o Gato Check" },
+      { "chave": "Acessórios", "valor": "Colher dosadora com prensador e escova de limpeza" }
+    ],
+    "pontos_fortes": [
+      "Moedor integrado com 20 níveis, para você ajustar a moagem do seu jeito",
+      "Oito bebidas com um toque no painel colorido, sem precisar de técnica",
+      "Reservatório de água de 2,7 L, para ficar mais tempo sem reabastecer",
+      "Vaporizador de leite com reservatório de 500 ml, sem precisar de jarra",
+      "Preparo de dois expressos ao mesmo tempo, útil quando alguém chega para o café",
+      "Área superior para aquecer as xícaras antes de servir",
+      "Vem com colher dosadora com prensador e escova de limpeza"
+    ],
+    "pontos_atencao": [
+      "Pede limpeza regular, principalmente do reservatório de leite e do coletor de resíduos",
+      "Ocupa espaço na bancada: 29,3 x 29,5 x 36,5 cm e 7,38 kg, segundo o Gato Check",
+      "O moedor faz barulho ao moer, algo esperado para moinhos domésticos",
+      "Esta versão é de 127V e não deve ser ligada em tomada de 220V"
+    ],
+    "para_quem_e": "Para quem quer café e leite de cafeteria em casa, com pouco esforço e muitas opções no mesmo aparelho.",
+    "para_quem_nao_e": "Para quem tem pouco espaço na bancada, quer uma máquina bem silenciosa ou mora em lugar com tomada de 220V."
   }
 ];
 
