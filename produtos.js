@@ -10290,6 +10290,60 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer uma tela grande para vídeos, leitura e trabalho sem carregar um tablet, e também valoriza bateria longa e muito armazenamento.",
     "para_quem_nao_e": "Para quem prefere um celular pequeno e leve no bolso ou não vai aproveitar a tela dobrável no dia a dia."
+  },
+  {
+    "asin": "B0CCBYBPPQ",
+    "id": "sanduicheira-electrolux-efficient-inox-esg20-127v",
+    "titulo": "Sanduicheira Electrolux Efficient Inox ESG20 (Inox Escovado, 750 W, 127V)",
+    "subtitulo": "Misto quente pronto mais rápido, com placas que não grudam e um lugar fácil para guardar",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/sanduicheira-electrolux-efficient-inox-esg20-127v.jpg",
+    "data_revisao": "2026-12-20",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Para quem quer um lanche quente em poucos minutos, sem acender o fogão, e prefere um aparelho bonito e compacto na bancada. Segundo a Electrolux, o aquecimento é rápido e as duas placas antiaderentes aquecem o lanche por igual. O principal motivo para escolher é a combinação de praticidade, acabamento em inox e tamanho pequeno.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0CCBYBPPQ?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela fome de fim de tarde, quando você quer um lanche quente, mas não quer acender o fogão nem esperar a frigideira esquentar? A sanduicheira resolve isso em poucos minutos, e a ESG20 foi pensada para quem quer praticidade sem abrir mão de um visual bonito na bancada.",
+      "O diferencial da ESG20 é o aquecimento rápido. Segundo a Electrolux, as duas placas antiaderentes aquecem o pão e o recheio por igual dos dois lados, então você não precisa virar o lanche no meio do caminho. Também segundo a Electrolux, as placas são feitas para o lanche não grudar na superfície.",
+      "No dia a dia, o uso é simples: abra a tampa, coloque o pão com o recheio, feche e espere a luz indicativa mostrar que o aparelho está na temperatura ideal. A área de preparo comporta dois sanduíches de forma, então é melhor fazer em duas rodadas quando a fome for grande.",
+      "A ficha técnica ajuda a imaginar o espaço que ela ocupa: 22 cm de altura, 23 cm de largura e 9 cm de profundidade, com 1,42 kg. Segundo a Electrolux, ela pode ser guardada na vertical e tem enrolador de cabo com trava, então cabe em uma bancada pequena ou dentro de um armário sem atrapalhar o resto da cozinha.",
+      "Alguns cuidados ajudam a manter o aparelho bonito por mais tempo. A alça tem isolamento térmico, então você consegue abrir a tampa com a sanduicheira ainda quente, e os pés antiderrapantes evitam que ela escorregue na bancada. Como a sanduicheira não desliga sozinha, tire-a da tomada depois do uso. As placas não são removíveis, então a limpeza precisa ser feita com o aparelho montado e frio.",
+      "Um último cuidado: esta versão é a de 127V. A mesma sanduicheira também existe em 220V, então confira a voltagem da tomada da sua casa e a voltagem indicada no título do anúncio antes de comprar. Também vale lembrar que ela não desliga sozinha, então não esqueça de desligar depois de usar."
+    ],
+    "especificacoes": [
+      { "chave": "Potência", "valor": "750 W, segundo a Electrolux" },
+      { "chave": "Voltagem desta versão", "valor": "127V" },
+      { "chave": "Placas", "valor": "2 placas de alumínio antiaderentes, fixas" },
+      { "chave": "Acabamento", "valor": "Aço inox escovado" },
+      { "chave": "Dimensões", "valor": "22 cm de altura, 23 cm de largura e 9 cm de profundidade, segundo a Electrolux" },
+      { "chave": "Peso", "valor": "1,42 kg, segundo a Electrolux" },
+      { "chave": "Cabo elétrico", "valor": "0,8 m, com enrolador e trava" },
+      { "chave": "Tomada", "valor": "3 pinos 10 A" },
+      { "chave": "Armazenamento", "valor": "Vertical, segundo a Electrolux" },
+      { "chave": "Desligamento automático", "valor": "Não" },
+      { "chave": "Aviso sonoro", "valor": "Não" }
+    ],
+    "pontos_fortes": [
+      "Aquecimento rápido, segundo a Electrolux, para o lanche ficar pronto em menos tempo",
+      "Duas placas antiaderentes que aquecem os dois lados por igual, segundo a ficha técnica da Electrolux",
+      "Luzes indicadoras de funcionamento e de aquecimento, para você saber a hora certa de usar",
+      "Acabamento em aço inox escovado, que combina com outros eletroportáteis da cozinha",
+      "Pode ser guardada na vertical, com enrolador de cabo com trava",
+      "Alça com isolamento térmico e pés antiderrapantes, para manusear e deixar na bancada com mais segurança",
+      "Tamanho compacto e peso de 1,42 kg, fácil de mover de um lugar para outro"
+    ],
+    "pontos_atencao": [
+      "As placas não são removíveis, então a limpeza é feita no aparelho inteiro, com cuidado",
+      "Não tem desligamento automático nem aviso sonoro, então desligue da tomada depois de usar",
+      "A área de preparo é para dois sanduíches de forma, então não é a melhor escolha para fazer lanches para muita gente de uma vez",
+      "O cabo tem cerca de 0,8 m, então o aparelho precisa ficar perto da tomada",
+      "A versão 127V não é bivolt e não funciona em tomada de 220V"
+    ],
+    "para_quem_e": "Para quem quer um lanche quente rápido no dia a dia, tem uma cozinha pequena e gosta de um aparelho com acabamento em inox.",
+    "para_quem_nao_e": "Para quem precisa de placas removíveis, de desligamento automático ou de um grill maior para preparar várias porções de uma vez."
   }
 ];
 
