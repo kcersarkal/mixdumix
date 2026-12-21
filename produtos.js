@@ -10398,6 +10398,61 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer café e leite de cafeteria em casa, com pouco esforço e muitas opções no mesmo aparelho.",
     "para_quem_nao_e": "Para quem tem pouco espaço na bancada, quer uma máquina bem silenciosa ou mora em lugar com tomada de 220V."
+  },
+  {
+    "asin": "B084XRBHB8",
+    "id": "sanduicheira-mondial-master-grill-s-20-220v",
+    "titulo": "Sanduicheira Mondial Master Grill S-20 (Preto/Inox, 750W, 220V)",
+    "subtitulo": "Queijo quente e grelhado rápido, sem sujar a frigideira",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/sanduicheira-mondial-master-grill-s-20-220v.jpg",
+    "data_revisao": "2026-12-21",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Se você quer uma sanduicheira simples, compacta e que também grelha porções pequenas, a S-20 cumpre o que promete. Ela tem duas chapas antiaderentes, 750 W e garantia de 1 ano segundo a Mondial. Não espere recursos de modelos mais caros, como regulagem manual de temperatura.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B084XRBHB8?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquele queijo quente de última hora, em que o pão queima por fora, fica frio no meio e ainda sobra gordura na frigideira? Uma sanduicheira resolve isso com menos bagunça e em poucos minutos.",
+      "A S-20 da Mondial tem um diferencial que faz diferença no dia a dia: as duas chapas aquecem ao mesmo tempo. Segundo a Mondial, isso faz os dois lados do alimento grelharem por igual, então você não precisa virar o lanche no meio do preparo.",
+      "Na prática, o uso é simples. Você fecha a tampa, espera a lâmpada vermelha indicar que o aparelho está ligado, monta o lanche e fecha a trava, que segura o recheio no lugar. A alça é isotérmica, então dá para abrir e tirar o sanduíche sem medo de queimar os dedos.",
+      "As chapas são antiaderentes e onduladas. Segundo a ficha técnica do fabricante, isso evita que os alimentos grudem e deixa a limpeza mais rápida. Dica de uso: passe uma camada fina de manteiga no pão, e não na chapa, e use espátula de silicone ou madeira para não arranhar o revestimento.",
+      "Ela também serve para grelhar porções pequenas, como bifes finos, fatias de frango e legumes. Para carnes mais gordurosas, a gordura fica na chapa, porque o modelo não tem bandeja coletora. Por isso vale limpar logo depois do uso, com o aparelho frio e desligado da tomada.",
+      "Um último cuidado: a S-20 existe em 127V e em 220V, e este artigo trata da versão de 220V. Confira a voltagem no título do anúncio e na etiqueta da caixa antes de ligar, porque o aparelho não é bivolt automático."
+    ],
+    "especificacoes": [
+      { "chave": "Potência", "valor": "750 W, segundo a Mondial" },
+      { "chave": "Voltagem desta versão", "valor": "220 V (o fabricante também vende em 127 V)" },
+      { "chave": "Chapas", "valor": "Duplas, antiaderentes e onduladas, aquecidas nos dois lados" },
+      { "chave": "Dimensões", "valor": "21,5 x 21,5 x 8 cm, segundo a Mondial" },
+      { "chave": "Peso", "valor": "1 kg, segundo a Mondial" },
+      { "chave": "Comprimento do cabo", "valor": "68 cm" },
+      { "chave": "Materiais", "valor": "PP e inox" },
+      { "chave": "Luz indicadora", "valor": "Sim, lâmpada piloto vermelha" },
+      { "chave": "Trava de fechamento", "valor": "Sim" },
+      { "chave": "Bandeja coletora", "valor": "Não" },
+      { "chave": "Controle de temperatura", "valor": "Confira no anúncio: a ficha oficial não lista controle manual, e a descrição menciona controle automático" },
+      { "chave": "Garantia", "valor": "1 ano, segundo a Mondial" }
+    ],
+    "pontos_fortes": [
+      "As duas chapas aquecem ao mesmo tempo, então o lanche doura dos dois lados sem precisar virar",
+      "O revestimento antiaderente faz o pão desgrudar com facilidade e deixa a limpeza rápida",
+      "A alça isotérmica não esquenta, o que ajuda no manuseio com segurança",
+      "A trava de fechamento acomoda o recheio e evita que ele escape pelas bordas",
+      "Acabamento em inox e formato compacto, que cabe bem na bancada ou no armário",
+      "Dá para guardar na horizontal ou na vertical, segundo a Mondial",
+      "A lâmpada vermelha mostra quando o aparelho está ligado"
+    ],
+    "pontos_atencao": [
+      "Sem bandeja coletora de gordura: depois de grelhar carnes, é preciso limpar logo",
+      "É uma máquina de lanche individual e porções pequenas, não de churrasco em quantidade",
+      "A ficha oficial não lista controle manual de temperatura; confira no anúncio antes de contar com regulagem fina",
+      "Não tem guarda-fio, então o cabo de 68 cm precisa ser enrolado à mão na hora de guardar",
+      "O revestimento antiaderente pede espátula de silicone ou madeira e o aparelho não deve ser mergulhado em água"
+    ],
+    "para_quem_e": "Para quem quer lanches quentes e grelhados rápidos em casa, sem sujar frigideira, e tem pouco espaço na cozinha.",
+    "para_quem_nao_e": "Para quem quer churrasco em quantidade, regulagem fina de temperatura ou mora em casa com tomada de 127V."
   }
 ];
 
