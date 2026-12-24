@@ -3713,9 +3713,93 @@ window.PEDIDOS = [
     "id": "B0D51V4FYN",
     "asin": "B0D51V4FYN",
     "titulo": "MamyPoko Fralda-Calça Superproteção XG 24 Unidades",
-    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "imagem": "assets/pedidos/B0D51V4FYN.jpg",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0D51V4FYN?tag=mdm0c7-20",
-    "descricao": ""
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0D51V4FYN?tag=mdm0c7-20",
+        "destaque": "Confira versão, quantidade e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Fralda-calça MamyPoko XG com 24 unidades para bebês de 12 a 17 kg: veste como roupinha e tem até 12 horas de proteção.",
+    "categoria": "Saúde & Beleza",
+    "subtitulo": "Troca rápida para o bebê que não para quieto, sem precisar deitar a criança a cada troca",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "A MamyPoko Fralda-Calça Superproteção XG é uma boa escolha para quem tem bebê de 12 a 17 kg que está começando a andar e se mexe demais na hora da troca. Ela se veste como uma calcinha, o que evita o vai e vem de deitar e levantar a criança. Segundo a própria MamyPoko, a linha tem a tecnologia Caminhos de Ar, e a embalagem informa proteção contra vazamento por até 12 horas. O pacote tem 24 unidades. Para o tamanho certo, o que decide é o peso do bebê, não a idade.",
+    "visao_geral": [
+      "Sabe aquela hora da troca em que o bebê começa a rolar, chuta e não para quieto, enquanto você tenta deitá-lo e fechar a fita da fralda? Com criança que já engatinha ou começa a andar, a troca vira uma pequena luta, e o risco de o xixi escapar aumenta quando a fralda não acompanha o movimento.",
+      "A MamyPoko Fralda-Calça Superproteção resolve isso porque funciona como uma calcinha: você veste no bebê, ajusta a cintura elástica e pronto. A linha tem o exclusivo Caminhos de Ar, que, segundo a MamyPoko, ajuda o ar a circular dentro da fralda. A embalagem também destaca a tecnologia que espalha o xixi pela área absorvente, em vez de deixar tudo concentrado num ponto só.",
+      "Como ela veste como calcinha, a troca pode ser feita ajustando a cintura elástica, sem precisar prender o bebê com a fita adesiva de sempre. Para tirar, a ficha técnica da Pague Menos indica rasgar as laterais, enrolar e fechar com a fita de descarte antes de jogar no lixo. A embalagem informa proteção contra vazamento por até 12 horas, o que ajuda na troca da noite.",
+      "A ficha técnica da Pague Menos traz o pacote com 24 unidades, pesando cerca de 610 g, na faixa de 12 a 17 kg, sem perfume e com a indicação de dermatologicamente testada. Esses dados ajudam a comparar com o pacote que você já usa em casa.",
+      "Um último cuidado: o tamanho XG é para bebês de 12 a 17 kg, e não só pela idade. Se o seu bebê estiver abaixo ou acima dessa faixa, a fralda pode vazar ou ficar apertada. Confira no anúncio o tamanho e a quantidade antes de comprar."
+    ],
+    "especificacoes": [
+      {
+        "chave": "Marca / Fabricante",
+        "valor": "MamyPoko (Unicharm)"
+      },
+      {
+        "chave": "Linha",
+        "valor": "Superproteção"
+      },
+      {
+        "chave": "Tipo",
+        "valor": "Fralda-calça descartável (tipo calcinha)"
+      },
+      {
+        "chave": "Tamanho",
+        "valor": "XG"
+      },
+      {
+        "chave": "Faixa de peso indicada",
+        "valor": "12 a 17 kg (segundo a embalagem)"
+      },
+      {
+        "chave": "Quantidade",
+        "valor": "24 unidades"
+      },
+      {
+        "chave": "Peso do pacote",
+        "valor": "Cerca de 610 g (segundo a Pague Menos)"
+      },
+      {
+        "chave": "Tecnologia",
+        "valor": "Caminhos de Ar (segundo a MamyPoko)"
+      },
+      {
+        "chave": "Proteção",
+        "valor": "Até 12 horas contra vazamento (segundo a embalagem)"
+      },
+      {
+        "chave": "Fechamento",
+        "valor": "Cintura elástica e fita de descarte"
+      },
+      {
+        "chave": "Fragrância",
+        "valor": "Sem perfume (segundo a Pague Menos)"
+      },
+      {
+        "chave": "Cor",
+        "valor": "Branca"
+      }
+    ],
+    "pontos_fortes": [
+      "Veste como calcinha, sem precisar deitar o bebê a cada troca",
+      "Cintura elástica que acompanha o movimento de um bebê ativo",
+      "Tecnologia Caminhos de Ar para a circulação de ar, segundo a MamyPoko",
+      "Proteção contra vazamento de até 12 horas, segundo a embalagem",
+      "Pacote de 24 unidades no tamanho XG"
+    ],
+    "pontos_atencao": [
+      "O tamanho é definido pela faixa de peso de 12 a 17 kg: fora dela, não é a indicada",
+      "Quem troca muitas vezes ao dia pode esvaziar o pacote rapidamente",
+      "Não é a melhor opção para quem prefere fralda com fita adesiva ajustável"
+    ],
+    "para_quem_e": "Para pais de bebês de 12 a 17 kg que estão engatinhando ou começando a andar e querem trocar a fralda sem deitar a criança.",
+    "para_quem_nao_e": "Para bebês fora da faixa de 12 a 17 kg ou para quem prefere fralda de fita adesiva ajustável."
   }
 ];

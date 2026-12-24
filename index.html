@@ -1674,7 +1674,7 @@ a { text-decoration: none; color: inherit; }
 
 <!-- SCRIPTS DE DADOS -->
 <script src="produtos.js?v=20261221-1"></script>
-<script src="pedidos.js?v=20261213-2"></script>
+<script src="pedidos.js?v=20261224-1"></script>
 
 <!-- LÓGICA DO PORTAL -->
 <script>
@@ -2291,7 +2291,7 @@ function renderPedido(id, provisorio) {
         </div>
       `;
       const s = document.createElement("script");
-      s.src = "pedidos.js?v=20261213-2" + Date.now();
+      s.src = "pedidos.js?v=20261224-1" + Date.now();
       s.onload = () => {
         window._recarregandoPedidos = false;
         lista = getListaPedidos();
