@@ -10453,6 +10453,58 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer lanches quentes e grelhados rápidos em casa, sem sujar frigideira, e tem pouco espaço na cozinha.",
     "para_quem_nao_e": "Para quem quer churrasco em quantidade, regulagem fina de temperatura ou mora em casa com tomada de 127V."
+  },
+  {
+    "asin": "B0HC7R9FFM",
+    "id": "air-fryer-elgin-daily-fry-42l-1400w",
+    "titulo": "Fritadeira Elétrica Elgin Daily Fry 4,2L 1400W (Preto)",
+    "subtitulo": "Batata frita crocante no almoço de semana, com menos óleo e sem fritura no fogão",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/air-fryer-elgin-daily-fry-42l-1400w.jpg",
+    "data_revisao": "2026-12-24",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Se você quer uma air fryer simples para o dia a dia, com cesto de 4,2 litros para a família pequena e controle de temperatura e timer de 60 minutos, a Daily Fry da Elgin cumpre o básico. Segundo a Elgin, ela tem potência de 1400 W, tecnologia Air Circuit 360° e garantia de 1 ano. Não espere painel digital nem programas prontos.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0HC7R9FFM?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela vontade de comer batata frita ou coxinha crocante numa terça-feira, mas sem encher a cozinha de óleo e sem ter que vigiar a panela por meia hora? É para esse tipo de rotina que uma air fryer pequena costuma servir.",
+      "A Daily Fry tem cesto de 4,2 litros, que dá para uma porção para duas ou três pessoas. Segundo a Elgin, o diferencial é a tecnologia Air Circuit 360°, que faz o ar quente circular dentro do cesto. Na prática, isso significa que você mexe menos os alimentos no meio do preparo.",
+      "No uso do dia a dia, você gira o botão de temperatura, de 80 °C a 200 °C, e o timer, de até 60 minutos. O aparelho avisa com um sinal sonoro quando o tempo acaba. Dica de uso: coloque os alimentos em uma camada única e sacuda o cesto na metade do tempo; as batatas ficam mais crocantes e cozinham por igual.",
+      "A grelha é removível e tem revestimento antiaderente Black Resist, segundo a Elgin. Isso ajuda a limpeza depois do almoço: basta lavar a grelha e o cesto com esponja macia, sem palha de aço, para não riscar o revestimento.",
+      "Ela também tem proteção contra superaquecimento, que desliga o aparelho se ele esquentar além do normal. Vale lembrar que, por ser uma máquina de porções, ela não serve para preparar grandes quantidades de uma vez. Você vai precisar fazer em duas levas se a família for grande.",
+      "Um último cuidado: a Elgin oferece a Daily Fry nas voltagens 110 V e 220 V. A ficha do fabricante lista 110 V como atributo principal, enquanto um varejista independente anuncia a versão de 220 V. Confira a voltagem no título e na etiqueta da caixa antes de ligar na tomada."
+    ],
+    "especificacoes": [
+      { "chave": "Capacidade", "valor": "4,2 litros, segundo a Elgin" },
+      { "chave": "Potência", "valor": "1400 W, segundo a Elgin" },
+      { "chave": "Temperatura", "valor": "80 °C a 200 °C, segundo a Elgin" },
+      { "chave": "Timer", "valor": "Até 60 minutos, com aviso sonoro" },
+      { "chave": "Tecnologia de ar", "valor": "Air Circuit 360°, segundo a Elgin" },
+      { "chave": "Grelha", "valor": "Removível" },
+      { "chave": "Revestimento", "valor": "Antiaderente Black Resist, segundo a Elgin" },
+      { "chave": "Dimensões", "valor": "29,6 x 35,8 x 30 cm (A x L x P), segundo o Lojão Rio do Peixe" },
+      { "chave": "Cor", "valor": "Preta" },
+      { "chave": "Voltagem", "valor": "110 V ou 220 V: confira no anúncio qual versão você está comprando" },
+      { "chave": "Garantia", "valor": "1 ano, segundo a Elgin" }
+    ],
+    "pontos_fortes": [
+      "Cesto de 4,2 litros, que atende bem a uma família pequena no almoço ou no lanche",
+      "Ajuste de temperatura de 80 °C a 200 °C, para preparar desde legumes até carnes",
+      "Timer de 60 minutos com aviso sonoro, então você pode sair da cozinha sem medo de esquecer",
+      "Grelha removível e revestimento antiaderente, o que facilita a limpeza depois do uso",
+      "Proteção contra superaquecimento para mais segurança durante o preparo",
+      "Garantia de 1 ano, segundo a Elgin"
+    ],
+    "pontos_atencao": [
+      "Controle mecânico, sem painel digital nem programas prontos: você ajusta tempo e temperatura na mão",
+      "Capacidade de 4,2 litros não comporta grandes quantidades de uma vez",
+      "A voltagem varia conforme o anúncio, então confira 110 V ou 220 V antes de comprar",
+      "Como em toda air fryer, o preparo de alimentos empanados pede um pouco de óleo em spray para ficar dourado"
+    ],
+    "para_quem_e": "Para quem quer uma air fryer simples, de uso fácil, para o dia a dia de uma casa pequena ou de um casal.",
+    "para_quem_nao_e": "Para quem cozinha para muita gente de uma vez ou quer programas automáticos e painel digital."
   }
 ];
 
