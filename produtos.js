@@ -10505,6 +10505,56 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer uma air fryer simples, de uso fácil, para o dia a dia de uma casa pequena ou de um casal.",
     "para_quem_nao_e": "Para quem cozinha para muita gente de uma vez ou quer programas automáticos e painel digital."
+  },
+  {
+    "asin": "B0CQKLZTKR",
+    "id": "chaleira-eletrica-philco-pch18pi-2l-inox-127v",
+    "titulo": "Chaleira Elétrica Philco PCH18PI Inox 2L Automática (1250W, 127V)",
+    "subtitulo": "Água quente rapidinho para o café e o chá, com desligamento sozinho depois da fervura",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/chaleira-eletrica-philco-pch18pi-2l-inox-127v.jpg",
+    "data_revisao": "2026-12-25",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "A Philco PCH18PI é uma chaleira simples e direta: jarra de aço inox de 2 litros, 1250 W e desligamento automático depois que a água ferve. É uma boa escolha para quem quer água quente rápida para café, chá e sopas no dia a dia, sem precisar de painel digital ou controle de temperatura. Antes de comprar, confira se o anúncio é o de 127 V.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0CQKLZTKR?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela espera chata pela água do café enquanto a panela ainda nem começou a borbulhar? Uma chaleira elétrica resolve isso: você enche, liga e, em poucos minutos, já tem água quente para o que precisar.",
+      "O que mais chama atenção neste modelo é o desligamento automático. Segundo a Philco, a chaleira desliga sozinha logo após iniciar a fervura, então você pode ir cuidar de outra coisa sem ficar de olho nela. Ela também tem um dispositivo de segurança contra superaquecimento, que ajuda a proteger o aparelho se ele ficar ligado além do esperado.",
+      "No dia a dia, a jarra de aço inox é removível, o que facilita encher na pia e levar até a bancada. A base gira 360° e a jarra pode ir direto para a mesa, o que é útil quando você serve chá ou café para mais de uma pessoa. Na base há um espaço para enrolar o cordão, então ela não fica com fio solto no balcão.",
+      "Segundo a Philco, a capacidade é de 2 litros e a potência é de 1250 W, com 1500 W na versão de 220 V. Na prática, isso significa água fervendo rápido para algumas xícaras de uma vez, sem ser um modelo grande demais para a cozinha de um apartamento.",
+      "Para o cuidado no uso, encha a jarra até o nível máximo marcado e não a deixe ligada sem água. Para limpar, use um pano levemente úmido na parte externa e mantenha a base sempre seca, sem mergulhá-la em água.",
+      "Um último cuidado: confira a voltagem antes de finalizar a compra. O modelo é vendido em 127 V e em 220 V, e a ficha técnica do anúncio na Amazon traz 110 V em um dos campos, então vale garantir que o título e a voltagem sejam os de 127 V."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "PCH18PI" },
+      { "chave": "Capacidade", "valor": "2 litros, segundo a Philco" },
+      { "chave": "Potência", "valor": "1250 W em 127 V (1500 W em 220 V)" },
+      { "chave": "Material da jarra", "valor": "Aço inox" },
+      { "chave": "Desligamento automático", "valor": "Sim, após iniciar a fervura" },
+      { "chave": "Controle de temperatura", "valor": "Não" },
+      { "chave": "Base", "valor": "Gira 360° e tem espaço para o cordão" },
+      { "chave": "Garantia do fabricante", "valor": "12 meses, segundo a Philco" }
+    ],
+    "pontos_fortes": [
+      "Desligamento automático após a fervura, segundo a Philco, para você não precisar ficar de olho",
+      "Jarra em aço inox, que combina com a maioria das cozinhas e é fácil de manter",
+      "Jarra removível, o que ajuda a encher na pia e a levar à mesa",
+      "Base que gira 360° e facilita o uso com as duas mãos",
+      "Dispositivo de segurança contra superaquecimento",
+      "Tampa com botão de abertura, para não encostar em área quente",
+      "Garantia de 12 meses, segundo a Philco"
+    ],
+    "pontos_atencao": [
+      "Não tem controle de temperatura: ela ferve a água até o ponto de fervura, o que pode não ser ideal para chás delicados como o verde",
+      "Sem painel digital nem indicação de temperatura",
+      "Vendida em 127 V e em 220 V, então a voltagem precisa bater com a da sua tomada",
+      "Para um café ou chá só, convém encher apenas a quantidade que você vai usar"
+    ],
+    "para_quem_e": "Para quem toma café, chá ou sopa instantânea com frequência e quer água quente rápida no dia a dia.",
+    "para_quem_nao_e": "Para quem precisa de temperatura controlada para chás delicados ou para preparos que pedem um ponto exato de água."
   }
 ];
 
