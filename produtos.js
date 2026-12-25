@@ -10555,6 +10555,58 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem toma café, chá ou sopa instantânea com frequência e quer água quente rápida no dia a dia.",
     "para_quem_nao_e": "Para quem precisa de temperatura controlada para chás delicados ou para preparos que pedem um ponto exato de água."
+  },
+  {
+    "asin": "B0CN4V9693",
+    "id": "ventilador-de-mesa-philco-pvt402-40cm-160w-127v",
+    "titulo": "Ventilador Philco PVT402 Função Repelente e Aromatizador 40 cm (Preto/Cinza, 160W, 127V)",
+    "subtitulo": "Calor, mosquito e ambiente cheirando bem, tudo com um único aparelho",
+    "categoria": "Casa & Eletro",
+    "imagem": "assets/produtos/ventilador-de-mesa-philco-pvt402-40cm-160w-127v.jpg",
+    "data_revisao": "2026-12-25",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Para quem quer um ventilador de mesa de 40 cm com 3 velocidades, oscilação automática e a opção de repelente ou aromatizador. Pode ser uma boa escolha para o quarto ou a sala, desde que a voltagem do anúncio seja a mesma da sua tomada.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0CN4V9693?tag=mdm0c7-20",
+        "destaque": "Confira versão, voltagem e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela noite abafada em que você rola na cama, o pernilongo zumbe no ouvido e o ventilador antigo parece mais barulho do que ajuda? Esse é o cenário que o PVT402 tenta resolver.",
+      "Segundo a Philco, o diferencial dele é juntar ventilação com uma função de repelente ou aromatizador na mesma base. Ele tem hélice de 6 pás e 40 cm de diâmetro, com potência de 160 W.",
+      "No dia a dia, você escolhe entre três velocidades (suave, moderada e intensa). Ele também oscila sozinho na horizontal, e o ajuste de inclinação vertical é feito num sistema sem borboleta. Dica de uso: para noites mais frescas, comece na velocidade suave e deixe o programa Noturno cuidar do horário.",
+      "Tem ainda sensor de luz e três pré-programações (Noturno, Diurno e 24 horas), então você não precisa lembrar de ligar e desligar. A grade é removível, o que facilita a limpeza das pás, e há alça na grade traseira e porta-fio para guardar o cabo.",
+      "Um cuidado importante na hora de limpar: desligue da tomada antes de mexer nas pás e na grade. Antes de comprar, veja no anúncio se a versão escolhida traz a função repelente ou a de aromatizador, já que a ficha da Philco as descreve como opções.",
+      "Um último cuidado: a Philco indica o modelo PVT402 em 127 V, e a mesma linha também aparece em 220 V em algumas lojas. Antes de finalizar, confirme no anúncio a voltagem da versão que você está escolhendo, para não levar o aparelho errado."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "PVT402" },
+      { "chave": "Potência", "valor": "160 W" },
+      { "chave": "Diâmetro", "valor": "40 cm (hélice de 6 pás)" },
+      { "chave": "Velocidades", "valor": "3 (suave, moderada e intensa)" },
+      { "chave": "Tipo", "valor": "De mesa, com oscilação horizontal automática" },
+      { "chave": "Função extra", "valor": "Repelente ou aromatizador" },
+      { "chave": "Programações", "valor": "Noturno, Diurno e 24 horas, com sensor de luz" },
+      { "chave": "Grade", "valor": "Removível, 45 cm" },
+      { "chave": "Cor da estrutura", "valor": "Preto" },
+      { "chave": "Cor das pás", "valor": "Cinza" },
+      { "chave": "Garantia", "valor": "360 dias, segundo a ficha técnica da Philco" }
+    ],
+    "pontos_fortes": [
+      "Três velocidades e oscilação automática, para cobrir o quarto ou a sala sem precisar mudar a posição do aparelho",
+      "Programações Noturno, Diurno e 24 horas, com sensor de luz, para ele trabalhar sozinho no horário certo",
+      "Função repelente ou aromatizador, útil para quem sofre com mosquito à noite ou quer um ambiente mais perfumado",
+      "Grade removível, o que deixa a limpeza das pás menos trabalhosa",
+      "Alça na grade traseira e porta-fio, que ajudam a mudar o aparelho de lugar e a guardar o cabo",
+      "Tamanho de 40 cm, que é prático em mesas, cômodas e prateleiras"
+    ],
+    "pontos_atencao": [
+      "A função é repelente ou aromatizador, não as duas ao mesmo tempo, segundo a ficha técnica da Philco",
+      "A voltagem muda conforme a versão: confira no anúncio se é 127 V ou 220 V antes de comprar",
+      "Como é um aparelho de mesa de 40 cm, ele não substitui um ventilador de coluna ou de parede em ambientes muito grandes",
+      "Se a função de repelente ou aromatizador for a que você quer, confira no anúncio se ela vem na versão escolhida"
+    ],
+    "para_quem_e": "Para quem quer um ventilador de mesa para o quarto, com programação automática e a opção de repelente ou aromatizador.",
+    "para_quem_nao_e": "Para quem precisa de um ventilador potente para salões grandes ou de duas funções de repelente e aromatizador ao mesmo tempo."
   }
 ];
 
