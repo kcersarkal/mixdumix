@@ -10657,6 +10657,60 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer um ventilador de mesa simples para o quarto ou a sala, em 127 V.",
     "para_quem_nao_e": "Para quem precisa de um ventilador potente para ambientes grandes ou de programação automática."
+  },
+  {
+    "asin": "B0CFM5VNLS",
+    "id": "mixer-britania-bmx360-2-em-1-350w-127v",
+    "titulo": "Mixer Britânia 2 em 1 Lâminas Pro Maxx 350W BMX360 (Preto, 127V)",
+    "subtitulo": "Um mixer que também pica e não deixa a cozinha cheia de louça.",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/mixer-britania-bmx360-2-em-1-350w-127v.jpg",
+    "data_revisao": "2026-12-26",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Para quem cozinha no dia a dia e quer um aparelho compacto para sopas, molhos, vitaminas e picadinhos, o Mixer Britânia BMX360 resolve bem com 350 W e acessório de processador. Se você prepara grandes volumes ou precisa de várias velocidades para massas pesadas, vale olhar um modelo maior.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0CFM5VNLS?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquela hora em que você quer fazer um molho, uma sopa ou uma vitamina rápida, mas o liquidificador grande parece exagero e lavá-lo dá preguiça? É nessa situação que um mixer de mão costuma salvar o dia.",
+      "O Mixer Britânia BMX360 é um 2 em 1: ele funciona como mixer de imersão e, com o acessório processador, pica cebola, alho e temperos sem você precisar abrir a tábua. Segundo a Britânia, as lâminas são Pro Maxx, em aço inox, pensadas para triturar com mais resistência e durabilidade.",
+      "No dia a dia, a graça está em bater direto na panela: você mergulha a haste, aciona e mistura o caldo ou o purê sem passar nada para outro recipiente. Depois, o corpo é desmontável, o que facilita a limpeza e o armazenamento.",
+      "Os números ajudam a entender o aparelho: 350 W de potência, uma velocidade com função pulsar e copo medidor com capacidade de 1,05 L. Para quem cozinha para uma família pequena, essa capacidade costuma ser suficiente para uma panela de sopa ou um lote de vitamina.",
+      "Uma dica de uso real: deixe a lâmina sempre submersa no alimento antes de ligar, para não espirrar. Para picar, use o pulsar em intervalos curtos, conferindo a textura a cada toque, e não força contínua.",
+      "Um último cuidado: confirme a voltagem no anúncio antes de comprar. Este guia é sobre a versão 127 V; a versão 220 V tem outro código e outra embalagem."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "BMX360" },
+      { "chave": "Potência", "valor": "350 W (segundo a Britânia)" },
+      { "chave": "Voltagem", "valor": "127 V" },
+      { "chave": "Velocidades", "valor": "1 velocidade com função pulsar" },
+      { "chave": "Capacidade do copo", "valor": "1,05 L" },
+      { "chave": "Lâminas", "valor": "Aço inox Pro Maxx" },
+      { "chave": "Corpo", "valor": "Desmontável" },
+      { "chave": "Garantia", "valor": "12 meses do fabricante" }
+    ],
+    "pontos_fortes": [
+      "Funciona como mixer e como processador, então um aparelho cobre sopas, vitaminas e picadinhos.",
+      "Dá para bater direto na panela, sem sujar um liquidificador inteiro.",
+      "Lâminas em aço inox Pro Maxx, segundo a Britânia pensadas para triturar com resistência.",
+      "Corpo desmontável, o que facilita lavar e guardar.",
+      "Copo medidor de 1,05 L, bom para preparar mais de uma porção.",
+      "Função pulsar para controlar o ponto do preparo.",
+      "Garantia de 12 meses do fabricante."
+    ],
+    "pontos_atencao": [
+      "Com uma única velocidade, o controle da textura depende mais do pulsar do que de uma regulagem fina.",
+      "Para preparos muito grandes ou massas pesadas, um liquidificador ou processador de bancada costuma render mais.",
+      "A jarra do processador é menor, então para picar grandes quantidades é preciso fazer em etapas.",
+      "A lâmina precisa ficar bem submersa no líquido para não espirrar, o que exige um pouco de prática."
+    ],
+    "para_quem_e": "Para quem cozinha no dia a dia e quer um aparelho compacto para sopas, vitaminas e picadinhos, em 127 V.",
+    "para_quem_nao_e": "Para quem prepara grandes volumes ou precisa de várias velocidades para massas pesadas."
   }
 ];
 
