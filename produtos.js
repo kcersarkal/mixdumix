@@ -10607,6 +10607,56 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer um ventilador de mesa para o quarto, com programação automática e a opção de repelente ou aromatizador.",
     "para_quem_nao_e": "Para quem precisa de um ventilador potente para salões grandes ou de duas funções de repelente e aromatizador ao mesmo tempo."
+  },
+  {
+    "asin": "B09THJG7KF",
+    "id": "ventilador-de-mesa-multilaser-vl401-40cm-127v",
+    "titulo": "Ventilador de Mesa Multilaser Multi Turbo 40 VL401 40 cm (Preto, 135 W, 127 V)",
+    "subtitulo": "Um ventilador de mesa de 40 cm com três velocidades para o calor do dia a dia, sem ocupar espaço demais",
+    "categoria": "Casa & Eletro",
+    "imagem": "assets/produtos/ventilador-de-mesa-multilaser-vl401-40cm-127v.jpg",
+    "data_revisao": "2026-12-26",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Para quem precisa de um ventilador de mesa simples, de 40 cm, para o quarto ou a sala. Segundo a Multilaser, ele tem 135 W, 6 pás e três velocidades, com oscilação horizontal. O principal motivo para escolher é a combinação de tamanho compacto, três velocidades e voltagem de 127 V, que cobre a maioria das casas brasileiras.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B09THJG7KF?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela noite abafada em que o ventilador do quarto não dá conta e você fica rolando na cama? Um ventilador de mesa resolve boa parte disso sem ocupar o espaço de um de coluna.",
+      "O Multi Turbo 40 tem hélice de 40 cm com seis pás, segundo a ficha da Multilaser. Na prática, isso significa um fluxo de ar amplo para uma cama de casal ou uma mesa de estudo, sem precisar ficar perto do aparelho.",
+      "No uso do dia a dia, a dica é começar na velocidade mais baixa e subir só quando precisar. Como ele tem três velocidades e oscilação horizontal, você ganha conforto sem ficar com o vento direto no rosto o tempo todo.",
+      "A própria Multilaser informa 135 W de potência, e a ficha do modelo traz peso de cerca de 2,3 kg e medidas de 62 x 45 x 32 cm, o que ajuda a planejar onde ele vai ficar.",
+      "Para limpar, desligue da tomada antes de mexer na grade e nas pás. Assim você evita choque e mantém o aparelho seguro, especialmente com crianças por perto.",
+      "Um último cuidado: o modelo VL401 é 127 V. Antes de finalizar, confirme no anúncio se a voltagem é essa, porque a Multilaser também vende a versão de 220 V com outro código, e levar a errada pode queimar o aparelho."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "VL401" },
+      { "chave": "Potência", "valor": "135 W (segundo a Multilaser)" },
+      { "chave": "Diâmetro", "valor": "40 cm" },
+      { "chave": "Pás", "valor": "6 pás" },
+      { "chave": "Velocidades", "valor": "3" },
+      { "chave": "Oscilação", "valor": "Horizontal" },
+      { "chave": "Tensão", "valor": "127 V" },
+      { "chave": "Cor", "valor": "Preto" },
+      { "chave": "Dimensões", "valor": "62 x 45 x 32 cm (A x C x L)" },
+      { "chave": "Peso", "valor": "2,3 kg" },
+      { "chave": "Garantia", "valor": "12 meses, segundo a Multilaser" }
+    ],
+    "pontos_fortes": [
+      "Três velocidades, para ajustar o vento sem exagerar no frio ou no barulho",
+      "Oscilação horizontal, que espalha o ar pelo ambiente",
+      "Hélice de 40 cm com seis pás, um tamanho que cobre bem quarto e sala",
+      "Estrutura de mesa, que não precisa de espaço no chão",
+      "Garantia de 12 meses, segundo a Multilaser"
+    ],
+    "pontos_atencao": [
+      "A versão VL401 é 127 V; a de 220 V tem código diferente, então confira a voltagem no anúncio",
+      "Um ventilador de mesa de 40 cm não substitui um de coluna em ambientes grandes",
+      "Não há controle de temperatura nem programação, só as velocidades"
+    ],
+    "para_quem_e": "Para quem quer um ventilador de mesa simples para o quarto ou a sala, em 127 V.",
+    "para_quem_nao_e": "Para quem precisa de um ventilador potente para ambientes grandes ou de programação automática."
   }
 ];
 
