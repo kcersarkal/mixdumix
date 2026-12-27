@@ -10711,6 +10711,61 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem cozinha no dia a dia e quer um aparelho compacto para sopas, vitaminas e picadinhos, em 127 V.",
     "para_quem_nao_e": "Para quem prepara grandes volumes ou precisa de várias velocidades para massas pesadas."
+  },
+  {
+    "asin": "B0FQCSCPSJ",
+    "id": "sanduicheira-oster-osan500-1000w-127v",
+    "titulo": "Sanduicheira Oster Inox Multiuso OSAN500 (1000W, Inox e Preto, 127V)",
+    "subtitulo": "Um lanche quente em poucos minutos, com chapas antiaderentes e alça de toque frio.",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/sanduicheira-oster-osan500-1000w-127v.jpg",
+    "data_revisao": "2026-12-27",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Para quem quer fazer sanduíches, omeletes ou pães na chapa no dia a dia, em 127 V. Segundo a Oster, a sanduicheira tem 1000 W, chapas com tripla camada antiaderente e fecho robusto. O principal motivo para escolher é a combinação de preparo rápido e limpeza mais tranquila, em um aparelho que ocupa pouco espaço na bancada.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0FQCSCPSJ?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquela manhã em que você quer um lanche quente e pronto, sem acender o fogão nem sujar frigideira? É para essa rotina que uma sanduicheira faz sentido.",
+      "A Sanduicheira Inox Multiuso Oster, modelo OSAN500, tem chapa inferior profunda com tripla camada antiaderente. Segundo a Oster, isso garante aquecimento uniforme e mais espaço, então dá para fazer mais de um sanduíche por vez ou testar outras receitas, como omelete e pão na chapa.",
+      "No dia a dia, o botão on/off soft touch tem luz indicadora, então você vê quando o aparelho está ligado. A alça tem toque frio, que pode ser segurada com a sanduicheira ligada, e o fecho firme mantém a pressão durante o preparo.",
+      "Com 1000 W de potência, a Oster diz que o sanduíche fica pronto em poucos minutos. Como as chapas têm revestimento antiaderente, a limpeza tende a ser mais tranquila, segundo a fabricante.",
+      "Uma dica de uso real: deixe a sanduicheira aquecer antes de colocar o pão, e use utensílios de silicone ou madeira para não arranhar o revestimento. Sempre desligue da tomada antes de limpar.",
+      "Um último cuidado: este guia é sobre a versão de 127 V. A mesma sanduicheira também existe em 220 V, com outro código e outro código de barras, então confira a voltagem no anúncio antes de comprar."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "OSAN500" },
+      { "chave": "Potência", "valor": "1000 W (segundo a Oster)" },
+      { "chave": "Voltagem", "valor": "127 V" },
+      { "chave": "Revestimento das chapas", "valor": "Tripla camada antiaderente" },
+      { "chave": "Acabamento", "valor": "Aço inox escovado no topo" },
+      { "chave": "Botão", "valor": "On/Off soft touch com luz indicadora" },
+      { "chave": "Alça", "valor": "Com toque frio" },
+      { "chave": "Dimensões", "valor": "250 x 223 x 86 mm (segundo a Oster)" },
+      { "chave": "Peso", "valor": "1,4 kg (segundo a Oster)" },
+      { "chave": "Garantia", "valor": "12 meses, segundo a Oster" }
+    ],
+    "pontos_fortes": [
+      "Chapas com tripla camada antiaderente, o que facilita a limpeza, segundo a Oster.",
+      "Alça com toque frio, que pode ser segurada com o aparelho ligado.",
+      "Botão on/off soft touch com luz indicadora, para saber quando está ligada.",
+      "Base profunda, com espaço para mais de um sanduíche ou para receitas diferentes.",
+      "Corpo em inox escovado, que combina com cozinhas modernas.",
+      "Garantia de 12 meses, segundo a Oster."
+    ],
+    "pontos_atencao": [
+      "A versão de 127 V tem código diferente da de 220 V; confira a voltagem no anúncio.",
+      "As fontes consultadas não trazem tempo exato de preparo nem faixa de temperatura; confira no anúncio se isso é importante para você.",
+      "As medidas e a capacidade variam de uma fonte para outra; confira no anúncio se o tamanho atende à sua necessidade.",
+      "O revestimento antiaderente pede utensílios de silicone ou madeira para não arranhar."
+    ],
+    "para_quem_e": "Para quem quer lanches quentes no dia a dia, em 127 V, com limpeza mais fácil.",
+    "para_quem_nao_e": "Para quem precisa preparar muitos sanduíches de uma vez ou controlar a temperatura."
   }
 ];
 
