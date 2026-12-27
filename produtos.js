@@ -10766,6 +10766,63 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer lanches quentes no dia a dia, em 127 V, com limpeza mais fácil.",
     "para_quem_nao_e": "Para quem precisa preparar muitos sanduíches de uma vez ou controlar a temperatura."
+  },
+  {
+    "asin": "B0BDZZGVLV",
+    "id": "lavadora-alta-pressao-karcher-k2-plus-car-127v",
+    "titulo": "Lavadora de Alta Pressão Kärcher K2 Plus Car 1740 PSI (Amarelo, 1400 W, 127V)",
+    "subtitulo": "Lavar o carro e a moto em casa sem gastar uma mangueira inteira de água.",
+    "categoria": "Casa & Eletro",
+    "imagem": "assets/produtos/lavadora-alta-pressao-karcher-k2-plus-car-127v.jpg",
+    "data_revisao": "2026-12-27",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem quer limpar carro, moto, calçada e garagem com menos esforço e menos água, em 127 V. Segundo a Kärcher, a K2 Plus Car tem 1740 PSI, 1400 W e mangueira de 4 m, além de um kit de acessórios voltado a veículos. O principal motivo para escolher é a combinação de pressão alta, kit completo para carro e mobilidade com alça longa e rodas.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0BDZZGVLV?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquele fim de semana em que o carro ou a moto está cheio de barro e a mangueira de jardim leva um tempo enorme para fazer efeito? Com uma lavadora de alta pressão, a limpeza fica bem mais rápida.",
+      "A Kärcher K2 Plus Car trabalha com 1740 PSI e vazão de 300 L/h, segundo a fabricante. Isso significa que a água sai com força suficiente para tirar a sujeira incrustada, e a Kärcher diz que o uso pode economizar até 80% de água em comparação com uma mangueira comum.",
+      "No dia a dia, a alça é longa e a máquina tem rodas, então dá para puxá-la até o quintal ou a garagem sem carregar o peso. O cabo elétrico tem 5 m e a mangueira de alta pressão tem 4 m, o que ajuda a alcançar o carro inteiro sem mudar a máquina de lugar o tempo todo.",
+      "Para o carro, o kit inclui a auto escova com cerdas macias, que a Kärcher indica para não riscar a pintura, e um canhão de espuma que espalha o detergente de forma mais uniforme. O detergente pode ser aplicado pela mangueira de sucção integrada à máquina, sem acessório extra.",
+      "Uma dica de uso real: aplique o detergente com a espuma, deixe agir por alguns minutos sem deixar secar e enxágue de cima para baixo. Assim a sujeira desce com a água e você evita marcas.",
+      "Um último cuidado: este guia é sobre a versão de 127 V (código 19943760). A mesma lavadora também existe em 220 V, com outro código, então confira a voltagem no anúncio antes de comprar."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "K2 Plus Car (ref. 19943760, 127 V)" },
+      { "chave": "Pressão máxima", "valor": "1740 PSI / 120 bar (segundo a Kärcher)" },
+      { "chave": "Vazão máxima", "valor": "300 L/h (segundo a Kärcher)" },
+      { "chave": "Potência", "valor": "1400 W (segundo a Kärcher)" },
+      { "chave": "Voltagem", "valor": "127 V" },
+      { "chave": "Motor", "valor": "Universal" },
+      { "chave": "Bomba", "valor": "Axial, com cabeçote de alumínio" },
+      { "chave": "Mangueira de alta pressão", "valor": "4 m" },
+      { "chave": "Cabo elétrico", "valor": "5 m (segundo a Kärcher)" },
+      { "chave": "Peso sem acessórios", "valor": "4,6 kg (segundo a Kärcher)" },
+      { "chave": "Garantia", "valor": "12 meses, segundo a Kärcher" }
+    ],
+    "pontos_fortes": [
+      "Pressão de 1740 PSI, segundo a Kärcher, para tirar sujeira incrustada de carro, moto e calçada.",
+      "Mangueira de 4 m, que alcança o veículo inteiro sem mudar a máquina de lugar o tempo todo.",
+      "Alça longa e rodas, o que facilita puxar a lavadora pelo quintal ou pela garagem.",
+      "Kit para carro com auto escova de cerdas macias e canhão de espuma.",
+      "Mangueira de sucção de detergente integrada, sem acessório extra para aplicar o produto.",
+      "Economia de água de até 80% em comparação com uma mangueira comum, segundo a Kärcher.",
+      "Garantia de 12 meses, segundo a Kärcher."
+    ],
+    "pontos_atencao": [
+      "A versão de 127 V tem código diferente da de 220 V; confira a voltagem no anúncio.",
+      "Como toda lavadora de alta pressão, pede cuidado com a pistola perto de pintura, borracha e vedações, porque a força pode danificar superfícies frágeis.",
+      "As fontes consultadas trazem medidas diferentes entre si; confira as dimensões no anúncio se o espaço de guardar for apertado.",
+      "O cabo de 5 m e a mangueira de 4 m limitam o alcance se a tomada ou a torneira estiverem longe do carro."
+    ],
+    "para_quem_e": "Para quem lava carro, moto, calçada ou garagem em casa e quer mais pressão com menos esforço, em 127 V.",
+    "para_quem_nao_e": "Para quem precisa de uma máquina para uso profissional contínuo ou de pressão muito acima de 1740 PSI."
   }
 ];
 
