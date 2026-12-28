@@ -10823,6 +10823,63 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem lava carro, moto, calçada ou garagem em casa e quer mais pressão com menos esforço, em 127 V.",
     "para_quem_nao_e": "Para quem precisa de uma máquina para uso profissional contínuo ou de pressão muito acima de 1740 PSI."
+  },
+  {
+    "asin": "B0FKFKML57",
+    "id": "air-fryer-arno-easy-fry-turbo-afi6-6l-220v",
+    "titulo": "Fritadeira Sem Óleo Air Fryer Arno Easy Fry Turbo AFI6 6L (Preta, 1835 W, 220V)",
+    "subtitulo": "A fritadeira que não obriga você a esperar aquecer e ainda deixa a carne suculenta",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/air-fryer-arno-easy-fry-turbo-afi6-6l-220v.jpg",
+    "data_revisao": "2026-12-28",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem cozinha todo dia e quer uma fritadeira de 6 litros, com visor para acompanhar o preparo e um compartimento para água que deixa carnes e frango mais macios. Segundo a Arno, ela dispensa pré-aquecimento e tem 12 programas automáticos. O principal motivo para escolher é a praticidade no dia a dia, desde que a voltagem seja 220V.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0FKFKML57?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquela batata frita que sai mole na metade ou o frango que resseca antes de dourar? Quem cozinha todo dia conhece bem esse problema, e ainda tem a fila de panelas para lavar depois.",
+      "O grande diferencial da Easy Fry Turbo é a tecnologia Direct Heat. Segundo a Arno, ela aquece sem precisar de pré-aquecimento, o que economiza tempo na correria da semana.",
+      "No uso diário, o painel digital tem 12 programas automáticos, como batata frita, asa de frango, carne, peixe, nuggets e cookies. Você escolhe o prato, aperta iniciar e acompanha pelo visor transparente, sem abrir a gaveta e perder calor.",
+      "Um recurso pouco comum nesta faixa é o compartimento para água no cesto. Segundo a Arno, ele deixa carnes e assados mais macios. Na prática, vale colocar uma pequena quantidade de água no fundo do cesto antes de preparar frango ou picanha.",
+      "Na limpeza, vale cuidado: o cesto é removível, mas a Arno recomenda o lado macio da esponja para preservar o revestimento. Deixe o aparelho esfriar antes de lavar e evite produtos abrasivos na parte externa, que risca com facilidade.",
+      "Um último cuidado: o modelo é vendido em 110V e 220V e não é bivolt. Confira a voltagem no anúncio antes de comprar. Este artigo fala da versão de 220V, com potência de 1835 W segundo a ficha da Arno."
+    ],
+    "especificacoes": [
+      { "chave": "Capacidade", "valor": "6 litros" },
+      { "chave": "Potência", "valor": "1835 W (220V); 1735 W (127V)" },
+      { "chave": "Temperatura máxima", "valor": "200 °C" },
+      { "chave": "Painel", "valor": "Digital, com 12 programas automáticos" },
+      { "chave": "Tecnologia de aquecimento", "valor": "Direct Heat" },
+      { "chave": "Cor", "valor": "Preta" },
+      { "chave": "Material", "valor": "Plástico, metal e vidro" },
+      { "chave": "Dimensões (A x L x P)", "valor": "32,8 cm x 25,9 cm x 34,8 cm" },
+      { "chave": "Peso", "valor": "4,6 kg" },
+      { "chave": "Garantia", "valor": "12 meses" }
+    ],
+    "pontos_fortes": [
+      "Aquecimento rápido, sem precisar pré-aquecer, segundo a Arno.",
+      "Cesto de 6 litros, suficiente para preparar uma boa porção de uma vez.",
+      "Visor transparente com luz interna, para acompanhar o preparo sem abrir a gaveta.",
+      "12 programas automáticos que ajustam tempo e temperatura para cada prato.",
+      "Compartimento para água no cesto, que ajuda a deixar as carnes mais suculentas.",
+      "Painel digital com timer e desligamento automático.",
+      "Garantia de 12 meses, segundo a Arno."
+    ],
+    "pontos_atencao": [
+      "O modelo não é bivolt: a versão de 127V tem potência diferente (1735 W) e código de anúncio próprio.",
+      "A carcaça metálica risca com facilidade, então pede cuidado na limpeza e no manuseio.",
+      "Segundo a análise do TechTudo, o fundo rebaixado e a grade fixa dificultam a limpeza, principalmente sem lava-louças.",
+      "A ventilação é forte e o aparelho fica barulhento durante o uso, segundo o TechTudo.",
+      "A luz interna só acende com a porta fechada."
+    ],
+    "para_quem_e": "Para quem cozinha no dia a dia, quer praticidade e aceita limpar um pouco mais para ter carnes mais suculentas.",
+    "para_quem_nao_e": "Para quem busca um forno oven completo ou um modelo fácil de lavar na lava-louças."
   }
 ];
 
