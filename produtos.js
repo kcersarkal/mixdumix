@@ -10880,6 +10880,58 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem cozinha no dia a dia, quer praticidade e aceita limpar um pouco mais para ter carnes mais suculentas.",
     "para_quem_nao_e": "Para quem busca um forno oven completo ou um modelo fácil de lavar na lava-louças."
+  },
+  {
+    "asin": "B0CSDWY4LQ",
+    "id": "fritadeira-black-decker-afm4-4l-220v",
+    "titulo": "Fritadeira Elétrica Sem Óleo Air Fryer Black+Decker AFM4 4L (Preta, 1400 W, 220V)",
+    "subtitulo": "Crocante por fora, macia por dentro, sem a panela cheia de óleo no fogão.",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/fritadeira-black-decker-afm4-4l-220v.jpg",
+    "data_revisao": "2026-12-28",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem quer fritar sem óleo no dia a dia e prefere um aparelho simples, com dois botões e sem telas. A AFM4 traz 4 litros úteis, 1400 W e garantia de 1 ano, segundo a Black+Decker. Vale a pena se você cozinha porções pequenas ou médias e não precisa de funções digitais.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0CSDWY4LQ?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela vontade de comer batata frita crocante, mas sem a panela cheia de óleo no fogão e a cozinha cheirando a fritura por horas? É para essa situação que as fritadeiras sem óleo foram feitas.",
+      "A AFM4 usa um sistema de ar quente com potência de 1400 W para cozinhar os alimentos por igual. Segundo a Black+Decker, o resultado é crocante por fora e macio por dentro, com pouco ou nenhum óleo. Na prática, você ganha uma comida parecida com a frita, com menos trabalho depois.",
+      "No uso diário, o funcionamento é bem direto. Você escolhe a temperatura, que vai de 80 °C a 200 °C, gira o timer de até 30 minutos e coloca a comida no cesto. O aparelho desliga sozinho ao fim do tempo e também quando você retira o cesto para mexer nos alimentos.",
+      "Dica de uso: na metade do preparo, abra o cesto e vire ou sacuda as batatas e os legumes. Assim, a parte que ficou por baixo também doura de forma uniforme.",
+      "Na limpeza, o cesto tem revestimento antiaderente e a grelha interna é removível, o que facilita lavar depois. Antes de limpar, desligue o aparelho na tomada e espere esfriar. Como o revestimento é antiaderente, vale evitar utensílios de metal para não riscar.",
+      "Um último cuidado: este anúncio é da versão de 220V, código AFM4-B2. A Black+Decker também vende a linha em 127V, com código diferente. Confira a voltagem da sua tomada antes de comprar."
+    ],
+    "especificacoes": [
+      { "chave": "Capacidade útil", "valor": "4 litros (4,5 L total)" },
+      { "chave": "Potência", "valor": "1400 W, segundo a Black+Decker" },
+      { "chave": "Voltagem deste anúncio", "valor": "220 V (modelo AFM4-B2)" },
+      { "chave": "Faixa de temperatura", "valor": "80 °C a 200 °C" },
+      { "chave": "Timer", "valor": "Até 30 minutos, com desligamento automático" },
+      { "chave": "Dimensões do aparelho", "valor": "31,6 x 31,5 x 25,8 cm (A x L x P)" },
+      { "chave": "Dimensões do cesto", "valor": "11,8 x 19,4 x 19,4 cm (A x L x P)" },
+      { "chave": "Cor", "valor": "Preta" },
+      { "chave": "Garantia", "valor": "1 ano, segundo a Black+Decker" }
+    ],
+    "pontos_fortes": [
+      "Cozimento com ar quente, sem precisar de óleo para o básico, segundo a Black+Decker.",
+      "Cesto de 4 litros úteis, suficiente para porções pequenas e médias.",
+      "Controles analógicos de temperatura e tempo, sem telas para aprender.",
+      "Desligamento automático ao retirar o cesto e ao fim do preparo.",
+      "Cesto e grelha com revestimento antiaderente, que facilitam a limpeza.",
+      "Grelha interna removível, para lavar com mais conforto.",
+      "Garantia de 1 ano, segundo a Black+Decker."
+    ],
+    "pontos_atencao": [
+      "O timer vai até 30 minutos. Para preparos mais longos, você precisa reajustar o tempo.",
+      "A temperatura máxima é 200 °C, então não substitui um forno para receitas que pedem calor mais alto.",
+      "A capacidade útil de 4 litros pode exigir mais de uma leva para uma família grande.",
+      "O aparelho ocupa boa parte da bancada, com cerca de 31 cm de largura e 26 cm de profundidade.",
+      "Não há função de forno, grill ou programas automáticos. Tudo é ajustado manualmente."
+    ],
+    "para_quem_e": "Para quem quer comida crocante no dia a dia, com menos óleo e um aparelho de controle simples.",
+    "para_quem_nao_e": "Para quem busca um forno completo, programas automáticos ou uma fritadeira de capacidade grande."
   }
 ];
 
