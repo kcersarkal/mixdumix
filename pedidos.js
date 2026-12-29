@@ -3920,14 +3920,38 @@ window.PEDIDOS = [
       "Um último cuidado: o tamanho de 15 mm é indicado para pilhas pequenas. Para documentos mais grossos, prefira um modelo maior. Confira no anúncio a quantidade de caixas e a cor do item."
     ],
     "especificacoes": [
-      { "chave": "Marca", "valor": "Deli" },
-      { "chave": "Linha", "valor": "Effortless" },
-      { "chave": "Tamanho", "valor": "15 mm (1,5 cm)" },
-      { "chave": "Cor", "valor": "Preto" },
-      { "chave": "Material", "valor": "Aço com acabamento protetor, segundo a ficha do Martins Atacado" },
-      { "chave": "Embalagem", "valor": "Caixa com 12 unidades" },
-      { "chave": "Código do fabricante", "valor": "Z66 (catálogo Martins)" },
-      { "chave": "EAN", "valor": "6942233674051 (segundo a Martins Atacado)" }
+      {
+        "chave": "Marca",
+        "valor": "Deli"
+      },
+      {
+        "chave": "Linha",
+        "valor": "Effortless"
+      },
+      {
+        "chave": "Tamanho",
+        "valor": "15 mm (1,5 cm)"
+      },
+      {
+        "chave": "Cor",
+        "valor": "Preto"
+      },
+      {
+        "chave": "Material",
+        "valor": "Aço com acabamento protetor, segundo a ficha do Martins Atacado"
+      },
+      {
+        "chave": "Embalagem",
+        "valor": "Caixa com 12 unidades"
+      },
+      {
+        "chave": "Código do fabricante",
+        "valor": "Z66 (catálogo Martins)"
+      },
+      {
+        "chave": "EAN",
+        "valor": "6942233674051 (segundo a Martins Atacado)"
+      }
     ],
     "pontos_fortes": [
       "Abertura simples e firme, que segura folhas sem precisar de força",
@@ -3973,15 +3997,42 @@ window.PEDIDOS = [
       "Um último cuidado: o anúncio indica a cor como Multicor, mas a foto de uma loja brasileira do mesmo n.18 de 25 g mostra elásticos em tom âmbar. Confira a cor e a quantidade de caixas no anúncio antes de comprar."
     ],
     "especificacoes": [
-      { "chave": "Marca", "valor": "Fulgor" },
-      { "chave": "Modelo", "valor": "Elástico de látex fino n.18" },
-      { "chave": "Material", "valor": "Látex" },
-      { "chave": "Peso por caixa", "valor": "25 g" },
-      { "chave": "Embalagem", "valor": "Caixa" },
-      { "chave": "Medidas da embalagem", "valor": "10 x 5 x 3 cm (segundo a Reval)" },
-      { "chave": "Código do fabricante", "valor": "430 (segundo a Reval)" },
-      { "chave": "Código de barras", "valor": "7897833700084 (segundo a Reval)" },
-      { "chave": "Cor", "valor": "Multicor, segundo o anúncio; confira no anúncio" }
+      {
+        "chave": "Marca",
+        "valor": "Fulgor"
+      },
+      {
+        "chave": "Modelo",
+        "valor": "Elástico de látex fino n.18"
+      },
+      {
+        "chave": "Material",
+        "valor": "Látex"
+      },
+      {
+        "chave": "Peso por caixa",
+        "valor": "25 g"
+      },
+      {
+        "chave": "Embalagem",
+        "valor": "Caixa"
+      },
+      {
+        "chave": "Medidas da embalagem",
+        "valor": "10 x 5 x 3 cm (segundo a Reval)"
+      },
+      {
+        "chave": "Código do fabricante",
+        "valor": "430 (segundo a Reval)"
+      },
+      {
+        "chave": "Código de barras",
+        "valor": "7897833700084 (segundo a Reval)"
+      },
+      {
+        "chave": "Cor",
+        "valor": "Multicor, segundo o anúncio; confira no anúncio"
+      }
     ],
     "pontos_fortes": [
       "Prende papéis, contas e objetos leves sem precisar de clipe ou fita",
@@ -4009,8 +4060,12 @@ window.PEDIDOS = [
     "tempo_leitura": "4 min de leitura",
     "veredito_resumo": "A Lã Cisne D'Primera 40g é um fio acrílico de espessura média, com 84 metros por novelo, indicado para quem faz tricô ou crochê em projetos pequenos. Vale a compra se você quer um fio prático, com cores variadas e fácil de repor. Antes de fechar, confira no anúncio se o código da cor é o que você procura.",
     "links_compra": [
-      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B086RKSS9T?tag=mdm0c7-20",
-        "destaque": "Confira a cor, a variação e as condições de entrega na página do produto", "tipo": "amazon" }
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B086RKSS9T?tag=mdm0c7-20",
+        "destaque": "Confira a cor, a variação e as condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
     ],
     "visao_geral": [
       "Sabe aquele projeto de tricô ou crochê que começa cheio de entusiasmo e para na metade porque a lã acabou, ou porque a cor que você queria sumiu da loja? Para peças pequenas, um novelo de 40 gramas resolve bastante coisa sem você precisar comprar quantidade demais de uma vez.",
@@ -4019,15 +4074,42 @@ window.PEDIDOS = [
       "Um último cuidado: a linha tem dezenas de cores, e o número do código é o que define o tom exato. A foto de uma loja brasileira mostra o código 804 com um bege claro, mas o nome sozinho não garante a cor. Confira o código na variação do anúncio antes de comprar, principalmente se o projeto depender de uma cor específica."
     ],
     "especificacoes": [
-      { "chave": "Composição", "valor": "100% acrílico (segundo a Coats)" },
-      { "chave": "Conteúdo", "valor": "40 g (peso líquido, segundo a embalagem)" },
-      { "chave": "Metragem", "valor": "84 metros por novelo (segundo a Coats)" },
-      { "chave": "Título (Tex)", "valor": "468 (segundo a Coats)" },
-      { "chave": "Agulha recomendada", "valor": "Tricô 4 mm; crochê 4,5 mm (segundo a Coats Corrente)" },
-      { "chave": "Linha", "valor": "Cisne D'Primera" },
-      { "chave": "Fabricante", "valor": "Coats Corrente" },
-      { "chave": "Código da cor", "valor": "804 (confira na variação do anúncio)" },
-      { "chave": "Certificação", "valor": "OEKO-TEX Standard 100 (segundo a embalagem)" }
+      {
+        "chave": "Composição",
+        "valor": "100% acrílico (segundo a Coats)"
+      },
+      {
+        "chave": "Conteúdo",
+        "valor": "40 g (peso líquido, segundo a embalagem)"
+      },
+      {
+        "chave": "Metragem",
+        "valor": "84 metros por novelo (segundo a Coats)"
+      },
+      {
+        "chave": "Título (Tex)",
+        "valor": "468 (segundo a Coats)"
+      },
+      {
+        "chave": "Agulha recomendada",
+        "valor": "Tricô 4 mm; crochê 4,5 mm (segundo a Coats Corrente)"
+      },
+      {
+        "chave": "Linha",
+        "valor": "Cisne D'Primera"
+      },
+      {
+        "chave": "Fabricante",
+        "valor": "Coats Corrente"
+      },
+      {
+        "chave": "Código da cor",
+        "valor": "804 (confira na variação do anúncio)"
+      },
+      {
+        "chave": "Certificação",
+        "valor": "OEKO-TEX Standard 100 (segundo a embalagem)"
+      }
     ],
     "pontos_fortes": [
       "Rende 84 metros em um novelo só, o que ajuda a fechar projetos pequenos sem sobra exagerada",
