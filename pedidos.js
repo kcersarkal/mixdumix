@@ -4133,9 +4133,51 @@ window.PEDIDOS = [
     "id": "B09W36PDFS",
     "asin": "B09W36PDFS",
     "titulo": "Bandeja De Alumínio Mini 220ml D12 Pacote Com 10 Und C/tampa",
-    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "subtitulo": "Porção individual sem sujar a louça, do freezer ao forno.",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/pedidos/B09W36PDFS.jpg",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "A Bandeja Wyda D12 de 220 ml é uma opção prática para porções individuais, vendida em pacote com 10 unidades. Serve para marmita, sobremesa e forno no dia a dia. Antes de comprar, confira no anúncio se a tampa de cartão vem incluída, porque as lojas informam isso de formas diferentes.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B09W36PDFS?tag=mdm0c7-20",
+        "destaque": "Confira a tampa, a quantidade e as condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela marmita ou sobremesa que você quer guardar na geladeira ou levar ao forno, mas o pote de plástico não aguenta o calor e o papel-alumínio solto sempre escorrega? Para porções individuais, uma bandeja de alumínio com tampa resolve essa rotina sem sujar muita louça.",
+      "A Bandeja Wyda D12 tem 220 ml e formato retangular, com 127 x 98 x 33 mm segundo a Embol. Ela é feita de alumínio atóxico e vem com tampa de cartão aluminizado, com fechamento manual. Cada pacote traz 10 unidades, o que ajuda a ter estoque para a semana.",
+      "No dia a dia, você pode assar, congelar e servir na mesma peça. Dica de uso: separe as porções já na bandeja antes de congelar, assim você tira só a quantidade que precisa.",
+      "Segundo a Embol, a bandeja pode ir ao freezer, à geladeira, ao forno convencional e ao micro-ondas. No micro-ondas, retire antes a tampa de cartão aluminizado e coloque uma bandeja por vez, centralizada no prato giratório.",
+      "Um último cuidado: as lojas informam a tampa de forma diferente. A Embol e a Casem dizem que ela acompanha o produto, mas uma loja de embalagens diz que não vem tampa. Antes de comprar, confira na descrição do anúncio se a tampa está incluída, principalmente se você vai fechar as porções para transporte."
+    ],
+    "especificacoes": [
+      { "chave": "Marca", "valor": "Wyda" },
+      { "chave": "Modelo", "valor": "D12" },
+      { "chave": "Capacidade", "valor": "220 ml" },
+      { "chave": "Dimensões", "valor": "127 x 98 x 33 mm (segundo a Embol)" },
+      { "chave": "Formato", "valor": "Retangular (segundo a Embol, Casem e Ideal Descartáveis)" },
+      { "chave": "Material", "valor": "Alumínio atóxico (segundo a Embol)" },
+      { "chave": "Tampa", "valor": "Cartão aluminizado, fechamento manual (segundo a Embol); confira no anúncio" },
+      { "chave": "Quantidade", "valor": "10 unidades no pacote (segundo a Embol)" },
+      { "chave": "Uso", "valor": "Freezer, geladeira, forno convencional e micro-ondas (segundo a Embol)" },
+      { "chave": "Descarte", "valor": "Descartável, de uso único (segundo a Embol)" }
+    ],
+    "pontos_fortes": [
+      "Porção individual de 220 ml, prática para marmita, sobremesa ou acompanhamento",
+      "Serve para congelar, guardar na geladeira e levar ao forno, segundo a Embol",
+      "Feita de alumínio, que segundo a Bragança Embalagens é reciclável",
+      "Formato retangular, segundo a Embol, que facilita organizar as porções no freezer",
+      "O pacote com 10 unidades ajuda a ter estoque sem comprar em grande quantidade"
+    ],
+    "pontos_atencao": [
+      "A tampa aparece de forma diferente entre as lojas; confira no anúncio se ela vem incluída",
+      "No micro-ondas, a tampa de cartão precisa ser retirada antes de aquecer",
+      "É descartável, de uso único, então não serve para reutilizar"
+    ],
+    "para_quem_e": "Para quem precisa de porções individuais para marmita, sobremesas, acompanhamentos ou pequenas receitas no forno.",
+    "para_quem_nao_e": "Para quem busca uma embalagem reutilizável ou quer guardar alimentos por longos períodos sem trocar de recipiente.",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B09W36PDFS?tag=mdm0c7-20",
-    "descricao": ""
+    "descricao": "Bandeja de alumínio Wyda de 220 ml, com tampa de cartão, para porções individuais, marmitas e sobremesas."
   }
 ];
