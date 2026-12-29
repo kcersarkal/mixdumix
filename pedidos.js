@@ -3948,10 +3948,55 @@ window.PEDIDOS = [
     "id": "B077Q638LJ",
     "asin": "B077Q638LJ",
     "titulo": "Elastico Fulgor, Multicor",
-    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "imagem": "assets/logo.png",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B077Q638LJ?tag=mdm0c7-20",
-    "descricao": ""
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B077Q638LJ?tag=mdm0c7-20",
+        "destaque": "Confira a cor, a quantidade de caixas e as condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Elástico de látex fino n.18 Fulgor, em caixa de 25 g, para juntar papéis, cabos e objetos leves no dia a dia.",
+    "categoria": "Casa & Eletro",
+    "subtitulo": "Um elástico simples para acabar com a gaveta de papéis soltos e os cabos embolados",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "3 min de leitura",
+    "veredito_resumo": "Para quem quer um elástico de látex simples para casa, escola ou escritório, o Fulgor n.18 fino resolve bem a tarefa de juntar papéis leves, cabos e pacotes pequenos. Segundo a Reval, a caixa tem 25 g e a referência do fabricante é a 430. Ele não é para pilhas grossas, e a cor precisa ser conferida no anúncio, porque o título diz Multicor, mas a foto de uma loja brasileira do mesmo modelo mostra elásticos em tom âmbar.",
+    "visao_geral": [
+      "Sabe aquela gaveta cheia de papéis soltos, contas e cabos embolados, onde você nunca acha o que precisa na hora? Um elástico de látex resolve boa parte disso sem cerimônia: você junta, prende e segue a vida.",
+      "O Elastico Fulgor é o n.18 fino, da linha de látex da Fulgor, vendido em caixa de 25 g. Segundo a Reval, a embalagem mede cerca de 10 x 5 x 3 cm, então cabe fácil na gaveta ou na bolsa. O tamanho é pensado para pilhas e objetos leves.",
+      "No dia a dia, basta dar a volta no que você quer juntar, como uma pilha de contas, um rolo de fios ou um maço de cartões. Dica de uso: não deixe o elástico esticado no mesmo lugar por muito tempo, porque o látex perde força e, quando começa a rachar, é hora de trocar.",
+      "Como é de látex, ele reage mal a calor, luz forte e umidade. Guarde a caixa em um lugar fresco e seco para o elástico durar mais.",
+      "Um último cuidado: o anúncio indica a cor como Multicor, mas a foto de uma loja brasileira do mesmo n.18 de 25 g mostra elásticos em tom âmbar. Confira a cor e a quantidade de caixas no anúncio antes de comprar."
+    ],
+    "especificacoes": [
+      { "chave": "Marca", "valor": "Fulgor" },
+      { "chave": "Modelo", "valor": "Elástico de látex fino n.18" },
+      { "chave": "Material", "valor": "Látex" },
+      { "chave": "Peso por caixa", "valor": "25 g" },
+      { "chave": "Embalagem", "valor": "Caixa" },
+      { "chave": "Medidas da embalagem", "valor": "10 x 5 x 3 cm (segundo a Reval)" },
+      { "chave": "Código do fabricante", "valor": "430 (segundo a Reval)" },
+      { "chave": "Código de barras", "valor": "7897833700084 (segundo a Reval)" },
+      { "chave": "Cor", "valor": "Multicor, segundo o anúncio; confira no anúncio" }
+    ],
+    "pontos_fortes": [
+      "Prende papéis, contas e objetos leves sem precisar de clipe ou fita",
+      "Caixa pequena, que cabe na gaveta, na mochila ou na bolsa",
+      "Modelo fino, indicado para juntar poucas folhas ou pacotes pequenos",
+      "Serve para papelaria, organização de cabos e pequenos objetos da casa",
+      "Reposição fácil, porque é um item de papelaria encontrado em vários distribuidores"
+    ],
+    "pontos_atencao": [
+      "Pensado para pilhas e objetos leves; não é indicado para pilhas grossas de documentos",
+      "O anúncio indica Multicor, mas a foto de uma loja brasileira do mesmo modelo mostra tom âmbar; confira a cor antes de comprar",
+      "O látex perde força com o tempo e com calor, luz e umidade; guarde a caixa em lugar fresco e seco"
+    ],
+    "para_quem_e": "Para quem quer organizar papéis, cabos e pacotes leves em casa, na escola ou no escritório, com um item simples e de fácil reposição.",
+    "para_quem_nao_e": "Para quem precisa prender pilhas grossas de documentos ou exige uma cor específica sem conferir o anúncio."
   },
   {
     "id": "B086RKSS9T",
