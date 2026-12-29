@@ -3918,5 +3918,14 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B086RKSS9T?tag=mdm0c7-20",
     "descricao": ""
+  },
+  {
+    "id": "B09W36PDFS",
+    "asin": "B09W36PDFS",
+    "titulo": "Bandeja De Alumínio Mini 220ml D12 Pacote Com 10 Und C/tampa",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B09W36PDFS?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
