@@ -3815,9 +3815,54 @@ window.PEDIDOS = [
     "id": "B0CWJ4558K",
     "asin": "B0CWJ4558K",
     "titulo": "Kit Infantil Widi Care Jubinha Shampoo Condicionador Creme de Pentear Pesadinho 300ml",
-    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "imagem": "assets/logo.png",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0CWJ4558K?tag=mdm0c7-20",
-    "descricao": ""
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0CWJ4558K?tag=mdm0c7-20",
+        "destaque": "Confira o conteúdo do kit e as condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Kit infantil Widi Care com shampoo, condicionador e creme de pentear para cachinhos e crespinhos.",
+    "categoria": "Saúde & Beleza",
+    "subtitulo": "Shampoo, condicionador e creme para deixar os cachinhos da criança hidratados e sem briga na hora de pentear",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "O Kit Jubinha da Widi Care é uma linha de cuidados pensada para cabelos cacheados e crespos de crianças, segundo a marca indicada para a faixa de 3 a 12 anos. Ela promete hidratar, definir e facilitar o pentear sem pesar os fios. Vale a pena para quem quer uma rotina completa da mesma linha. Para cabelos lisos, ou para quem busca apenas um shampoo, não é a escolha mais indicada.",
+    "visao_geral": [
+      "Quem já passou pelo drama de pentear o cabelo cacheado de uma criança sabe: o fio enrosca, ela reclama e a hora do banho vira uma batalha. O kit Jubinha da Widi Care foi pensado para deixar esse momento mais tranquilo, com três produtos da mesma linha: shampoo, condicionador e creme de pentear.",
+      "O creme de pentear é o destaque. A versão Finalizando a Jubinha, efeito Pesadinho, é indicada para cachinhos e crespinhos e, segundo a marca, ajuda na hidratação e na definição dos fios. Pelo rótulo, a fórmula leva extrato de frutas vermelhas, óleo de algodão, óleo de jojoba e manteiga de tucumã, e o produto se apresenta como hipoalergênico, avaliado por pediatra e 100% vegano.",
+      "No dia a dia, a ideia é aplicar o creme nos fios ainda úmidos, depois do banho, e pentear com calma, sem puxar. Segundo a Widi Care, o creme também tem proteção térmica e filtro solar, o que ajuda quando a criança passa tempo ao sol ou perto do secador.",
+      "Segundo a loja oficial da marca, o kit é voltado para crianças de 3 a 12 anos. O frasco do creme tem 300 ml, e os três produtos seguem o mesmo visual, o que facilita reconhecer a linha na hora da compra.",
+      "Um último cuidado: a linha tem outras composições com o nome Pesadinho, como kits que incluem uma manteiguinha de tratamento. Confira no anúncio se o kit tem os três itens e a versão que você procura."
+    ],
+    "especificacoes": [
+      { "chave": "Marca", "valor": "Widi Care" },
+      { "chave": "Linha", "valor": "Jubinha (kit infantil)" },
+      { "chave": "Conteúdo", "valor": "Shampoo, condicionador e creme de pentear Finalizando a Jubinha, efeito Pesadinho" },
+      { "chave": "Volume do creme", "valor": "300 ml" },
+      { "chave": "Indicação", "valor": "Cachinhos e crespinhos" },
+      { "chave": "Faixa etária", "valor": "3 a 12 anos, segundo a loja oficial" },
+      { "chave": "Ingredientes destacados", "valor": "Extrato de frutas vermelhas, óleo de algodão, óleo de jojoba e manteiga de tucumã (rótulo do creme)" },
+      { "chave": "Certificações informadas", "valor": "Hipoalergênico, avaliado por pediatra, 100% vegano (rótulo do creme)" },
+      { "chave": "Proteção", "valor": "Térmica e filtro solar, segundo a Widi Care" }
+    ],
+    "pontos_fortes": [
+      "Linha pensada para cabelos infantis cacheados e crespos",
+      "Creme com ingredientes naturais destacados no rótulo, como jojoba e tucumã",
+      "Hipoalergênico e avaliado por pediatra, segundo o rótulo",
+      "Proteção térmica e filtro solar, segundo a marca",
+      "Kit com três produtos da mesma linha, o que simplifica a rotina"
+    ],
+    "pontos_atencao": [
+      "Os volumes do shampoo e do condicionador não estão confirmados aqui; confira no anúncio",
+      "Como em qualquer produto infantil, faça um teste de sensibilidade antes do uso frequente",
+      "O efeito Pesadinho indica textura mais encorpada; em fios muito finos, pode pesar mais do que o desejado"
+    ],
+    "para_quem_e": "Para pais e responsáveis que querem uma rotina completa da mesma linha para cabelos infantis cacheados ou crespos.",
+    "para_quem_nao_e": "Para cabelos lisos ou para quem procura apenas um shampoo, já que o foco da linha é a definição de cachinhos e crespinhos."
   }
 ];
