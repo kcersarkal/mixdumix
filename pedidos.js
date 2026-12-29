@@ -3801,5 +3801,14 @@ window.PEDIDOS = [
     ],
     "para_quem_e": "Para pais de bebês de 12 a 17 kg que estão engatinhando ou começando a andar e querem trocar a fralda sem deitar a criança.",
     "para_quem_nao_e": "Para bebês fora da faixa de 12 a 17 kg ou para quem prefere fralda de fita adesiva ajustável."
+  },
+  {
+    "id": "B09PB2KC3J",
+    "asin": "B09PB2KC3J",
+    "titulo": "Velas de Aniversário em Espiral Make +, Coloridas, 24 Unidades",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B09PB2KC3J?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
