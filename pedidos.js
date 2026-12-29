@@ -3909,5 +3909,14 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B077Q638LJ?tag=mdm0c7-20",
     "descricao": ""
+  },
+  {
+    "id": "B086RKSS9T",
+    "asin": "B086RKSS9T",
+    "titulo": "Lã Cisne D'Primera, 40g",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B086RKSS9T?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
