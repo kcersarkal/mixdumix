@@ -3900,5 +3900,14 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0FQ624595?tag=mdm0c7-20",
     "descricao": ""
+  },
+  {
+    "id": "B077Q638LJ",
+    "asin": "B077Q638LJ",
+    "titulo": "Elastico Fulgor, Multicor",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B077Q638LJ?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
