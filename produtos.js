@@ -10982,6 +10982,60 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer assar, fritar e desidratar no mesmo aparelho e tem bancada para ele.",
     "para_quem_nao_e": "Para quem precisa de um aparelho compacto ou de limpeza rápida."
+  },
+  {
+    "asin": "B0GHZ827S2",
+    "id": "air-fryer-oven-philco-11l-paf11b-127v",
+    "titulo": "Air Fryer Oven Philco 11L 8 Funções Visor 1800W PAF11B (Preto, 127V)",
+    "subtitulo": "Um forno de bancada com visor: asse, gratine e acompanhe o preparo sem abrir a porta",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/air-fryer-oven-philco-11l-paf11b-127v.jpg",
+    "data_revisao": "2026-12-29",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem quer um aparelho de bancada que assa, gratina e frita com pouco óleo sem precisar ligar o forno grande. O formato forno com porta de visor é o principal motivo para escolher. Quem só quer uma fritadeira pequena e rápida para batata e lanche tem opções mais simples.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0GHZ827S2?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquela vontade de fazer um frango assado ou uma pizza caseira num dia de semana, sem esquentar a cozinha inteira e sem ligar o forno grande? É para essa situação que a Air Fryer Oven Philco PAF11B foi pensada.",
+      "O diferencial é o formato forno. São 11 litros de capacidade e uma porta com visor de vidro, que deixa você acompanhar o preparo sem abrir e perder calor. Segundo a Philco, a porta também é removível, o que ajuda na limpeza.",
+      "No dia a dia, você escolhe uma das 8 funções pré-programadas e ajusta tempo e temperatura no painel digital. A função Programar deixa o preparo marcado para mais tarde, o Menu Favorito guarda os ajustes que você mais usa. Segundo a Philco, o painel também traz a função Agitar, para o preparo que pede para mexer os alimentos.",
+      "Segundo a Philco, o aparelho tem 1800 W de potência, temperatura de 40 °C a 200 °C e timer de até 60 minutos. O cesto de 1,5 L tem revestimento antiaderente, e as peças laváveis podem ir na lava-louças, segundo o fabricante.",
+      "Algumas coisas merecem atenção. Segundo o Tempero Fácil, o pré-aquecimento leva cerca de 5 minutos, mais que o de uma air fryer de cesto, e a resistência superior pode dourar demais o topo em receitas longas. Acompanhe o preparo para não passar do ponto. A limpeza do interior também exige mais atenção que a de um cesto.",
+      "Um último cuidado: este anúncio é da versão 127V. A mesma Philco PAF11B também existe em 220V, em outro anúncio. Confira a voltagem da sua tomada antes de comprar e veja as medidas no anúncio, porque o formato forno ocupa mais espaço na bancada que uma air fryer de cesto."
+    ],
+    "especificacoes": [
+      { "chave": "Capacidade", "valor": "11 litros" },
+      { "chave": "Potência", "valor": "1800 W" },
+      { "chave": "Temperatura", "valor": "40 °C a 200 °C" },
+      { "chave": "Timer", "valor": "Até 60 minutos" },
+      { "chave": "Funções pré-programadas", "valor": "8" },
+      { "chave": "Cesto", "valor": "1,5 L, antiaderente e removível" },
+      { "chave": "Porta", "valor": "Removível, com visor de vidro" },
+      { "chave": "Painel", "valor": "Digital, com funções Programar, Menu Favorito e Agitar" },
+      { "chave": "Voltagem deste anúncio", "valor": "127 V" }
+    ],
+    "pontos_fortes": [
+      "Visor de vidro para acompanhar o preparo sem abrir a porta e perder calor.",
+      "Formato forno, útil para assar, gratinar e preparar pratos maiores, como frango e pizza pequena.",
+      "8 funções pré-programadas, para não precisar acertar tempo e temperatura em cada receita.",
+      "Função Programar e Menu Favorito, para planejar o preparo e repetir seus ajustes com um toque.",
+      "Porta e peças laváveis, com cesto antiaderente, segundo a Philco.",
+      "Garantia de 360 dias, segundo a Philco."
+    ],
+    "pontos_atencao": [
+      "O pré-aquecimento é mais demorado que o de uma air fryer de cesto, cerca de 5 minutos contra 2, segundo o Tempero Fácil.",
+      "A resistência superior pode queimar o topo do alimento se você não acompanhar receitas longas, segundo o Tempero Fácil.",
+      "A limpeza do interior dá mais trabalho que a de um cesto removível, segundo o Tempero Fácil.",
+      "Ocupa mais espaço na bancada que uma air fryer de cesto, segundo o Acessei."
+    ],
+    "para_quem_e": "Para quem quer um aparelho de bancada que assa, gratina e frita com pouco óleo e tem espaço para um formato forno.",
+    "para_quem_nao_e": "Para quem quer uma fritadeira pequena e rápida para batata e lanche, ou tem pouco espaço na bancada."
   }
 ];
 
