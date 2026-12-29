@@ -3896,10 +3896,53 @@ window.PEDIDOS = [
     "id": "B0FQ624595",
     "asin": "B0FQ624595",
     "titulo": "Kit de Prendedores de Papel, Deli, Effortless, 15 mm, 12 Unidades",
-    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "imagem": "assets/pedidos/B0FQ624595.jpg",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0FQ624595?tag=mdm0c7-20",
-    "descricao": ""
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0FQ624595?tag=mdm0c7-20",
+        "destaque": "Confira a quantidade de caixas e as condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "descricao": "Caixa com 12 prendedores de papel Deli Effortless de 15 mm, pretos, para organizar documentos sem dobrar as folhas.",
+    "categoria": "Casa & Eletro",
+    "subtitulo": "Uma caixa de prendedores para manter papéis, contas e cabos sempre no lugar, sem gastar tempo procurando um clipe",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "3 min de leitura",
+    "veredito_resumo": "Os prendedores Deli Effortless de 15 mm são uma opção simples e prática para quem precisa juntar folhas soltas no escritório, na escola ou em casa. Segundo a ficha do Martins Atacado, o aço tem acabamento protetor contra oxidação. Para papéis em grande quantidade ou para uso pesado, o tamanho de 15 mm pode ser pequeno.",
+    "visao_geral": [
+      "Sabe aquela pilha de papéis espalhada na mesa, com contas, recibos e folhas da escola que sempre somem na hora que você mais precisa? Um prendedor simples resolve boa parte desse caos, e a caixa com 12 unidades evita ficar sem na hora de organizar.",
+      "Os prendedores são do tipo binder, com clipe metálico preto e alça de arame. Segundo a ficha do Martins Atacado, são feitos em aço com acabamento protetor, o que ajuda a resistir à oxidação. O tamanho de 15 mm é voltado para pilhas pequenas.",
+      "No dia a dia, basta abrir a alça, encaixar a pilha no clipe e soltar. Como ele prende sem precisar de furo, é uma forma prática de organizar papéis do dia a dia. Ele também serve para fechar embalagens, prender cabos ou segurar um lembrete na geladeira.",
+      "Um último cuidado: o tamanho de 15 mm é indicado para pilhas pequenas. Para documentos mais grossos, prefira um modelo maior. Confira no anúncio a quantidade de caixas e a cor do item."
+    ],
+    "especificacoes": [
+      { "chave": "Marca", "valor": "Deli" },
+      { "chave": "Linha", "valor": "Effortless" },
+      { "chave": "Tamanho", "valor": "15 mm (1,5 cm)" },
+      { "chave": "Cor", "valor": "Preto" },
+      { "chave": "Material", "valor": "Aço com acabamento protetor, segundo a ficha do Martins Atacado" },
+      { "chave": "Embalagem", "valor": "Caixa com 12 unidades" },
+      { "chave": "Código do fabricante", "valor": "Z66 (catálogo Martins)" },
+      { "chave": "EAN", "valor": "6942233674051 (segundo a Martins Atacado)" }
+    ],
+    "pontos_fortes": [
+      "Abertura simples e firme, que segura folhas sem precisar de força",
+      "Prende papéis sem furar as folhas, o que ajuda a manter os documentos inteiros",
+      "Aço com acabamento protetor, segundo a ficha do Martins Atacado, para resistir à oxidação",
+      "Serve para papel, cabos, embalagens e lembretes, não só para escritório",
+      "Caixa com 12 unidades, para ter reserva em casa ou no escritório"
+    ],
+    "pontos_atencao": [
+      "O tamanho de 15 mm segura pilhas pequenas; para documentos mais grossos, o modelo maior é mais indicado",
+      "O produto é preto; confira no anúncio se a cor corresponde ao que você procura",
+      "Confira no anúncio a quantidade de caixas, pois a oferta pode variar"
+    ],
+    "para_quem_e": "Para quem precisa organizar papéis pequenos em casa, na escola ou no escritório, com um item simples e fácil de usar.",
+    "para_quem_nao_e": "Para quem precisa prender pilhas grossas de documentos ou busca prendedores de outras cores e tamanhos."
   },
   {
     "id": "B077Q638LJ",
