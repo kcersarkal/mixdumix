@@ -3810,5 +3810,14 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B09PB2KC3J?tag=mdm0c7-20",
     "descricao": ""
+  },
+  {
+    "id": "B0CWJ4558K",
+    "asin": "B0CWJ4558K",
+    "titulo": "Kit Infantil Widi Care Jubinha Shampoo Condicionador Creme de Pentear Pesadinho 300ml",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0CWJ4558K?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
