@@ -10932,6 +10932,56 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer comida crocante no dia a dia, com menos óleo e um aparelho de controle simples.",
     "para_quem_nao_e": "Para quem busca um forno completo, programas automáticos ou uma fritadeira de capacidade grande."
+  },
+  {
+    "asin": "B0B726S9S3",
+    "id": "fritadeira-oster-oven-fryer-12l-ofrt780-127v",
+    "titulo": "Fritadeira Oven Fryer 12L Oster 3 em 1 (Preto, 1800W, 127V)",
+    "subtitulo": "Forno, fryer e desidratador num aparelho só, com espaço para o frango de domingo",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/fritadeira-oster-oven-fryer-12l-ofrt780-127v.jpg",
+    "data_revisao": "2026-12-29",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem quer uma fritadeira que também funciona como forno pequeno, com porta de vidro para acompanhar o preparo e espaço para assar um frango inteiro. Vale a pena se a bancada comporta o tamanho, porque a limpeza do cesto e da tampa é o ponto mais trabalhoso.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0B726S9S3?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquele jantar em que você quer carne assada e batata crocante, mas não quer ligar o forno grande só para isso? É para essa situação que a Oster Oven Fryer 12L foi pensada.",
+      "O diferencial é juntar três usos num aparelho só: fritadeira sem óleo, forno e desidratador. Segundo a Oster, são nove funções, sendo quatro pré-programadas (batata frita, aves, legumes e carnes) e cinco para ajustar do seu jeito (fritar sem óleo, desidratar, reaquecer, assar e rotisserie).",
+      "No dia a dia, o cesto giratório e o espeto rotisserie fazem diferença. Segundo a Oster, o cesto e o espeto giram para o alimento dourar por igual, então você não precisa ficar virando tudo na mão. Já a porta de vidro transparente e a luz interna deixam você acompanhar o preparo sem abrir e perder calor.",
+      "No teste do Canaltech com este mesmo modelo, a fritadeira cumpriu o tempo indicado nas embalagens, e os palitinhos de frango ficaram bem cozidos e dourados em cerca de 20 minutos a 200 °C. Ainda segundo o teste, dá para seguir a programação de forno a gás e até pular o pré-aquecimento.",
+      "Sobre a limpeza, vale saber antes: o cesto giratório é bom para dourar, mas difícil de lavar, e a tampa não sai fácil. Segundo o mesmo teste, a bandeja antiaderente removível da parte de baixo facilita a limpeza de gordura e restos de comida. Para o resto, passe um pano úmido com o aparelho desligado e frio.",
+      "Um último cuidado: confira a voltagem no anúncio antes de comprar. Esta página trata da versão de 127 V, e a Oster também vende a versão de 220 V com o mesmo nome base."
+    ],
+    "especificacoes": [
+      { "chave": "Capacidade total", "valor": "12 litros (volume interno; a capacidade útil não é informada pelo fabricante)" },
+      { "chave": "Potência", "valor": "1800 W, segundo a Oster" },
+      { "chave": "Tensão", "valor": "127 V" },
+      { "chave": "Temperatura", "valor": "De 40 °C a 200 °C, segundo o Canaltech" },
+      { "chave": "Funções", "valor": "9 (4 pré-programadas e 5 personalizáveis), segundo a Oster" },
+      { "chave": "Acessórios", "valor": "Cesto rotativo, espeto rotisserie, bandeja coletora, duas grades para fluxo de ar e gancho" },
+      { "chave": "Dimensões (L x A x P)", "valor": "310 x 377 x 345 mm, segundo a Oster" },
+      { "chave": "Peso", "valor": "5,9 kg" },
+      { "chave": "Garantia", "valor": "12 meses, segundo a Oster" }
+    ],
+    "pontos_fortes": [
+      "Três aparelhos em um: fritadeira, forno e desidratador, segundo a Oster.",
+      "Cesto e espeto que giram, para o alimento dourar por igual.",
+      "Porta de vidro e luz interna para acompanhar o preparo sem abrir.",
+      "Painel digital com funções prontas para batata, aves, legumes e carnes.",
+      "Espeto rotisserie incluso, útil para frango e carnes assadas.",
+      "Garantia de 12 meses, segundo a Oster."
+    ],
+    "pontos_atencao": [
+      "A limpeza do cesto giratório e da tampa é trabalhosa, segundo o teste do Canaltech.",
+      "Os botões são sensíveis ao toque e, segundo o Canaltech, nem sempre reconhecem a ponta do dedo de primeira.",
+      "O tamanho é grande: segundo o Canaltech, o aparelho tem cerca de 31 cm de largura, 37,7 cm de altura e 34,5 cm de profundidade, então meça o espaço antes.",
+      "Os 12 litros são o volume total do aparelho. Quanto cabe de comida no cesto depende do que o fabricante não informa, então vale conferir as porções no seu uso."
+    ],
+    "para_quem_e": "Para quem quer assar, fritar e desidratar no mesmo aparelho e tem bancada para ele.",
+    "para_quem_nao_e": "Para quem precisa de um aparelho compacto ou de limpeza rápida."
   }
 ];
 
