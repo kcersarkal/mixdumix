@@ -4002,10 +4002,50 @@ window.PEDIDOS = [
     "id": "B086RKSS9T",
     "asin": "B086RKSS9T",
     "titulo": "Lã Cisne D'Primera, 40g",
-    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "subtitulo": "Um novelo pequeno e prático para tirar do papel aquele projeto de tricô ou crochê que está esperando há meses.",
+    "categoria": "Moda & Acessórios",
+    "imagem": "assets/pedidos/B086RKSS9T.jpg",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "A Lã Cisne D'Primera 40g é um fio acrílico de espessura média, com 84 metros por novelo, indicado para quem faz tricô ou crochê em projetos pequenos. Vale a compra se você quer um fio prático, com cores variadas e fácil de repor. Antes de fechar, confira no anúncio se o código da cor é o que você procura.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B086RKSS9T?tag=mdm0c7-20",
+        "destaque": "Confira a cor, a variação e as condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquele projeto de tricô ou crochê que começa cheio de entusiasmo e para na metade porque a lã acabou, ou porque a cor que você queria sumiu da loja? Para peças pequenas, um novelo de 40 gramas resolve bastante coisa sem você precisar comprar quantidade demais de uma vez.",
+      "A Cisne D'Primera é um fio de espessura média, 100% acrílico, com 84 metros em cada novelo. Segundo a Coats Corrente, a fibra é indicada para tricô e crochê em blusas, acessórios, mantas e peças de decoração. Na prática, isso significa que um novelo rende o suficiente para uma touca, um cachecol curto ou um cabelo de boneca.",
+      "No dia a dia, o fio é macio ao toque e fácil de trabalhar com agulha de 4 mm para tricô ou gancho de 4,5 mm para crochê, medidas que as lojas que vendem a linha indicam. Dica de uso: antes de começar o projeto principal, faça uma amostra pequena. Assim você confere o tamanho da peça e se o tom combina com o que imaginou.",
+      "Um último cuidado: a linha tem dezenas de cores, e o número do código é o que define o tom exato. A foto de uma loja brasileira mostra o código 804 com um bege claro, mas o nome sozinho não garante a cor. Confira o código na variação do anúncio antes de comprar, principalmente se o projeto depender de uma cor específica."
+    ],
+    "especificacoes": [
+      { "chave": "Composição", "valor": "100% acrílico (segundo a Coats)" },
+      { "chave": "Conteúdo", "valor": "40 g (peso líquido, segundo a embalagem)" },
+      { "chave": "Metragem", "valor": "84 metros por novelo (segundo a Coats)" },
+      { "chave": "Título (Tex)", "valor": "468 (segundo a Coats)" },
+      { "chave": "Agulha recomendada", "valor": "Tricô 4 mm; crochê 4,5 mm (segundo a Coats Corrente)" },
+      { "chave": "Linha", "valor": "Cisne D'Primera" },
+      { "chave": "Fabricante", "valor": "Coats Corrente" },
+      { "chave": "Código da cor", "valor": "804 (confira na variação do anúncio)" },
+      { "chave": "Certificação", "valor": "OEKO-TEX Standard 100 (segundo a embalagem)" }
+    ],
+    "pontos_fortes": [
+      "Rende 84 metros em um novelo só, o que ajuda a fechar projetos pequenos sem sobra exagerada",
+      "Serve para tricô e crochê, em peças como cachecóis, toucas, mantas pequenas, acessórios e bonecas",
+      "Fibra acrílica, que costuma ser mais fácil de lavar do que as naturais",
+      "A linha tem muitas cores, com opções sólidas, mescladas e neon, o que facilita montar combinações",
+      "A embalagem traz a certificação OEKO-TEX Standard 100, indicando que o fio foi testado para substâncias nocivas"
+    ],
+    "pontos_atencao": [
+      "A cor é definida pelo código, e o nome sozinho não garante o tom; confira o 804 na variação do anúncio",
+      "Por ser um novelo de 40 g, projetos maiores como blusas exigem vários novelos do mesmo lote",
+      "O acrílico não tem o calor nem a sensação da lã de ovelha, e pode perder o aspecto ao longo do tempo"
+    ],
+    "para_quem_e": "Para quem faz tricô ou crochê em projetos pequenos e quer um fio prático, de cores variadas e fácil de repor.",
+    "para_quem_nao_e": "Para quem busca fio de lã natural ou precisa de uma cor exata sem conferir o código no anúncio.",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B086RKSS9T?tag=mdm0c7-20",
-    "descricao": ""
+    "descricao": "Fio acrílico de 40 g e 84 metros para tricô e crochê em blusas, mantas, acessórios e bonecas."
   },
   {
     "id": "B09W36PDFS",
