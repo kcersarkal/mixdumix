@@ -3840,15 +3840,42 @@ window.PEDIDOS = [
       "Um último cuidado: a linha tem outras composições com o nome Pesadinho, como kits que incluem uma manteiguinha de tratamento. Confira no anúncio se o kit tem os três itens e a versão que você procura."
     ],
     "especificacoes": [
-      { "chave": "Marca", "valor": "Widi Care" },
-      { "chave": "Linha", "valor": "Jubinha (kit infantil)" },
-      { "chave": "Conteúdo", "valor": "Shampoo, condicionador e creme de pentear Finalizando a Jubinha, efeito Pesadinho" },
-      { "chave": "Volume do creme", "valor": "300 ml" },
-      { "chave": "Indicação", "valor": "Cachinhos e crespinhos" },
-      { "chave": "Faixa etária", "valor": "3 a 12 anos, segundo a loja oficial" },
-      { "chave": "Ingredientes destacados", "valor": "Extrato de frutas vermelhas, óleo de algodão, óleo de jojoba e manteiga de tucumã (rótulo do creme)" },
-      { "chave": "Certificações informadas", "valor": "Hipoalergênico, avaliado por pediatra, 100% vegano (rótulo do creme)" },
-      { "chave": "Proteção", "valor": "Térmica e filtro solar, segundo a Widi Care" }
+      {
+        "chave": "Marca",
+        "valor": "Widi Care"
+      },
+      {
+        "chave": "Linha",
+        "valor": "Jubinha (kit infantil)"
+      },
+      {
+        "chave": "Conteúdo",
+        "valor": "Shampoo, condicionador e creme de pentear Finalizando a Jubinha, efeito Pesadinho"
+      },
+      {
+        "chave": "Volume do creme",
+        "valor": "300 ml"
+      },
+      {
+        "chave": "Indicação",
+        "valor": "Cachinhos e crespinhos"
+      },
+      {
+        "chave": "Faixa etária",
+        "valor": "3 a 12 anos, segundo a loja oficial"
+      },
+      {
+        "chave": "Ingredientes destacados",
+        "valor": "Extrato de frutas vermelhas, óleo de algodão, óleo de jojoba e manteiga de tucumã (rótulo do creme)"
+      },
+      {
+        "chave": "Certificações informadas",
+        "valor": "Hipoalergênico, avaliado por pediatra, 100% vegano (rótulo do creme)"
+      },
+      {
+        "chave": "Proteção",
+        "valor": "Térmica e filtro solar, segundo a Widi Care"
+      }
     ],
     "pontos_fortes": [
       "Linha pensada para cabelos infantis cacheados e crespos",
@@ -3864,5 +3891,14 @@ window.PEDIDOS = [
     ],
     "para_quem_e": "Para pais e responsáveis que querem uma rotina completa da mesma linha para cabelos infantis cacheados ou crespos.",
     "para_quem_nao_e": "Para cabelos lisos ou para quem procura apenas um shampoo, já que o foco da linha é a definição de cachinhos e crespinhos."
+  },
+  {
+    "id": "B0FQ624595",
+    "asin": "B0FQ624595",
+    "titulo": "Kit de Prendedores de Papel, Deli, Effortless, 15 mm, 12 Unidades",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0FQ624595?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
