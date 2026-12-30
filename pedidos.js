@@ -4218,9 +4218,58 @@ window.PEDIDOS = [
     "id": "B0CBCRP3BS",
     "asin": "B0CBCRP3BS",
     "titulo": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
-    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "subtitulo": "Chega de esfregar manchas do dia a dia e de roupa que sai da máquina sem perfume",
+    "categoria": "Casa & Eletro",
+    "imagem": "assets/pedidos/B0CBCRP3BS.jpg",
+    "data_revisao": "Dezembro de 2026",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "O OMO Ultra Power é um lava-roupas líquido de 1,8 litro para o uso diário de quem quer remover manchas do cotidiano e deixar as roupas perfumadas por mais tempo, segundo a marca. Não é indicado para peças delicadas como lã e seda. Antes de comprar, confira no anúncio o tamanho do frasco e o tipo de máquina para o qual a dosagem foi pensada.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0CBCRP3BS?tag=mdm0c7-20",
+        "destaque": "Confira o tamanho do frasco e as condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquela roupa branca que sai da máquina com uma mancha de terra, de grama ou de chocolate que você jurava ter tirado? Ou aquela toalha que volta do varal com cheiro de úmido? Um lava-roupas que realmente dá conta da sujeira do dia a dia faz diferença na rotina da casa.",
+      "O OMO Ultra Power é um lava-roupas líquido da linha Ultra Power, em frasco de 1,8 litro. Segundo a OMO, a fórmula tem 5x tecnologia de remoção de manchas e uma fragrância intensa, pensada para deixar as peças perfumadas por mais tempo. A marca também informa que o frasco rende 18 lavagens.",
+      "No dia a dia, o uso é simples: como é líquido, ele se dissolve rapidamente na água. Dica de uso real: para manchas teimosas, aplique o produto direto sobre a mancha e deixe agir por no máximo 10 minutos, segundo a ficha do Carrefour. Para peças mais sujas, o tempo de molho ideal é de até 2 horas. Segundo a OMO, uma tampa lava uma máquina cheia, mas a dosagem vale para máquinas de abertura superior.",
+      "Sobre o cuidado com as roupas e com o meio ambiente, a descrição do produto no Carrefour informa que os tensoativos são biodegradáveis e que a garrafa é reciclável. Mesmo assim, o rótulo não recomenda o produto para lã, seda, couro e algodão cru, e ele nunca deve ser misturado com produtos à base de cloro.",
+      "Um último cuidado: confira no anúncio se o frasco é o de 1,8 litro e se a sua máquina é de abertura superior. Em máquinas de abertura frontal, siga a recomendação do fabricante da lavadora para a dosagem. E mantenha a embalagem fora do alcance de crianças e de animais domésticos."
+    ],
+    "especificacoes": [
+      { "chave": "Marca", "valor": "OMO" },
+      { "chave": "Linha", "valor": "Ultra Power" },
+      { "chave": "Tipo", "valor": "Lava-roupas líquido" },
+      { "chave": "Conteúdo", "valor": "1,8 litro (1800 ml)" },
+      { "chave": "Rendimento", "valor": "18 lavagens, segundo a OMO" },
+      { "chave": "Tecnologia", "valor": "5x tecnologia de remoção de manchas, segundo a OMO" },
+      { "chave": "Tempo de molho", "valor": "Até 2 horas, segundo a ficha do Carrefour" },
+      { "chave": "Aplicação direta", "valor": "No máximo 10 minutos, segundo a ficha do Carrefour" },
+      { "chave": "Dosagem", "valor": "Uma tampa por máquina cheia, segundo a OMO (máquina de abertura superior)" },
+      { "chave": "Composição", "valor": "Tensoativos aniônicos (LAS e AES), enzimas, fragrância e isotiazolinonas, segundo a ficha do Carrefour" },
+      { "chave": "Embalagem", "valor": "Frasco reciclável, segundo a descrição do Carrefour" }
+    ],
+    "pontos_fortes": [
+      "Tecnologia de remoção de manchas que, segundo a OMO, deixa as roupas limpas desde as primeiras lavagens",
+      "Frasco de 1,8 litro que, segundo a marca, rende 18 lavagens",
+      "Fragrância intensa, que segundo a OMO deixa as peças perfumadas por mais tempo",
+      "Formato líquido, que segundo a ficha do Carrefour se dissolve rapidamente na água",
+      "Tempo de molho de até 2 horas para peças mais sujas, segundo a ficha do Carrefour",
+      "Ingredientes biodegradáveis e garrafa reciclável, segundo a descrição do produto no Carrefour"
+    ],
+    "pontos_atencao": [
+      "Não é indicado para lã, seda, couro e algodão cru, segundo a ficha do Carrefour",
+      "A ficha do Carrefour lista isotiazolinonas na composição; quem tem pele sensível deve ler o rótulo antes de usar",
+      "Nunca misturar com produtos à base de cloro",
+      "A dosagem indicada vale para máquinas de abertura superior; em outros tipos, siga a recomendação do fabricante"
+    ],
+    "para_quem_e": "Para famílias que lavam roupa com frequência e querem um lava-roupas líquido com foco em manchas do dia a dia e perfume marcante.",
+    "para_quem_nao_e": "Para quem lava lã, seda ou peças delicadas que pedem sabão neutro, ou para quem tem pele muito sensível a conservantes.",
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B0CBCRP3BS?tag=mdm0c7-20",
-    "descricao": ""
+    "descricao": "Lava-roupas líquido OMO Ultra Power de 1,8 litro, com tecnologia de remoção de manchas e fragrância intensa, segundo a marca."
   }
 ];
