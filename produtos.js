@@ -11088,6 +11088,57 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer uma air fryer digital para o dia a dia, com receitas prontas e cesto de 5 litros para uma família pequena ou média.",
     "para_quem_nao_e": "Para quem prefere controles analógicos mais simples ou precisa fritar muitos cortes largos de uma vez."
+  },
+  {
+    "asin": "B0CBL9SJ1P",
+    "id": "secador-cabelo-philco-psc3050-2000w-127v",
+    "titulo": "Secador de Cabelo Philco PSC3050 Motor Profissional 2000W (Preto, 127V)",
+    "subtitulo": "Seca rápido sem deixar o cabelo com frizz, e ainda serve para finalizar o penteado",
+    "categoria": "Saúde & Beleza",
+    "imagem": "assets/produtos/secador-cabelo-philco-psc3050-2000w-127v.jpg",
+    "data_revisao": "2026-12-30",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Um secador de 2000W com motor AC e íons de turmalina, pensado para quem seca o cabelo todo dia e quer agilidade. É uma boa escolha para quem tem tomada de 127V e precisa de um aparelho com ajustes simples.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0CBL9SJ1P?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela manhã em que o cabelo ainda está molhado, o tempo está curto e você precisa sair logo? Um secador fraco transforma isso em quase meia hora de espera.",
+      "O destaque do Philco PSC3050 é a potência de 2000W com motor AC, que a própria Philco apresenta como motor profissional de maior desempenho e durabilidade. Na prática, isso significa secar mais rápido e poder usar o aparelho por mais tempo sem que ele esquente demais, segundo a Philco.",
+      "No dia a dia, ele tem 3 temperaturas e 2 velocidades. Dica de uso: comece com o ar na velocidade baixa para secar a raiz, depois aumente para terminar as pontas, e mantenha o secador a uma distância confortável, sempre em movimento.",
+      "A tecnologia de íons de turmalina, segundo a fabricante, ajuda a reduzir o frizz e a dar maciez. O bocal concentrador direciona o ar e facilita a modelagem, e o jato de ar frio fecha o penteado com mais brilho.",
+      "Para manter o aparelho bem cuidado, desligue e desconecte da tomada antes de limpar. A grade traseira é removível, então basta retirá-la para tirar o pó que se acumula ali.",
+      "Um último cuidado: a versão do anúncio que este guia cobre é a de 127V. Antes de comprar, confira a voltagem na página do produto, porque existe também uma versão de 220V."
+    ],
+    "especificacoes": [
+      { "chave": "Potência", "valor": "2000 W" },
+      { "chave": "Motor", "valor": "AC (Power Max)" },
+      { "chave": "Temperaturas", "valor": "3" },
+      { "chave": "Velocidades", "valor": "2" },
+      { "chave": "Jato de ar frio", "valor": "Sim" },
+      { "chave": "Tecnologia", "valor": "Íons de turmalina" },
+      { "chave": "Acessórios", "valor": "Bocal concentrador" },
+      { "chave": "Comprimento do cordão", "valor": "1,80 m" },
+      { "chave": "Cor", "valor": "Preto" },
+      { "chave": "Voltagem", "valor": "127 V" },
+      { "chave": "Garantia", "valor": "360 dias, segundo a Philco" }
+    ],
+    "pontos_fortes": [
+      "Potência de 2000W, que segundo a Philco ajuda a secar mais rápido.",
+      "Três temperaturas e duas velocidades, para tipos de cabelo diferentes.",
+      "Jato de ar frio para finalizar o penteado.",
+      "Bocal concentrador que direciona o ar para modelar com precisão.",
+      "Cordão de 1,80 m com alça, que facilita guardar e movimentar.",
+      "Grade traseira removível, o que simplifica a limpeza."
+    ],
+    "pontos_atencao": [
+      "Com 2000W, o secador tem potência alta: use a temperatura mais baixa em cabelos finos ou sensibilizados, para não ressecar os fios.",
+      "O cordão tem 1,80 m, então, para secar do outro lado do banheiro, talvez você precise de uma extensão, o que exige cuidado com a carga.",
+      "A garantia informada pela Philco é de 360 dias, mas confira o prazo exato no anúncio antes de comprar."
+    ],
+    "para_quem_e": "Para quem seca o cabelo todo dia e quer um secador potente, com ajustes simples e fácil de guardar.",
+    "para_quem_nao_e": "Para quem precisa de um aparelho muito leve ou usa o secador por longos períodos seguidos."
   }
 ];
 
