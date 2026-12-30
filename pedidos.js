@@ -4140,8 +4140,12 @@ window.PEDIDOS = [
     "tempo_leitura": "4 min de leitura",
     "veredito_resumo": "A Bandeja Wyda D12 de 220 ml é uma opção prática para porções individuais, vendida em pacote com 10 unidades. Serve para marmita, sobremesa e forno no dia a dia. Antes de comprar, confira no anúncio se a tampa de cartão vem incluída, porque as lojas informam isso de formas diferentes.",
     "links_compra": [
-      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B09W36PDFS?tag=mdm0c7-20",
-        "destaque": "Confira a tampa, a quantidade e as condições de entrega na página do produto", "tipo": "amazon" }
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B09W36PDFS?tag=mdm0c7-20",
+        "destaque": "Confira a tampa, a quantidade e as condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
     ],
     "visao_geral": [
       "Sabe aquela marmita ou sobremesa que você quer guardar na geladeira ou levar ao forno, mas o pote de plástico não aguenta o calor e o papel-alumínio solto sempre escorrega? Para porções individuais, uma bandeja de alumínio com tampa resolve essa rotina sem sujar muita louça.",
@@ -4151,16 +4155,46 @@ window.PEDIDOS = [
       "Um último cuidado: as lojas informam a tampa de forma diferente. A Embol e a Casem dizem que ela acompanha o produto, mas uma loja de embalagens diz que não vem tampa. Antes de comprar, confira na descrição do anúncio se a tampa está incluída, principalmente se você vai fechar as porções para transporte."
     ],
     "especificacoes": [
-      { "chave": "Marca", "valor": "Wyda" },
-      { "chave": "Modelo", "valor": "D12" },
-      { "chave": "Capacidade", "valor": "220 ml" },
-      { "chave": "Dimensões", "valor": "127 x 98 x 33 mm (segundo a Embol)" },
-      { "chave": "Formato", "valor": "Retangular (segundo a Embol, Casem e Ideal Descartáveis)" },
-      { "chave": "Material", "valor": "Alumínio atóxico (segundo a Embol)" },
-      { "chave": "Tampa", "valor": "Cartão aluminizado, fechamento manual (segundo a Embol); confira no anúncio" },
-      { "chave": "Quantidade", "valor": "10 unidades no pacote (segundo a Embol)" },
-      { "chave": "Uso", "valor": "Freezer, geladeira, forno convencional e micro-ondas (segundo a Embol)" },
-      { "chave": "Descarte", "valor": "Descartável, de uso único (segundo a Embol)" }
+      {
+        "chave": "Marca",
+        "valor": "Wyda"
+      },
+      {
+        "chave": "Modelo",
+        "valor": "D12"
+      },
+      {
+        "chave": "Capacidade",
+        "valor": "220 ml"
+      },
+      {
+        "chave": "Dimensões",
+        "valor": "127 x 98 x 33 mm (segundo a Embol)"
+      },
+      {
+        "chave": "Formato",
+        "valor": "Retangular (segundo a Embol, Casem e Ideal Descartáveis)"
+      },
+      {
+        "chave": "Material",
+        "valor": "Alumínio atóxico (segundo a Embol)"
+      },
+      {
+        "chave": "Tampa",
+        "valor": "Cartão aluminizado, fechamento manual (segundo a Embol); confira no anúncio"
+      },
+      {
+        "chave": "Quantidade",
+        "valor": "10 unidades no pacote (segundo a Embol)"
+      },
+      {
+        "chave": "Uso",
+        "valor": "Freezer, geladeira, forno convencional e micro-ondas (segundo a Embol)"
+      },
+      {
+        "chave": "Descarte",
+        "valor": "Descartável, de uso único (segundo a Embol)"
+      }
     ],
     "pontos_fortes": [
       "Porção individual de 220 ml, prática para marmita, sobremesa ou acompanhamento",
@@ -4179,5 +4213,14 @@ window.PEDIDOS = [
     "preco": null,
     "link": "https://www.amazon.com.br/dp/B09W36PDFS?tag=mdm0c7-20",
     "descricao": "Bandeja de alumínio Wyda de 220 ml, com tampa de cartão, para porções individuais, marmitas e sobremesas."
+  },
+  {
+    "id": "B0CBCRP3BS",
+    "asin": "B0CBCRP3BS",
+    "titulo": "OMO Lava-Roupas Líquido Ultra Power Frasco 1,8L",
+    "imagem": "https://kcersarkal.github.io/mixdumix/assets/logo.png",
+    "preco": null,
+    "link": "https://www.amazon.com.br/dp/B0CBCRP3BS?tag=mdm0c7-20",
+    "descricao": ""
   }
 ];
