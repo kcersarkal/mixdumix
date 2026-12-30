@@ -11036,6 +11036,58 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer um aparelho de bancada que assa, gratina e frita com pouco óleo e tem espaço para um formato forno.",
     "para_quem_nao_e": "Para quem quer uma fritadeira pequena e rápida para batata e lanche, ou tem pouco espaço na bancada."
+  },
+  {
+    "asin": "B08R91G8K5",
+    "id": "air-fryer-philco-5l-gourmet-black-plus-pfr16p-220v",
+    "titulo": "Air Fryer Philco 5L Gourmet Black Plus PFR16P 1900W (Preta, 220 V)",
+    "subtitulo": "Painel digital com 8 receitas prontas e cesto de 5 litros para quem cansou de virar o alimento no chute.",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/air-fryer-philco-5l-gourmet-black-plus-pfr16p-220v.jpg",
+    "data_revisao": "2026-12-30",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Para quem quer uma air fryer de cesto com painel digital e funções prontas, a Philco Gourmet Black Plus PFR16P atende bem uma família pequena ou média. O principal motivo para escolher é o painel com 8 programas, que tira o chute do tempo e da temperatura. Antes de comprar, confira se a tomada da sua casa é de 220 V, a voltagem deste anúncio.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B08R91G8K5?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquele momento em que o jantar precisa ficar pronto, mas você não quer ficar abrindo a fritadeira de cinco em cinco minutos para ver se a batata já dourou? Essa é a dor que a Philco PFR16P tenta resolver com um painel digital.",
+      "O diferencial está no visor touch com 8 funções pré-programadas, pensadas para itens do dia a dia como batata, carnes, peixes e bolos. Você escolhe o alimento, ajusta o tempo e a temperatura, e o aparelho cuida do resto. Segundo a Philco, a faixa de temperatura vai de 80 °C a 200 °C e o timer chega a 60 minutos.",
+      "No uso diário, a rotina é simples: coloca os ingredientes no cesto de 5 litros, usa pouco ou nenhum óleo, escolhe o programa e acompanha pelo visor. Quando o tempo acaba, o aparelho avisa e desliga a resistência, então dá para resolver outra coisa sem medo de a comida passar do ponto.",
+      "Os 1900 W de potência ajudam a formar uma crosta rápida. Segundo a análise do Comprando Melhor, essa força de aquecimento favorece a selagem de carnes, que ficam douradas por fora e mais suculentas por dentro.",
+      "Uma dica prática: deixe os alimentos em camada única, sem empilhar, e mexa as batatas na metade do preparo para dourar de forma uniforme. Na limpeza, o cesto e a cuba são removíveis e antiaderentes; use esponja macia e evite materiais abrasivos para preservar o revestimento.",
+      "Um último cuidado: este anúncio é da versão 220 V. Confira a voltagem da sua tomada antes de comprar e, se a sua casa for de 127 V, procure a versão correspondente."
+    ],
+    "especificacoes": [
+      { "chave": "Capacidade do cesto", "valor": "5 litros" },
+      { "chave": "Capacidade da cuba", "valor": "5,5 litros" },
+      { "chave": "Potência", "valor": "1900 W" },
+      { "chave": "Voltagem deste anúncio", "valor": "220 V" },
+      { "chave": "Faixa de temperatura", "valor": "80 °C a 200 °C" },
+      { "chave": "Timer", "valor": "Até 60 minutos" },
+      { "chave": "Funções", "valor": "8 pré-programadas" },
+      { "chave": "Revestimento", "valor": "Antiaderente no cesto e na cuba" },
+      { "chave": "Cor", "valor": "Preta" },
+      { "chave": "Peso aproximado", "valor": "5,1 kg" },
+      { "chave": "Dimensões (A x L x P)", "valor": "32,5 x 33 x 28,5 cm, segundo o Carrefour" },
+      { "chave": "Garantia", "valor": "360 dias, segundo o Carrefour" }
+    ],
+    "pontos_fortes": [
+      "Painel digital com 8 funções pré-programadas, para não precisar acertar tempo e temperatura em cada receita.",
+      "Cesto de 5 litros, que atende bem uma família pequena ou média, segundo o Comprando Melhor.",
+      "Faixa de temperatura de 80 °C a 200 °C, para fritar, assar ou preparar alimentos mais delicados.",
+      "Cesto com trava de segurança, que evita acidentes ao puxar a gaveta quente.",
+      "Revestimento antiaderente no cesto e na cuba, o que facilita a limpeza do dia a dia.",
+      "Desligamento automático ao final do timer, que impede o calor residual de seguir cozinhando o alimento."
+    ],
+    "pontos_atencao": [
+      "O cesto tem formato menos plano e amplo que o de modelos quadrados, então, para cortes largos, é preciso organizar as peças para não sobrepor, segundo o Comprando Melhor.",
+      "O timer vai até 60 minutos, então receitas mais longas pedem que você volte ao aparelho para virar ou conferir o preparo.",
+      "Pesa cerca de 5,1 kg e ocupa espaço na bancada, com dimensões de 32,5 x 33 x 28,5 cm, segundo o Carrefour."
+    ],
+    "para_quem_e": "Para quem quer uma air fryer digital para o dia a dia, com receitas prontas e cesto de 5 litros para uma família pequena ou média.",
+    "para_quem_nao_e": "Para quem prefere controles analógicos mais simples ou precisa fritar muitos cortes largos de uma vez."
   }
 ];
 
