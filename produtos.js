@@ -11196,6 +11196,62 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem passa roupa em casa com frequência e quer um ferro simples, com base que desliza bem e vapor vertical.",
     "para_quem_nao_e": "Para quem passa grandes volumes todos os dias ou precisa de precisão em tecidos delicados e complexos."
+  },
+  {
+    "asin": "B0876TZWFF",
+    "id": "panela-eletrica-philco-redstone-ppe04-4l-127v",
+    "titulo": "Panela Elétrica Philco Redstone 4L PPE04 (Vermelha, 1200W, 127V)",
+    "subtitulo": "Cozinha para a família inteira sem grudar, e a tampa de vidro deixa você acompanhar o preparo",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/panela-eletrica-philco-redstone-ppe04-4l-127v.jpg",
+    "data_revisao": "2026-12-31",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Uma panela elétrica de 4 litros com revestimento cerâmico Redstone, pensada para quem cozinha porções maiores no dia a dia, como arroz, macarrão, carnes e refogados. Vale a pena para famílias pequenas e para quem quer limpeza fácil, desde que cuide bem do revestimento.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0876TZWFF?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquele dia em que o almoço precisa render para todo mundo e a panela pequena vira um problema? Ou aquela comida que gruda no fundo e você passa um bom tempo esfregando?",
+      "O destaque da Panela Philco Redstone é o revestimento cerâmico. Segundo a Philco, ele é livre de PFOA, PTFE e PFOS, e os alimentos deslizam sem grudar, o que facilita a limpeza depois.",
+      "No uso do dia a dia, o seletor de temperatura tem cinco níveis e pode ser removido. A tampa de vidro temperado deixa você acompanhar o cozimento sem levantar a tampa toda hora, e a luz indicadora mostra quando a panela está ligada. Dica de uso: antes de colocar a comida, aqueça a panela com um fio de óleo, assim os alimentos deslizam melhor.",
+      "Segundo a ficha técnica da Philco, a capacidade máxima é de 4 litros, com volume útil de 3 litros. Ou seja, o tamanho pensado para porções de família, não para um preparo pequeno. O bico lateral ajuda a despejar líquidos sem sujar a bancada.",
+      "Para manter o revestimento por mais tempo, use utensílios de silicone ou madeira, evite esponjas de aço e não guarde outras panelas em cima dela. Como a base é antiderrapante e as alças são removíveis, dá para levar a panela à mesa e guardar em um armário menor.",
+      "Um último cuidado: este anúncio é da versão de 127V, com potência de 1200 W segundo a Philco. A Philco também vende a versão de 220V, então confira a voltagem na página do produto antes de comprar."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "PPE04" },
+      { "chave": "Capacidade máxima", "valor": "4 litros, segundo a Philco" },
+      { "chave": "Volume útil", "valor": "3 litros, segundo a Philco" },
+      { "chave": "Potência", "valor": "1200 W, segundo a Philco" },
+      { "chave": "Voltagem deste anúncio", "valor": "127V" },
+      { "chave": "Revestimento", "valor": "Cerâmico Redstone, livre de PFOA, PTFE e PFOS" },
+      { "chave": "Tampa", "valor": "Vidro temperado" },
+      { "chave": "Temperaturas", "valor": "5 níveis, com seletor removível" },
+      { "chave": "Materiais", "valor": "Metal, plástico e vidro" },
+      { "chave": "Cor", "valor": "Vermelho" },
+      { "chave": "Garantia", "valor": "360 dias, segundo a Philco" }
+    ],
+    "pontos_fortes": [
+      "Revestimento cerâmico que evita que a comida grude, o que facilita muito a limpeza.",
+      "Capacidade máxima de 4 litros, boa para receitas para várias pessoas.",
+      "Tampa de vidro que deixa você acompanhar o preparo sem perder calor.",
+      "Seletor de temperatura com cinco níveis, simples de entender.",
+      "Alças removíveis e base antiderrapante, fáceis de levar à mesa e de guardar.",
+      "Bico lateral para despejar líquidos sem bagunça.",
+      "Luz indicadora que avisa quando a panela está ligada."
+    ],
+    "pontos_atencao": [
+      "Segundo o blog Marta Benica, algumas unidades chegaram com arranhões ou com a base solta, o que pode ser falha do transporte. Vale conferir a panela ao receber.",
+      "O revestimento pede cuidado: não use utensílios pontiagudos nem esponjas abrasivas.",
+      "O volume útil é de 3 litros, bem menor que a capacidade máxima de 4 litros. Para cozinhar em grande quantidade, leve isso em conta."
+    ],
+    "para_quem_e": "Para quem cozinha para a família com frequência e quer uma panela elétrica fácil de limpar.",
+    "para_quem_nao_e": "Para quem precisa de uma panela de pressão ou cozinha só para uma pessoa e prefere algo mais compacto."
   }
 ];
 
