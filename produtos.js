@@ -11139,6 +11139,63 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem seca o cabelo todo dia e quer um secador potente, com ajustes simples e fácil de guardar.",
     "para_quem_nao_e": "Para quem precisa de um aparelho muito leve ou usa o secador por longos períodos seguidos."
+  },
+  {
+    "asin": "B0F6443B65",
+    "id": "ferro-de-passar-philco-pfv70-320ml-127v",
+    "titulo": "Ferro de Passar a Vapor Philco PFV70 320ml Base Cerâmica (Preto, 127V)",
+    "subtitulo": "Desliza sem grudar nos tecidos e tira vincos no cabide, sem precisar montar a tábua",
+    "categoria": "Casa & Eletro",
+    "imagem": "assets/produtos/ferro-de-passar-philco-pfv70-320ml-127v.jpg",
+    "data_revisao": "2026-12-31",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Um ferro a vapor com base cerâmica e reservatório de 320 ml, pensado para quem passa roupa em casa com frequência e quer uma opção simples de usar. Vale a pena para o uso doméstico comum, principalmente se você precisa desamassar peças penduradas.",
+    "links_compra": [
+      {
+        "loja": "Amazon",
+        "url": "https://www.amazon.com.br/dp/B0F6443B65?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto",
+        "tipo": "amazon"
+      }
+    ],
+    "visao_geral": [
+      "Sabe aquela pilha de roupa que parece nunca acabar, com a camisa amassada bem na hora de sair? Um ferro que desliza mal e gruda no tecido deixa essa tarefa ainda mais cansativa.",
+      "O destaque do Philco PFV70 é a base cerâmica, que a fabricante chama de Ceramic Xtreme. Segundo a Philco, ela desliza suavemente sobre os tecidos e evita que a superfície grude nas peças, o que ajuda a passar sem marcar o tecido.",
+      "No dia a dia, ele tem cinco níveis de temperatura e a função vapor vertical, que permite desamassar a roupa pendurada no cabide. Dica de uso: comece pela temperatura mais baixa e suba aos poucos, sempre conferindo o símbolo do tecido na etiqueta da peça.",
+      "O reservatório de 320 ml, segundo a Philco, tem 92 saídas de vapor e uma vazão de 30 g/min. Para vincos mais teimosos, o jato extra de vapor ajuda. O aparelho também tem função autolimpeza, que a ficha técnica da Philco lista entre os recursos de manutenção.",
+      "Para manter o ferro em dia, use água destilada ou filtrada no reservatório, desligue e espere esfriar antes de guardar, e limpe a base só com pano úmido. Assim o deslizamento se mantém por mais tempo.",
+      "Um último cuidado: o link deste guia leva à versão de 127V, com potência de 1200 W segundo a Philco. Antes de comprar, confira a voltagem na página do produto, porque existe também uma versão de 220V com outra potência."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "PFV70" },
+      { "chave": "Capacidade do reservatório", "valor": "320 ml" },
+      { "chave": "Base", "valor": "Cerâmica" },
+      { "chave": "Potência", "valor": "1200 W (127V), segundo a Philco" },
+      { "chave": "Temperaturas", "valor": "5" },
+      { "chave": "Saídas de vapor", "valor": "92, segundo a Philco" },
+      { "chave": "Vazão de vapor", "valor": "30 g/min, segundo a Philco" },
+      { "chave": "Temperatura máxima", "valor": "220 °C, segundo a Philco" },
+      { "chave": "Comprimento do cordão", "valor": "1,6 m, com cabo giratório" },
+      { "chave": "Funções", "valor": "Vapor, jato extra de vapor, vapor vertical, autolimpeza" },
+      { "chave": "Cor", "valor": "Preto" },
+      { "chave": "Voltagem", "valor": "127V" },
+      { "chave": "Garantia", "valor": "1 ano, segundo a Philco" }
+    ],
+    "pontos_fortes": [
+      "Base cerâmica que desliza com facilidade e reduz o risco de grudar nos tecidos, segundo a Philco.",
+      "Vapor vertical para desamassar roupas penduradas, sem precisar passar em cima da tábua.",
+      "Jato extra de vapor para vincos mais difíceis.",
+      "Cinco níveis de temperatura para ajustar o calor a cada tipo de tecido.",
+      "Reservatório de 320 ml, que dá para várias peças antes de reabastecer.",
+      "Cabo giratório de 1,6 m, que facilita a movimentação ao redor da tábua."
+    ],
+    "pontos_atencao": [
+      "A potência é de 1200 W na versão de 127V. A versão de 220V tem outra potência, por isso confira a voltagem antes de comprar.",
+      "A análise do Testei Pra Você ressalta que não há dados de autonomia real do reservatório, então a duração de cada sessão depende do nível de vapor que você usar.",
+      "Algumas fontes indicam que o aparelho é fabricado na China. Confira o anúncio para ver a origem do produto e a garantia antes de comprar."
+    ],
+    "para_quem_e": "Para quem passa roupa em casa com frequência e quer um ferro simples, com base que desliza bem e vapor vertical.",
+    "para_quem_nao_e": "Para quem passa grandes volumes todos os dias ou precisa de precisão em tecidos delicados e complexos."
   }
 ];
 
