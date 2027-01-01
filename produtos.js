@@ -11306,6 +11306,59 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem quer um liquidificador de vidro simples, silencioso e fácil de limpar para o dia a dia da família ou de casa pequena.",
     "para_quem_nao_e": "Para quem precisa de muita potência para gelo e massas pesadas ou prepara grandes volumes de uma vez."
+  },
+  {
+    "asin": "B076X81YCR",
+    "id": "sanduicheira-arno-sacb-preta-110v",
+    "titulo": "Sanduicheira e Grill Arno SACB Antiaderente (Preta, 700 W, 110V)",
+    "subtitulo": "Lanche quente em poucos minutos e uma sanduicheira que cabe no armário pequeno",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/sanduicheira-arno-sacb-preta-110v.jpg",
+    "data_revisao": "2027-01-01",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Uma sanduicheira compacta e simples, com placas antiaderentes e 700 W segundo a Arno. Resolve o lanche rápido do dia a dia e ocupa pouco espaço, já que pode ser guardada na vertical. O principal motivo para escolher é a facilidade de limpeza. Antes de comprar, confira a voltagem da versão.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B076X81YCR?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquele lanche rápido que você quer fazer sem sujar a cozinha inteira? Um pão de forma com queijo na hora do café, um sanduíche de presunto antes de sair, uma carne grelhada no almoço corrido. Aí, no fim, ainda sobra a tarefa de esfregar a placa gordurosa.",
+      "A Sanduicheira Arno SACB aposta justamente nisso. Ela tem placas com revestimento antiaderente, que, segundo a Arno, evitam que os alimentos grudem e deixam a limpeza prática e rápida. Com 700 W de potência, segundo a fabricante, ela serve para sanduíches, paninis e carnes grelhadas.",
+      "No dia a dia, o que mais ajuda é o formato. Ela pode ser guardada na vertical, então ocupa menos espaço no armário. A alça é isolada, com trava de segurança, e as luzes no topo mostram quando o aparelho está ligado e quando terminou o pré-aquecimento. Dica prática: espere a luz indicar o fim do pré-aquecimento antes de colocar o pão, para o lanche sair mais uniforme.",
+      "Como é um modelo compacto, ele atende bem um lanche ou dois por vez. Para receber muita gente, um modelo maior ou uma chapa de mesa faz mais sentido.",
+      "Depois de usar, deixe a sanduicheira esfriar antes de limpar e use uma esponja macia nas placas. Assim o revestimento antiaderente dura mais.",
+      "Um último cuidado: este anúncio é da versão de 110V. A Arno também vende versões de 127V e 220V com códigos diferentes, e a ficha da marca traz potências diferentes para cada tensão (700 W em 127V e 640 W em 220V). Confira a voltagem na página do produto antes de comprar."
+    ],
+    "especificacoes": [
+      { "chave": "Modelo", "valor": "SACB, segundo a Arno" },
+      { "chave": "Potência", "valor": "700 W em 127V, segundo a Arno" },
+      { "chave": "Revestimento", "valor": "Antiaderente nas placas de grelha" },
+      { "chave": "Material", "valor": "Plástico, segundo a Arno" },
+      { "chave": "Comprimento do cabo", "valor": "50 cm, segundo a Arno" },
+      { "chave": "Porta-fios", "valor": "Sim, segundo a Arno" },
+      { "chave": "Luzes indicadoras", "valor": "Liga/desliga e fim do pré-aquecimento, segundo a Arno" },
+      { "chave": "Segurança", "valor": "Alça isolada com trava, segundo a Arno" },
+      { "chave": "Registro", "valor": "INMETRO UL-BR 19.1344, segundo a Arno" },
+      { "chave": "Garantia", "valor": "1 ano, segundo a Arno" },
+      { "chave": "Voltagem deste anúncio", "valor": "110V" },
+      { "chave": "Cor", "valor": "Preta" },
+      { "chave": "Conteúdo da embalagem", "valor": "Sanduicheira, manual e certificado de garantia, segundo a Arno" }
+    ],
+    "pontos_fortes": [
+      "Placas antiaderentes, o que facilita bastante a limpeza depois do uso.",
+      "Pode ser guardada na vertical, boa escolha para cozinha pequena.",
+      "Alça isolada com trava de segurança, segundo a Arno.",
+      "Luzes no topo que mostram quando está ligada e quando terminou o pré-aquecimento.",
+      "Porta-fios na parte inferior para organizar o cabo.",
+      "Serve para sanduíches, paninis e carnes grelhadas."
+    ],
+    "pontos_atencao": [
+      "É um modelo compacto: serve bem para um lanche ou dois por vez.",
+      "O cabo tem 50 cm, segundo a Arno, então a tomada precisa ficar perto da bancada.",
+      "A garantia informada pela Arno é de 1 ano, mas a loja Hayamax cita 3 meses. Guarde a nota fiscal e confira as condições no momento da compra."
+    ],
+    "para_quem_e": "Para quem faz lanches rápidos no dia a dia e tem pouco espaço na cozinha.",
+    "para_quem_nao_e": "Para quem precisa preparar lanches em quantidade ou quer uma chapa maior para grelhar."
   }
 ];
 
