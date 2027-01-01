@@ -11252,6 +11252,60 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem cozinha para a família com frequência e quer uma panela elétrica fácil de limpar.",
     "para_quem_nao_e": "Para quem precisa de uma panela de pressão ou cozinha só para uma pessoa e prefere algo mais compacto."
+  },
+  {
+    "asin": "B0DTVS8YXP",
+    "id": "liquidificador-elgin-super-force-1-9l-900w-110v",
+    "titulo": "Liquidificador Elgin Super Force 1,9L 900W com Jarra de Vidro (Preto, 110V)",
+    "subtitulo": "Vitamina, sopa e molho sem ruído exagerado e com uma jarra que não risca",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/liquidificador-elgin-super-force-1-9l-900w-110v.jpg",
+    "data_revisao": "2027-01-01",
+    "tempo_leitura": "5 min de leitura",
+    "veredito_resumo": "Um liquidificador de jarra de vidro simples, silencioso e fácil de limpar, pensado para o dia a dia de família ou de casa pequena. O principal motivo para escolher é a combinação de jarra de vidro, lâmina removível e nível baixo de ruído. Se a sua rotina pede muita força para gelo e massas pesadas, vale procurar um modelo acima de 1.000 W.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B0DTVS8YXP?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela vitamina de fim de tarde que sai com pedacinhos de fruta, ou a sopa que precisa ficar lisinha e não cabe direito no copo do liquidificador? Quando o aparelho é fraco ou barulhento demais, cada uso vira uma pequena briga com a cozinha.",
+      "O Super Force da Elgin tem 900 W de potência e uma jarra de vidro de 1,9 litro no total. Segundo a Elgin, ele serve tanto para receitas quentes quanto frias, como sopas, molhos e smoothies, e a jarra também pode ir à lava-louças.",
+      "No dia a dia, o que mais facilita é a lâmina de aço inox, que sai da jarra para você lavar com calma. Uma dica prática: coloque os líquidos primeiro e os ingredientes sólidos por cima, e use o pulsar em toques curtos para triturar gelo sem transformar tudo em pasta.",
+      "Na hora de escolher, o número que mais importa é o útil, não o total. Segundo a Novalar, a jarra aproveita 1,5 litro, o que dá para bater de uma vez sem vazar. Já no Selo Ruído, o modelo aparece com 83 dB(A) no nível 1, o mais baixo da escala, segundo o Guia Pra Compras. Ou seja, é um dos mais silenciosos da faixa de preço.",
+      "Antes de ligar, encaixe a jarra na base até travar. O aparelho só liga com a jarra bem posicionada, o que evita a lâmina girar com a jarra solta. Para colocar ingredientes durante o preparo, use o copo dosador da tampa, sem precisar tirar a tampa inteira.",
+      "Um último cuidado: este anúncio é da versão de 110V. A Elgin também vende a versão de 220V com outro código, então confira a voltagem na página do produto antes de comprar."
+    ],
+    "especificacoes": [
+      { "chave": "Linha", "valor": "Super Force, segundo a Elgin" },
+      { "chave": "Potência", "valor": "900 W, segundo a Elgin" },
+      { "chave": "Capacidade total da jarra", "valor": "1,9 litro, segundo a Elgin" },
+      { "chave": "Capacidade útil da jarra", "valor": "1,5 litro, segundo a Novalar" },
+      { "chave": "Material da jarra", "valor": "Vidro" },
+      { "chave": "Velocidades", "valor": "3, mais função pulsar" },
+      { "chave": "Lâmina", "valor": "Aço inox, removível" },
+      { "chave": "Ruído", "valor": "83 dB(A), nível 1 do Selo Ruído, segundo o Guia Pra Compras" },
+      { "chave": "Dimensões", "valor": "16,6 x 39 x 16 cm, segundo a Novalar" },
+      { "chave": "Peso", "valor": "2,8 kg, segundo a Novalar" },
+      { "chave": "Garantia", "valor": "1 ano, segundo a Elgin" },
+      { "chave": "Voltagem deste anúncio", "valor": "110V" },
+      { "chave": "Cor", "valor": "Preto" }
+    ],
+    "pontos_fortes": [
+      "Jarra de vidro de 1,9 litro, com capacidade total anunciada pela Elgin.",
+      "Lâmina de aço inox removível, mais fácil de lavar sem resto preso embaixo.",
+      "Jarra que, segundo a Elgin, pode ir à lava-louças.",
+      "Três velocidades mais pulsar, útil para triturar gelo e alimentos mais duros.",
+      "Tampa com copo dosador, para colocar ingredientes sem tirar a tampa inteira.",
+      "Pés antiderrapantes, que deixam o aparelho firme na bancada.",
+      "Trava de segurança: o motor só liga com a jarra bem encaixada."
+    ],
+    "pontos_atencao": [
+      "Com 900 W, ele é menos potente que alguns modelos de jarra de vidro do mercado. Para gelo em grande quantidade ou massas pesadas, você pode precisar de pausas.",
+      "A capacidade útil é de 1,5 litro. Para preparar grandes volumes de uma vez, um modelo maior é mais prático.",
+      "A garantia informada pela Elgin é de 1 ano, então vale guardar a nota fiscal e conferir as condições do fabricante."
+    ],
+    "para_quem_e": "Para quem quer um liquidificador de vidro simples, silencioso e fácil de limpar para o dia a dia da família ou de casa pequena.",
+    "para_quem_nao_e": "Para quem precisa de muita potência para gelo e massas pesadas ou prepara grandes volumes de uma vez."
   }
 ];
 
