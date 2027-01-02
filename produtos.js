@@ -11359,6 +11359,59 @@ window.PRODUTOS_INFORMATIVOS = [
     ],
     "para_quem_e": "Para quem faz lanches rápidos no dia a dia e tem pouco espaço na cozinha.",
     "para_quem_nao_e": "Para quem precisa preparar lanches em quantidade ou quer uma chapa maior para grelhar."
+  },
+  {
+    "asin": "B07VF73WPQ",
+    "id": "cafeteira-filtro-arno-preferita-cfpf-750ml-110v",
+    "titulo": "Cafeteira Filtro Arno Preferita CFPF 750ml (Preto/Inox, 550 W, 110V)",
+    "subtitulo": "Café de coador sem trabalho: dá para servir a primeira xícara antes de o preparo terminar",
+    "categoria": "Cozinha & Utilidades",
+    "imagem": "assets/produtos/cafeteira-filtro-arno-preferita-cfpf-750ml-110v.jpg",
+    "data_revisao": "2027-01-02",
+    "tempo_leitura": "4 min de leitura",
+    "veredito_resumo": "Uma cafeteira de filtro compacta, com jarra de vidro e sistema corta-pingos, para quem quer café quente sem complicação no dia a dia. O principal motivo para escolher é a praticidade de servir o café durante o preparo, em uma bancada pequena.",
+    "links_compra": [
+      { "loja": "Amazon", "url": "https://www.amazon.com.br/dp/B07VF73WPQ?tag=mdm0c7-20",
+        "destaque": "Confira preço, versão e condições de entrega na página do produto", "tipo": "amazon" }
+    ],
+    "visao_geral": [
+      "Sabe aquela situação de fazer café para a família toda e acabar com a garrafa pela metade, ou então fazer uma xícara só e ter que esquentar de novo? Quando o dia começa cedo, você quer apertar um botão e ter café quente sem complicação.",
+      "A Arno Preferita CFPF é uma cafeteira de filtro com jarra de vidro de 0,75 L, que a Arno informa servir até 18 xícaras. O diferencial que mais pesa no dia a dia é o sistema corta-pingos: segundo a Arno, você tira a jarra durante o preparo e o café para de pingar, então dá para servir antes de terminar.",
+      "No uso diário o ritual é simples: encha o tanque de água, coloque o pó no filtro removível e ligue. A base aquecedora mantém o café quente enquanto a cafeteira estiver ligada, segundo a Arno. Dica prática: desligue a cafeteira assim que o café ficar pronto, para ele não ficar na base por muito tempo.",
+      "Para imaginar o tamanho, segundo a Arno o aparelho mede 21,8 cm de largura, 20,5 cm de altura e 16,4 cm de profundidade, e pesa 1,5 kg. Cabe na bancada da maioria das cozinhas, e o porta-fios na parte inferior ajuda a deixar o cabo organizado.",
+      "Na limpeza, o que pede mais atenção é a jarra de vidro e o filtro removível: lave os dois depois de cada uso e deixe a base sempre seca.",
+      "Um último cuidado: confira se a voltagem é 110V antes de comprar. A mesma cafeteira também é vendida em 220V nas lojas, com o mesmo nome de modelo, então olhe a voltagem no anúncio antes de finalizar."
+    ],
+    "especificacoes": [
+      { "chave": "Capacidade", "valor": "0,75 litro, até 18 xícaras, segundo a Arno" },
+      { "chave": "Potência", "valor": "550 W, segundo a Arno" },
+      { "chave": "Voltagem deste anúncio", "valor": "110V" },
+      { "chave": "Cor", "valor": "Preto e inox, segundo a Arno" },
+      { "chave": "Material", "valor": "Plástico, metal e vidro, segundo a Arno" },
+      { "chave": "Tipo de filtro", "valor": "Removível, segundo a Arno" },
+      { "chave": "Comprimento do cabo", "valor": "35 cm, segundo a Arno" },
+      { "chave": "Dimensões", "valor": "21,8 cm (largura) x 20,5 cm (altura) x 16,4 cm (profundidade), segundo a Arno" },
+      { "chave": "Peso", "valor": "1,5 kg, segundo a Arno" },
+      { "chave": "Garantia", "valor": "1 ano, segundo a Arno" },
+      { "chave": "Registro", "valor": "INMETRO UL-BR 22.0987, segundo a Arno" },
+      { "chave": "Conteúdo da embalagem", "valor": "Cafeteira, jarra de vidro, filtro removível, colher medidora, manual e certificado de garantia, segundo a Arno" }
+    ],
+    "pontos_fortes": [
+      "Sistema corta-pingos: você tira a jarra durante o preparo sem o café continuar pingando, segundo a Arno.",
+      "Jarra de vidro de 0,75 L, que serve até 18 xícaras.",
+      "Base aquecedora que mantém o café quente enquanto a cafeteira estiver ligada, segundo a Arno.",
+      "Filtro removível, sem necessidade de filtro de papel, segundo a Arno.",
+      "Corpo compacto, com 21,8 cm de largura, boa escolha para bancada pequena.",
+      "Porta-fios na parte inferior para deixar o cabo organizado."
+    ],
+    "pontos_atencao": [
+      "O cabo tem 35 cm, segundo a Arno, então a tomada precisa ficar perto da bancada.",
+      "Com 18 xícaras no máximo, pode ser pouco para quem prepara café para muita gente de uma vez.",
+      "O filtro removível precisa de limpeza frequente para não acumular pó de café.",
+      "A garantia informada pela Arno é de 1 ano. Guarde a nota fiscal e confira as condições no momento da compra."
+    ],
+    "para_quem_e": "Para quem quer um café de filtro simples, rápido e com jarra de vidro, em uma cozinha pequena.",
+    "para_quem_nao_e": "Para quem prepara café para muitas pessoas de uma vez ou prefere máquinas de espresso ou cápsulas."
   }
 ];
 
